@@ -508,10 +508,19 @@
   "price": "무료",
   "v": 2
  },
+ "160014": {
+  "age": "누구나",
+  "contact": "02-120",
+  "fetched": "2026-12-02",
+  "homepage": "https://www.seoul.go.kr/festa/hangang/",
+  "hours": "프로그램별 상이",
+  "price": "무료",
+  "v": 2
+ },
  "160015": {
   "age": "누구나",
   "contact": "02-2133-1936",
-  "fetched": "2026-11-17",
+  "fetched": "2026-12-02",
   "homepage": "https://www.seoullightgwanghwamun.com/",
   "hours": "18:00~23:00",
   "price": "무료",
@@ -640,7 +649,7 @@
  "160135": {
   "age": "초등학생 이상 관람가능",
   "contact": "02-3477-2805",
-  "fetched": "2026-11-17",
+  "fetched": "2026-12-02",
   "homepage": "https://www.seochocf.or.kr/site/main/seocho/show/view?show_idx=1021",
   "hours": "금 19:30",
   "price": "R석 2만원 S석 1만5천원",
@@ -694,7 +703,7 @@
  "160153": {
   "age": "이공계 진학을 꿈꾸는 청소년 및 과학을 좋아하는 누구나",
   "contact": "02-970-4581",
-  "fetched": "2026-11-17",
+  "fetched": "2026-12-02",
   "homepage": "https://science.seoul.go.kr/sciEdu/talk/read?menuId=73&progMstId=2418",
   "hours": "15:00",
   "price": "무료",
@@ -727,31 +736,13 @@
   "price": "10,000원",
   "v": 2
  },
- "160167": {
-  "age": "초등학생 이상",
-  "contact": "02.455.1079",
-  "fetched": "2026-11-17",
-  "homepage": "https://booking.naver.com/booking/12/bizes/1771078",
-  "hours": "14:00 / 19:00",
-  "price": "10,000원",
-  "v": 2
- },
  "160170": {
   "age": "누구나",
   "apply": "- 관람: 전석 무료 (홈페이지 사전 예약, 11월 21일 오전 10시 오픈)",
   "contact": "홈페이지 참고",
-  "fetched": "2026-11-17",
+  "fetched": "2026-12-02",
   "homepage": "https://orbisflute.com/reserve/2026-12-05-rewind",
   "hours": "18:00~20:00",
-  "price": "무료",
-  "v": 2
- },
- "160172": {
-  "age": "누구나",
-  "contact": "02-357-0100 (내선 3번)",
-  "fetched": "2026-11-17",
-  "homepage": "https://www.eplib.or.kr/gsvlib/menu/11020/bbs/20001/bbsPostDetail.do?bbsPostIdx=236302&manageCd=MI",
-  "hours": "12:00~14:30",
   "price": "무료",
   "v": 2
  },
@@ -764,19 +755,10 @@
   "price": "1인 5,000원 (36개월 미만 유아 무료, 65세 이상 어르신도 사전예약 필수)",
   "v": 2
  },
- "160178": {
-  "age": "디자인과 기술력을 가진 기업 누구나",
-  "contact": "02-2051-3001",
-  "fetched": "2026-11-17",
-  "homepage": "https://www.kidp.or.kr/?menuno=1202&bbsno=19320&siteno=16&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D",
-  "hours": "10:00~18:00",
-  "price": "무료",
-  "v": 2
- },
  "160194": {
   "age": "누구나",
   "contact": "02-425-1077",
-  "fetched": "2026-11-17",
+  "fetched": "2026-12-02",
   "homepage": "https://archivist.kr/exi?m=gov&i=1793311494",
   "hours": "화-일요일 10:00~18:00",
   "price": "3,000~5,000원",
@@ -786,7 +768,7 @@
   "age": "누구나",
   "apply": "참여 방법 : 네이버 사전 예약 * 11.17.(화) 예약 오픈 예정",
   "contact": "02-970-4500",
-  "fetched": "2026-11-17",
+  "fetched": "2026-12-02",
   "homepage": "https://science.seoul.go.kr/special/special/read?menuId=67&progMstId=2422",
   "hours": "10:00~20:00 (월요일 휴관)",
   "price": "무료",
@@ -795,7 +777,7 @@
  "160206": {
   "age": "프로그램별 상이",
   "contact": "02-3431-9784",
-  "fetched": "2026-11-17",
+  "fetched": "2026-12-02",
   "homepage": "https://blog.naver.com/exp_space_hosu/224474314422",
   "hours": "프로그램별 상이",
   "price": "무료",
@@ -805,7 +787,7 @@
   "age": "초등학교 3학년 이상 ~ 성인",
   "apply": "현장예약 : 매 시간 30분 시작 (현장예약 접수는 오후 12시 30분부터 3층 로비에서 진행될 예정입니다.) 사전 예약 일정 안내 : 11월 24일 오전 10시 예약 오픈",
   "contact": "02-970-4581",
-  "fetched": "2026-11-17",
+  "fetched": "2026-12-02",
   "homepage": "https://science.seoul.go.kr/sciEdu/experience/read?menuId=70&progMstId=2420",
   "hours": "13:00~17:00",
   "price": "팀당 3,000원",
@@ -1056,12 +1038,66 @@
   "price": "무료",
   "v": 2
  },
+ "160314": {
+  "age": "어린이, 청소년 등 누구나",
+  "contact": "1600-6261",
+  "fetched": "2026-12-02",
+  "homepage": "https://www.ntck.or.kr/ko/performance/info/257339",
+  "hours": "평일 19:30｜토 15:00·19:00｜일 15:00 (월 공연없음) ※ 12.9.(수) 15시 유스데이",
+  "price": "무료",
+  "v": 2
+ },
+ "160315": {
+  "age": "누구나",
+  "contact": "02-940-4891",
+  "fetched": "2026-12-02",
+  "homepage": "https://rise.dongduk.ac.kr/el/info/info_form.acl?b=G01&t=2&artl_num=1915",
+  "hours": "12:00~19:00",
+  "price": "무료",
+  "v": 2
+ },
+ "160318": {
+  "age": "프로그램별 상이",
+  "contact": "02-3141-7053",
+  "fetched": "2026-12-02",
+  "homepage": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13730",
+  "hours": "프로그램별 상이",
+  "price": "무료",
+  "v": 2
+ },
+ "160328": {
+  "age": "누구나",
+  "contact": "02-2286-3410",
+  "fetched": "2026-12-02",
+  "homepage": "https://museum.seoul.go.kr/cgcm/board/NR_boardView.do?bbsCd=1002&seq=20261102161113083",
+  "hours": "화-일요일 9:00~18:00 *17:30 입장마감 / 휴관일: 월요일, 1월 1일",
+  "price": "무료",
+  "v": 2
+ },
+ "160335": {
+  "age": "초등학생이상 관람가능",
+  "contact": "02-3477-2805",
+  "fetched": "2026-12-02",
+  "homepage": "https://www.seochocf.or.kr/site/main/seocho/show/view?show_idx=1025",
+  "hours": "목 19:30",
+  "price": "R석 : 2만원 S석 : 1만5천원",
+  "v": 2
+ },
  "160338": {
   "age": "누구나",
   "contact": "1800-4746",
   "fetched": "2026-11-27",
   "homepage": "https://www.moveseoul.kr/",
   "hours": "11:00~20:30",
+  "price": "무료",
+  "v": 2
+ },
+ "160382": {
+  "age": "누구나",
+  "contact": "02-120",
+  "fetched": "2026-12-02",
+  "homepage": "https://www.winta.co.kr/program-festivals#festival-3",
+  "hours": "2026.12.31.(목) 23:15 ~ 2027.1.1.(금) 00:25",
   "price": "무료",
   "v": 2
  }
