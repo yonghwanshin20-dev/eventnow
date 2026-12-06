@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-05T01:45:16.787939+00:00",
-  "total": 7288,
+  "generated_at": "2026-12-06T00:55:12.193502+00:00",
+  "total": 7283,
   "by_source": {
     "attraction": 4548,
     "city_calendar": 15,
     "culture_portal": 656,
     "curated": 240,
     "kfes": 142,
-    "local_culture": 151,
+    "local_culture": 144,
     "mcst_festival": 28,
-    "popply": 616,
+    "popply": 617,
     "public_data": 159,
     "seoul_api": 169,
     "seoul_portal": 111,
-    "seoul_reservation": 381,
+    "seoul_reservation": 382,
     "venue_fair": 72
   },
   "run": {
@@ -31,12 +31,12 @@
       "seoulportal",
       "venue"
     ],
-    "inserted": 156,
-    "updated": 4513,
+    "inserted": 125,
+    "updated": 4511,
     "corrected": 0,
-    "deduplicated": 116,
-    "withdrawn": 29,
-    "pruned": 4,
+    "deduplicated": 114,
+    "withdrawn": 16,
+    "pruned": 0,
     "rejected": 0,
     "source_errors": {
       "seoulportal": "PermissionError: robots.txt disallows https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do"
