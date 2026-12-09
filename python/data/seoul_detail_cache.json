@@ -904,7 +904,7 @@
  "160274": {
   "age": "누구나",
   "contact": "[전시문의] 02-2124-8968  [관람문의] 02-2124-8868",
-  "fetched": "2026-11-20",
+  "fetched": "2026-12-09",
   "homepage": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
   "hours": "화-목 10:00~20:00 / 금 10:00~21:00 *상세 시간은 홈페이지 참고",
   "price": "무료",
@@ -1209,6 +1209,24 @@
   "price": "무료",
   "v": 2
  },
+ "160391": {
+  "age": "누구나",
+  "contact": "02-307-6030(내선 303, 304)",
+  "fetched": "2026-12-09",
+  "homepage": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238718&manageCd=MB&searchTarget=&searchStatus=OPEN",
+  "hours": "9:00~20:00",
+  "price": "무료",
+  "v": 2
+ },
+ "160395": {
+  "age": "누구나(신청자)",
+  "contact": "02-570-8081/8083",
+  "fetched": "2026-12-09",
+  "homepage": "https://childhosp.seoul.go.kr/hospital-infomation#view/470788",
+  "hours": "19:00",
+  "price": "무료",
+  "v": 2
+ },
  "160400": {
   "age": "만 13세 이상 관람가 (만 12세 미만 입장불가)",
   "contact": "02-3274-8600 [문의1번] 평일 9:00~18:00 (토,일 공휴일 휴무)",
@@ -1272,12 +1290,75 @@
   "price": "전석 1만원",
   "v": 2
  },
+ "160409": {
+  "age": "누구나",
+  "contact": "02-797-9989",
+  "fetched": "2026-12-09",
+  "homepage": "https://omg-kr.com/EnDrAgeless",
+  "hours": "13:00 ~ 18:00 (월 휴관)",
+  "price": "무료",
+  "v": 2
+ },
+ "160413": {
+  "age": "누구나",
+  "contact": "02-595-4077",
+  "fetched": "2026-12-09",
+  "homepage": "https://www.instagram.com/p/DfgiYIJo0oI/",
+  "hours": "체험코너: 15:00~17:00, 콘서트: 17:00~18:30",
+  "price": "무료",
+  "v": 2
+ },
+ "160430": {
+  "age": "도서관 이용자 누구나",
+  "contact": "02-307-6030(내선 301, 302)",
+  "fetched": "2026-12-09",
+  "homepage": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238736&manageCd=MB&searchTarget=&searchStatus=OPEN",
+  "hours": "09:00-18:00",
+  "price": "무료",
+  "v": 2
+ },
+ "160432": {
+  "age": "만 7세이상 누구",
+  "contact": "1544-1555",
+  "fetched": "2026-12-09",
+  "homepage": "https://nol.yanolja.com/ticket/products/26016973",
+  "hours": "금요일 19:30~21:00, 토요일 17:00~18:30",
+  "price": "50,000원",
+  "v": 2
+ },
+ "160433": {
+  "age": "누구나",
+  "contact": "02-351-8534",
+  "fetched": "2026-12-09",
+  "homepage": "https://museum.ep.go.kr/exhibit/special_scheduled.asp?page=v&seq=37",
+  "hours": "10:00~18:00",
+  "price": "무료",
+  "v": 2
+ },
  "160435": {
   "age": "누구나",
   "contact": "02-778-1026~7",
   "fetched": "2026-12-04",
   "homepage": "http://www.imhs.co.kr/event/sboard_read.html?seq=471&page=1",
   "hours": "15:00",
+  "price": "무료",
+  "v": 2
+ },
+ "160458": {
+  "age": "누구나",
+  "contact": "02-956-3100 / 070-7718-8136",
+  "fetched": "2026-12-09",
+  "homepage": "https://www.geuntae.co.kr/Exhibit_Current/view/244",
+  "hours": "주중 9:00~18:00 / 주말 9:00~17:00",
+  "price": "무료",
+  "v": 2
+ },
+ "160464": {
+  "age": "누구나",
+  "contact": "02-6324-1400",
+  "fetched": "2026-12-09",
+  "homepage": "https://www.seoul.go.kr/seoulgallery/www/bbs/view.do?key=2509020018&pstSn=931",
+  "hours": "프로그램별 상이",
   "price": "무료",
   "v": 2
  }
