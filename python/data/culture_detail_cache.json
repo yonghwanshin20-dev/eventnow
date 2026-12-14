@@ -2894,64 +2894,28 @@
   "price": "전석 20,000원",
   "v": 2
  },
- "407973": {
-  "address": "서울특별시 강남구 선릉로 668 강남문화재단",
-  "age": "전체연령",
-  "fetched": "2026-11-29",
-  "homepage": "http://www.gfac.kr/",
-  "hours": "화요일-금요일 11:00-17:00, 토요일 12:00-17:00",
-  "price": "무료",
-  "v": 2
- },
  "407977": {
   "address": "충청남도 서천군 장항읍 장산로101번길 75 국립해양생물자원관 씨큐리움",
   "age": "전체연령",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-14",
   "homepage": "https://blog.naver.com/seocheonpr/223330240783",
   "hours": "09:30 ~ 18:00",
   "price": "성인 3,000원 / 청소년 2,000원 / 어린이 1,000원",
   "v": 2
  },
- "407979": {
-  "address": "전남광주통합특별시 무안군 삼향읍 초의길 7 무안군오승우미술관",
-  "age": "전체연령",
-  "fetched": "2026-11-29",
-  "homepage": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e0486850-538f-41e1-b3d4-3dd9cb03a2e0",
-  "hours": "09:00 ~ 17:30",
-  "price": "무료",
-  "v": 2
- },
- "407980": {
-  "address": "전남광주통합특별시 무안군 삼향읍 초의길 7 무안군오승우미술관",
-  "age": "전체연령",
-  "fetched": "2026-11-29",
-  "homepage": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e0486850-538f-41e1-b3d4-3dd9cb03a2e0",
-  "hours": "09:00 ~ 17:30",
-  "price": "무료",
-  "v": 2
- },
  "408051": {
   "address": "서울특별시 서초구 효령로72길 60 한전아트센터",
   "age": "8세 이상 관람가",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-14",
   "homepage": "http://home.kepco.co.kr/kepco/AR/main.do?menuCd=FN10",
   "hours": "금요일 19:30, 토·일요일 15:00",
   "price": "R 90,000원 / S 70,000원 / A 50,000원",
   "v": 2
  },
- "408052": {
-  "address": "강원특별자치도 고성군 간성읍 수성로 3 달홀문화센터 2층, 달홀영화관",
-  "age": "전체연령",
-  "fetched": "2026-11-29",
-  "homepage": "-",
-  "hours": "10:00~18:00",
-  "price": "무료",
-  "v": 2
- },
  "408057": {
   "address": "부산광역시 해운대구 좌동로 162 아세안문화원",
   "age": "전체연령",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-14",
   "homepage": "http://ach.or.kr",
   "hours": "화-일 10:00-18:00 / 월요일·공휴일 휴관",
   "price": "무료",
@@ -2960,7 +2924,7 @@
  "408058": {
   "address": "울산광역시 중구 미술관길 72 울산시립미술관",
   "age": "전체연령",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-14",
   "homepage": "https://www.ulsan.go.kr/s/uam/main.ulsan",
   "hours": "화-일 10:00-18:00 / 문화가 있는 날(매주 수요일) 10:00-20:00 / 월요일 휴관 / 1월1일 휴관",
   "price": "성인 1,000원 / 대학생, 군인, 예술인 700원 / 울산시민 500원",
@@ -2969,7 +2933,7 @@
  "408059": {
   "address": "대구광역시 수성구 청호로 321 국립대구박물관",
   "age": "전체연령",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-14",
   "homepage": "https://daegu.museum.go.kr/",
   "hours": "화-일 09:00-18:00 / 월요일 휴관",
   "price": "무료",
@@ -2978,7 +2942,7 @@
  "408060": {
   "address": "대구광역시 수성구 미술관로 40 대구미술관",
   "age": "전체연령",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-14",
   "homepage": "https://daeguartmuseum.or.kr/",
   "hours": "4-10월 10:00-19:00 / 11-3월 10:00-18:00 / 매주 월요일 휴관",
   "price": "성인 1,000원 / 소년, 청년, 대학생, 군인, 예술인 700원",
@@ -2987,7 +2951,7 @@
  "408061": {
   "address": "경기도 용인시 기흥구 백남준로 10 백남준아트센터",
   "age": "전체연령",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-14",
   "homepage": "http://njp.ggcf.kr/",
   "hours": "화-일 10:00-18:00 / 월요일 휴관",
   "price": "무료",
@@ -2995,19 +2959,10 @@
  },
  "408077": {
   "address": "서울특별시 중구 을지로 281 동대문디자인플라자(DDP)",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-14",
   "homepage": "http://www.ddp.or.kr/",
   "hours": "10:00-20:00 / 월요일 휴관",
   "price": "무료",
-  "v": 2
- },
- "408086": {
-  "address": "서울특별시 종로구 창경궁로35길 21 지하 1층",
-  "age": "만13세 이상",
-  "fetched": "2026-11-29",
-  "homepage": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8cd70b82-5320-4ea0-b13f-7ccc59c7c660",
-  "hours": "평일 19:30 / 주말 오후 15시 / 화 공연없음",
-  "price": "전석 40,000원",
   "v": 2
  },
  "408103": {
@@ -3276,7 +3231,7 @@
  },
  "408401": {
   "address": "경기",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-14",
   "homepage": "https://www.swcf.or.kr/?p=29_view&idx=3031&listUrl=29&curYear=2026&curMonth=11&searchDetail_flag=&page=1",
   "v": 2
  },
@@ -3508,6 +3463,15 @@
   "price": "전석 40,000원",
   "v": 2
  },
+ "409218": {
+  "address": "서울특별시 종로구 동숭길 78 울씨어터",
+  "age": "만 18세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.instagram.com/codellarthall_official/",
+  "hours": "월요일 ~ 금요일(19:00), 토요일(15:00,18:00), 일요일(14:00,17:00)",
+  "price": "전석 60,000원",
+  "v": 2
+ },
  "409222": {
   "address": "서울특별시 종로구 동숭길 74 지층",
   "fetched": "2026-11-30",
@@ -3677,6 +3641,15 @@
   "price": "전석 50,000원",
   "v": 2
  },
+ "409462": {
+  "address": "서울특별시 종로구 창경궁로35길 7 연극실험실 혜화동 1번지",
+  "age": "만 15세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.facebook.com/hhdlab",
+  "hours": "월요일(19:30), 수요일 ~ 금요일(19:30), 토요일 ~ 일요일(17:00)",
+  "price": "전석 35,000원",
+  "v": 2
+ },
  "409463": {
   "address": "경상남도 창원시 의창구 용지로 296 경남도립미술관",
   "age": "전체연령",
@@ -3821,6 +3794,15 @@
   "price": "사전예약 20,000원",
   "v": 2
  },
+ "409727": {
+  "address": "서울특별시 서초구 남부순환로 2406 예술의전당",
+  "age": "8세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "http://www.sac.or.kr/",
+  "hours": "화요일 ~ 금요일(19:30), 토요일(15:00,19:30), 일요일(14:00,18:30), HOL(14:00,18:30)",
+  "price": "R석 88,000원, S석 77,000원, A석 55,000원",
+  "v": 2
+ },
  "409748": {
   "address": "서울특별시 마포구 월드컵로26길 39 시민공간 나루 B2",
   "age": "만 15세 이상",
@@ -3828,6 +3810,15 @@
   "homepage": "http://cafe.naver.com/sungmisantheater.cafe",
   "hours": "목요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00)",
   "price": "전석 30,000원",
+  "v": 2
+ },
+ "409749": {
+  "address": "경기도 광주시 회안대로 891 광주시문화재단 남한산성아트홀",
+  "age": "5세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.nsart.or.kr/index.do",
+  "hours": "목요일(19:30)",
+  "price": "R석 20,000원, S석 10,000원",
   "v": 2
  },
  "409756": {
@@ -3855,6 +3846,24 @@
   "homepage": "http://www.nonsan.go.kr/arthall/",
   "hours": "금요일(13:30,19:00)",
   "price": "전석 10,000원",
+  "v": 2
+ },
+ "409769": {
+  "address": "경상남도 창원시 마산합포구 오동동14길 62 빨간객석 소극장",
+  "age": "19세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.instagram.com/red_theater_",
+  "hours": "금요일(19:30), 토요일 ~ 일요일(16:00,19:30)",
+  "price": "전석 25,000원",
+  "v": 2
+ },
+ "409770": {
+  "address": "서울특별시 종로구 돈화문로 88-1 지하1층",
+  "age": "만 12세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=6e6fd247-355b-4dde-be3d-ad0c05cd420e",
+  "hours": "금요일(20:00), 토요일 ~ 일요일(15:00,19:00)",
+  "price": "전석 30,000원",
   "v": 2
  },
  "409771": {
@@ -3932,6 +3941,15 @@
   "homepage": "http://www.uac.or.kr",
   "hours": "토요일(15:00)",
   "price": "전석무료",
+  "v": 2
+ },
+ "409878": {
+  "address": "충청북도 청주시 서원구 수곡로 28 두진하트리움상가 지하 문화공간 새벽",
+  "age": "만 12세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "http://cafe.daum.net/sabyuk/",
+  "hours": "수요일 ~ 금요일(19:30), 토요일(16:00)",
+  "price": "성인 20,000원, 청소년 15,000원",
   "v": 2
  },
  "409881": {
@@ -4063,6 +4081,24 @@
   "homepage": "https://www.sejongpac.or.kr/dfac/main/contents.do?menuNo=1200023",
   "hours": "토요일 ~ 일요일(11:00,14:00,16:30)",
   "price": "전석 40,000원",
+  "v": 2
+ },
+ "410109": {
+  "address": "경상남도 함안군 가야읍 함안대로 619-1 함안문화예술회관",
+  "age": "3세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.haman.go.kr/art.web",
+  "hours": "수요일(10:30)",
+  "price": "전석무료",
+  "v": 2
+ },
+ "410110": {
+  "address": "서울특별시 종로구 대학로8길 7 아르코예술극장",
+  "age": "14세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://theater.arko.or.kr/home/display/region/content/JSVFQzZaM2UwbEpMRDk5cjU4Q25WV2QrZ2NTREtWaHNybHEvNVJ1b1JDQW9xQT0=",
+  "hours": "금요일(19:30), 토요일 ~ 일요일(15:00,19:00)",
+  "price": "전석 30,000원",
   "v": 2
  },
  "410112": {
@@ -4247,6 +4283,32 @@
   "price": "전석 18,900원",
   "v": 2
  },
+ "410288": {
+  "address": "충청남도 예산군 삽교읍 도청대로 600 충청남도 문화예술회관",
+  "age": "만 14세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://art.chungnam.go.kr/",
+  "hours": "화요일(19:30)",
+  "price": "R석 30,000원, S석 25,000원, A석 20,000원",
+  "v": 2
+ },
+ "410301": {
+  "address": "경상남도 산청군 금서면 친환경로2631번길 12 문화예술회관",
+  "fetched": "2026-12-14",
+  "homepage": "http://www.sancheong.go.kr/www/contents.do?key=232",
+  "hours": "금요일(17:00), 토요일(14:00)",
+  "price": "전석 10,000원",
+  "v": 2
+ },
+ "410302": {
+  "address": "강원특별자치도 원주시 중앙로 89 중앙청소년문화의집",
+  "age": "만 6세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://kopis.or.kr/por/db/prfplc/prfplcView.do?menuId=MNU_00021&mt10Id=FC001279",
+  "hours": "목요일 ~ 금요일(19:00)",
+  "price": "전석 10,000원",
+  "v": 2
+ },
  "410321": {
   "address": "서울특별시 종로구 이화장길 46 (이화동)",
   "age": "만 15세 이상",
@@ -4355,6 +4417,15 @@
   "price": "전석무료",
   "v": 2
  },
+ "410431": {
+  "address": "서울특별시 종로구 대학로8가길 129 미마지아트센터",
+  "age": "12세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://culture.seoul.go.kr/culture/culture/cultureSpace/view.do?facCode=102578&menuNo=200025",
+  "hours": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00)",
+  "price": "전석 40,000원",
+  "v": 2
+ },
  "410437": {
   "address": "부산광역시 부산진구 당감서로94번길 8 (부암동)",
   "fetched": "2026-12-03",
@@ -4397,11 +4468,29 @@
   "price": "VIP석 50,000원, R석 40,000원, S석 30,000원, S2석 30,000원, A2석 20,000원",
   "v": 2
  },
+ "410491": {
+  "address": "서울특별시 종로구 이화장길 78 지하1층",
+  "age": "만 7세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://blog.naver.com/magicjsm73",
+  "hours": "화요일(19:30)",
+  "price": "전석 50,000원",
+  "v": 2
+ },
  "410500": {
   "address": "강원특별자치도 양구군 양구읍 중심로 110-2",
   "fetched": "2026-12-11",
   "hours": "일요일(16:00)",
   "price": "전석무료",
+  "v": 2
+ },
+ "410514": {
+  "address": "서울특별시 종로구 창덕궁길 29-6 북촌창우극장",
+  "age": "만 12세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://blog.naver.com/changwoo3809",
+  "hours": "목요일 ~ 금요일(19:30), 토요일(17:00), 일요일(15:00)",
+  "price": "전석 30,000원",
   "v": 2
  },
  "410517": {
@@ -4418,6 +4507,15 @@
   "homepage": "https://osan.go.kr/arts/main.do",
   "hours": "화요일 ~ 금요일(10:30)",
   "price": "전석 10,000원",
+  "v": 2
+ },
+ "410525": {
+  "address": "서울특별시 종로구 혜화로 8 동숭무대 소극장",
+  "age": "만 15세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "http://cafe.naver.com/dsstage",
+  "hours": "목요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00,18:00)",
+  "price": "전석 30,000원",
   "v": 2
  },
  "410545": {
@@ -4509,6 +4607,15 @@
   "homepage": "https://culture.seoul.go.kr/culture/culture/cultureSpace/view.do?facCode=102569&menuNo=200119",
   "hours": "수요일 ~ 금요일(19:30), 토요일(15:00,19:00), 일요일(15:00)",
   "price": "전석 35,000원",
+  "v": 2
+ },
+ "410729": {
+  "address": "부산광역시 수영구 광남로 157 (광안동) 2층 유어타입 본점",
+  "age": "만 15세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://yourtype.kr/",
+  "hours": "월요일 ~ 금요일(19:30), 토요일 ~ 일요일(19:30), HOL(19:30)",
+  "price": "10주년 뽈뽀(문어) SET 135,000원, 10주년 스테이크 SET 99,000원",
   "v": 2
  },
  "410749": {
@@ -4641,6 +4748,15 @@
   "price": "전석 10,000원",
   "v": 2
  },
+ "410917": {
+  "address": "서울특별시 마포구 와우산로13길 21 (상수동)",
+  "age": "19세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.instagram.com/social_club_ill",
+  "hours": "목요일 ~ 금요일(20:00), 토요일(17:00,20:00)",
+  "price": "전석 30,000원",
+  "v": 2
+ },
  "410925": {
   "address": "경상남도 창원시 성산구 창이대로460번길 11 (용호동)",
   "age": "만 12세 이상",
@@ -4656,6 +4772,15 @@
   "homepage": "http://www.cocobau.com/",
   "hours": "수요일(19:30)",
   "price": "전석무료",
+  "v": 2
+ },
+ "410929": {
+  "address": "서울특별시 성북구 성북로5길 9-3 일신빌딩 지하 1층",
+  "age": "만 14세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.instagram.com/yohangza1997/",
+  "hours": "수요일 ~ 목요일(19:30), 토요일 ~ 일요일(16:00)",
+  "price": "전석 40,000원",
   "v": 2
  },
  "410930": {
@@ -4700,6 +4825,15 @@
   "homepage": "https://www.ks.ac.kr",
   "hours": "토요일(15:00,19:00)",
   "price": "전석 20,000원",
+  "v": 2
+ },
+ "411000": {
+  "address": "서울특별시 종로구 대학로8길 7 아르코예술극장",
+  "age": "12세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://theater.arko.or.kr/home/display/region/content/JSVFYXA3bFg3aTA0RjNHeVNSOVoxUTgyUGR6TkNBRnlLeXo4V1B3SE9aZkRtYz0=",
+  "hours": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00), HOL(15:00)",
+  "price": "R석 50,000원, S석 30,000원",
   "v": 2
  },
  "411001": {
@@ -5543,6 +5677,32 @@
   "price": "전석 30,000원",
   "v": 2
  },
+ "412656": {
+  "address": "충청남도 청양군 청양읍 문화예술로 187 청양문예회관",
+  "age": "14세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "http://art.cheongyang.go.kr/art.do",
+  "hours": "목요일(19:30)",
+  "price": "전석 10,000원",
+  "v": 2
+ },
+ "412665": {
+  "address": "부산광역시 남구 수영로 지하 242 대연지하철역사 공간소극장",
+  "age": "만 12세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "http://cafe.naver.com/ggtheater",
+  "hours": "화요일 ~ 금요일(19:30), 토요일(16:00)",
+  "price": "전석 30,000원",
+  "v": 2
+ },
+ "412670": {
+  "address": "강원특별자치도 원주시 중앙로 27 어울림소극장",
+  "fetched": "2026-12-14",
+  "homepage": "https://cafe.naver.com/awoollimtheater.cafe",
+  "hours": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(16:00), HOL(16:00)",
+  "price": "전석 20,000원",
+  "v": 2
+ },
  "412691": {
   "address": "전남광주통합특별시 순천시 삼산로 16 순천문화예술회관",
   "age": "8세 이상",
@@ -5606,6 +5766,23 @@
   "homepage": "https://soorimcf.or.kr/",
   "hours": "월~토요일 11~18시",
   "price": "무료",
+  "v": 2
+ },
+ "412807": {
+  "address": "서울특별시 관악구 관악로 1 서울대학교",
+  "age": "만 8세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.snu.ac.kr/",
+  "hours": "금요일(20:00)",
+  "price": "전석 15,000원",
+  "v": 2
+ },
+ "412812": {
+  "address": "서울특별시 서대문구 연희맛로 2-3 지하1층 연희예술극장",
+  "fetched": "2026-12-14",
+  "homepage": "https://yeonheeart.com/",
+  "hours": "금요일(19:30), 토요일 ~ 일요일(15:00)",
+  "price": "전석 20,000원",
   "v": 2
  },
  "412820": {
@@ -5878,10 +6055,99 @@
   "price": "정가 45,000원",
   "v": 2
  },
+ "413311": {
+  "address": "서울특별시 종로구 동숭4길 4 (동숭동)",
+  "age": "15세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "-",
+  "hours": "수요일 ~ 금요일(20:00), 토요일 ~ 일요일(20:00)",
+  "price": "전석 30,000원",
+  "v": 2
+ },
+ "413313": {
+  "address": "부산광역시 남구 유엔평화로76번길 1 부산문화회관",
+  "age": "7세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "http://www.bscc.or.kr/main/",
+  "hours": "수요일(19:30)",
+  "price": "전석무료",
+  "v": 2
+ },
  "413344": {
   "address": "서울",
   "fetched": "2026-12-12",
   "homepage": "https://ddmac.or.kr/sub09/sub03.php",
+  "v": 2
+ },
+ "413345": {
+  "address": "강원특별자치도 동해시 평원로 15 동해문화예술회관",
+  "age": "전체연령",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.facebook.com/pages/%EB%8F%99%ED%95%B4%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%9A%8C%EA%B4%80/516522335039320",
+  "hours": "평일 9:00~21:00 토 10:00~18:00",
+  "price": "무료",
+  "v": 2
+ },
+ "413351": {
+  "address": "서울",
+  "fetched": "2026-12-14",
+  "homepage": "https://hanokmaeul.co.kr/",
+  "v": 2
+ },
+ "413354": {
+  "address": "서울특별시 성북구 동소문로2길 31 (동소문동2가)",
+  "fetched": "2026-12-14",
+  "hours": "금 18시, 토 17시",
+  "price": "20,000원",
+  "v": 2
+ },
+ "413373": {
+  "address": "서울특별시 광진구 능동로19길 23 지하1층 101호",
+  "age": "만 12세 이상",
+  "fetched": "2026-12-14",
+  "homepage": "https://serlem.modoo.at/",
+  "hours": "월요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00,18:00), HOL(15:00,18:00)",
+  "price": "전석 50,000원",
+  "v": 2
+ },
+ "413377": {
+  "address": "서울특별시 성북구 성북로 8 (동소문동1가)",
+  "age": "만 13세 이상 관람가",
+  "fetched": "2026-12-14",
+  "homepage": "https://stccenter.or.kr/",
+  "hours": "평일 오후 7시 30분 · 토·일 오후 3시 · 월요일 공연 없음 *12월 25일(금) 오후 6시",
+  "price": "전석 4만원",
+  "v": 2
+ },
+ "413379": {
+  "address": "서울특별시 중구 장충단로 59 국립극장",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.ntok.go.kr/ntok/main.do",
+  "hours": "목, 금 19:30 / 토, 일, 화 15:00",
+  "price": "전석 30,000원",
+  "v": 2
+ },
+ "413380": {
+  "address": "서울특별시 중구 장충단로 59 국립극장",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.ntok.go.kr/ntok/main.do",
+  "hours": "화, 목, 금 19:30 / 수 16:00 / 토 14:00, 18:00 / 일·공휴일 14:00",
+  "price": "R석 7만 7천원 / S석 5만 5천원",
+  "v": 2
+ },
+ "413410": {
+  "address": "세종특별자치시 국립박물관로 21 세종예술의전당",
+  "age": "8세 이상 관람가",
+  "fetched": "2026-12-14",
+  "homepage": "https://www.sjac.or.kr/base/main/view",
+  "hours": "목요일 19:30 / 금요일 19:30 / 토, 일요일 14:00, 19:00",
+  "price": "VIP석 18만원 / 젤리클석 18만원 / R석 15만원 / S석 12만원 / A석 8만원",
+  "v": 2
+ },
+ "413475": {
+  "address": "부산광역시 해운대구 APEC로 58",
+  "fetched": "2026-12-14",
+  "homepage": "https://art.busan.go.kr/lecetuxre2/view.nm?programno=2277&amp;pagingParms=62f695fc44dc9e7e7901fb6ed7f9f1e10af370af4ad410d3699d50fc7fedc0f2c43831640e5162a0814268",
   "v": 2
  }
 }
