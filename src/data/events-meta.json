@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-14T08:39:59.338712+00:00",
-  "total": 7417,
+  "generated_at": "2026-12-15T14:44:07.474334+00:00",
+  "total": 7442,
   "by_source": {
     "attraction": 4548,
     "city_calendar": 15,
-    "culture_portal": 729,
+    "culture_portal": 732,
     "curated": 224,
     "kfes": 132,
-    "local_culture": 155,
+    "local_culture": 161,
     "mcst_festival": 29,
-    "popply": 674,
+    "popply": 677,
     "public_data": 158,
-    "seoul_api": 193,
+    "seoul_api": 205,
     "seoul_portal": 113,
     "seoul_reservation": 365,
-    "venue_fair": 82
+    "venue_fair": 83
   },
   "run": {
     "status": "partial",
@@ -31,11 +31,11 @@
       "seoulportal",
       "venue"
     ],
-    "inserted": 137,
-    "updated": 4506,
+    "inserted": 159,
+    "updated": 4511,
     "corrected": 0,
-    "deduplicated": 105,
-    "withdrawn": 15,
+    "deduplicated": 110,
+    "withdrawn": 24,
     "pruned": 0,
     "rejected": 1,
     "source_errors": {
