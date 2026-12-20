@@ -49812,7 +49812,7 @@
     "booking_required": false,
     "apply_start": null,
     "apply_end": null,
-    "price_info": "프로그램별 상이",
+    "price_info": "상세",
     "thumbnail_url": null,
     "official_link": "https://seouleoullim.or.kr/site/course/list?t=CT",
     "tags": [
@@ -49826,10 +49826,10 @@
     "status": "ongoing",
     "source": "seoul_portal",
     "source_id": "160139",
-    "content_hash": "548d9b1066fa5f5d7ddeb8dc8a0983e1aaa702b0f1c4bc80daf3b8fd8ea9a535",
+    "content_hash": "c655be778d4997225b3e64ee92e107476a580d3ba5394a7c8553b02800a01181",
     "id": "evt-1fa704a1e5",
     "created_at": "2026-11-09T07:46:09.551454+00:00",
-    "updated_at": "2026-11-09T07:46:09.551454+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
     "dong": "등촌1동"
   },
   {
@@ -69967,15 +69967,14 @@
     "booking_required": false,
     "apply_start": null,
     "apply_end": null,
-    "price_info": "무료",
+    "price_info": "상세",
     "thumbnail_url": null,
     "official_link": "https://blog.naver.com/exp_space_hosu/224474314422",
     "tags": [
       "#체험",
       "#교육",
       "#꽃",
-      "#전통",
-      "#무료"
+      "#전통"
     ],
     "place_types": [
       "nature"
@@ -69983,10 +69982,10 @@
     "status": "ongoing",
     "source": "seoul_portal",
     "source_id": "160206",
-    "content_hash": "9f1059153cb04d43c120e9bfd28a251e44d151fadf0aeb581f16e8b860e116dd",
+    "content_hash": "39d72babe134f35030b90067f7b205a16af3278b28f5e17ead40dc0794154469",
     "id": "evt-07888d292a",
     "created_at": "2026-11-17T14:10:20.276131+00:00",
-    "updated_at": "2026-11-17T14:10:20.276131+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
     "dong": "잠실3동"
   },
   {
@@ -108982,6 +108981,50 @@
     "dong": "서교동"
   },
   {
+    "title": "[12월 연말 이벤트] 안녕, 2026! 12월의 도서관 일기장",
+    "category": "kids_experience",
+    "description": "고양시도서관 프로그램이에요. 대상: 누구나 장소: 마두도서관 시간: 09:00~22:00 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-31",
+    "location_name": "마두도서관",
+    "address": "경기도 고양시 일산동구 일산로 355(마두동)",
+    "latitude": 37.6667148445,
+    "longitude": 126.7820551898,
+    "region": "경기도",
+    "district": "고양시",
+    "is_family_friendly": true,
+    "target_age_group": "all",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "무료",
+    "thumbnail_url": null,
+    "official_link": "https://www.goyanglib.or.kr/center/menu/10045/program/30013/lectureDetail.do?lectureIdx=529713",
+    "tags": [
+      "#교육",
+      "#실내",
+      "#무료"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "ongoing",
+    "source": "local_culture",
+    "source_id": "goyanglib-529713",
+    "content_hash": "fb4a349d46bc14ca4dfa4e38192b5d24dd500ec40ea8bb51c0acc796d66ce55e",
+    "id": "evt-c9064d79b4",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "마두1동"
+  },
+  {
     "title": "국립강릉원주대학교 조형예술·디자인학과 사제동행전",
     "category": "exhibition",
     "description": "강릉아트센터 제1전시실에서 열리는 전시예요. 문의 010-8611-2313\n운영 시간 10:00~18:00",
@@ -113976,6 +114019,50 @@
     "dong": "주엽동"
   },
   {
+    "title": "[구립증산도서관] 연말 기념 [포춘쿠키 속 행운 찾기]",
+    "category": "kids_experience",
+    "description": "구립증산도서관 연말 기념 포춘쿠키 속 행운 찾기 도서관 이용자분들의 따뜻한 연말을 바라며？독서 명언과 행운을 담은 포춘쿠키를 준비했습니다. 하루 한 번, 대출 후 데스크에서 포춘쿠키를 뽑아보세요.？쿠키 속에 작은 선물이 숨어 있답니다! 기간 2026년 12월 19일(토) ~ 12월 31일(목) (소진 시 조기 종료) 대상 도서를 대출한 누구나 장소 2층 종합자료실, 3층 가족열람실, 어린이열람실 데스크 문의 문화홍보팀(02-307-6030 내선 201, 205) ※ 도서관은 공공기관으로서 사업 결과 및 홍보 등의 사회적 기능을 필요\n운영 시간 9:00~20:00",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-31",
+    "location_name": "구립증산도서관",
+    "address": "서울특별시 은평구 증산로5길 6",
+    "latitude": 37.5828094398328,
+    "longitude": 126.907671330325,
+    "region": "서울특별시",
+    "district": "은평구",
+    "is_family_friendly": true,
+    "target_age_group": "all",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "상세",
+    "thumbnail_url": null,
+    "official_link": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=241164&manageCd=MB&searchTarget=&searchStatus=OPEN",
+    "tags": [
+      "#체험",
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "ongoing",
+    "source": "seoul_portal",
+    "source_id": "160571",
+    "content_hash": "93a4aa7076c8c7f4eca7c538fbff3b86fb53b8e7ad483a67e2aa7bee8902f32d",
+    "id": "evt-8d9efb8b22",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "증산동"
+  },
+  {
     "title": "[가족 활동(초등3~6학년 + 양육자)] <우리 가족의 행복한 크리스마스 이야기> 크리스마스 트리 만들기",
     "category": "kids_experience",
     "description": "서울시 공공서비스예약 교육체험 프로그램이에요. 대상: 가족 장소: 거점 8호 우리동네키움센터 (모여Yo) 예약해야 갈 수 있어요.",
@@ -114388,49 +114475,6 @@
     "created_at": "2026-12-18T22:47:35.520442+00:00",
     "updated_at": "2026-12-18T22:47:35.520442+00:00",
     "dong": "행당동"
-  },
-  {
-    "title": "[독서문화] 연말 기념 <포춘쿠키 속 행운 찾기>",
-    "category": "kids_experience",
-    "description": "은평구립도서관 프로그램이에요. 대상: 전연령 장소: 증산정보도서관 2층 종합자료실, 3층 가족열람실, 어린이열람실 시간: 09:00~20:00 도서관 홈페이지에서 신청해야 해요.",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-31",
-    "location_name": "증산정보도서관",
-    "address": "서울특별시 은평구 증산로5길 6",
-    "latitude": 37.58280729,
-    "longitude": 126.9076699,
-    "region": "서울특별시",
-    "district": "은평구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "apply_start": null,
-    "apply_end": null,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.eplib.or.kr/intro/menu/10122/program/30028/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=241164",
-    "tags": [
-      "#교육",
-      "#실내"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ongoing",
-    "source": "local_culture",
-    "source_id": "eplib-241164",
-    "content_hash": "702d586c87b7265761f95462aa97c7cd123e4aedd199b8f02a4af9817ab30f22",
-    "id": "evt-bebdcba66a",
-    "created_at": "2026-12-16T09:01:39.653320+00:00",
-    "updated_at": "2026-12-19T22:01:36.380014+00:00",
-    "dong": "증산동"
   },
   {
     "title": "[영월] 잠자는 숲속의 미녀",
@@ -181209,51 +181253,6 @@
     "apply_end": null
   },
   {
-    "title": "잠실본동 [4분기] 북아트 _ 크리스마스 트리 만들기",
-    "category": "kids_experience",
-    "description": "송파구립도서관 프로그램이에요. 대상: (누구나) 가족: 짝지어 참여하기 장소: 소나무언덕잠실본동도서관 시간: 10:30~12:00",
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20",
-    "location_name": "소나무언덕잠실본동도서관",
-    "address": "서울특별시 송파구 탄천동로 205 (잠실동)",
-    "latitude": 37.50305083,
-    "longitude": 127.0768362,
-    "region": "서울특별시",
-    "district": "송파구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "apply_start": null,
-    "apply_end": null,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.splib.or.kr/intro/menu/10052/program/30014/eventDetail.do?eventIdx=632125",
-    "tags": [
-      "#체험",
-      "#교육",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ongoing",
-    "source": "local_culture",
-    "source_id": "splib-632125",
-    "content_hash": "2c55c21be7d0f3db753bab0ac1422fedbff326551408792b9cd15673ed63f2f3",
-    "id": "evt-5ad9ad4bee",
-    "created_at": "2026-12-09T00:25:14.322006+00:00",
-    "updated_at": "2026-12-09T00:25:14.322006+00:00",
-    "dong": "잠실본동"
-  },
-  {
     "title": "서귀포 김정희 유배지",
     "category": "attraction",
     "description": "서귀포시 대정읍성 동문자리 안쪽에 자리잡은 추사유배지는 조선 후기의 문신이자 서화가였던 추사 김정희(1786∼1856)가 유배생활을 하던 곳이다. 김정희는 영조의 사위였던 김한신(金漢藎)의 증손으로, 조선 순조 19년(1819) 문과에 급제하여 성균관 대사성·이조참판 등의 벼슬을 지냈다. 그러다 조선 헌종 6년(1840) 55세 되던 해에 동지부사로 임명되어 중국행을 앞두고 안동김씨 세력과의 권력 싸움에서 밀려나 제주도로 유배되었다. 유배 초기에 포도청의 부장인 송계순의 집에 머물다가 몇 년 뒤 현재의 유배지로 지정된 강도순의 집으로 이사하였다. 이 집은 1948년 제주도 4·3사건 때 불타버리고 빈 터만 남았다가 1984년 강도순 증손의 고증에 따라 다시 지은 것이다. 김정희는 이 곳에 머물면서 추사체를 완성하고, (국보)를 비롯한 많은 서화를 그렸으며, 제주지방 유생들에게 학문과 서예를 가르치는 등 많은 공적을 남겼다. 추사유배지는 추사 김정희선생이 제주에 남긴 유배 문학의 커다란 문화적 가치 뿐만 아니라 그가 남긴 금석학과 유학, 서학의 의미는 역사적·학술적으로 크게 평가되고 있다.",
@@ -195615,51 +195614,6 @@
     "dong": "곡성읍",
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "어린이 [프로그램] 캐롤과 함께 블록 트리 만들기",
-    "category": "kids_experience",
-    "description": "송파구립도서관 프로그램이에요. 대상: (아동) 초등 2~4학년 15명 장소: 송파어린이도서관 시간: 16:00~17:00",
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20",
-    "location_name": "송파어린이도서관",
-    "address": "서울특별시 송파구 올림픽로 105 (잠실동)",
-    "latitude": 37.51210126,
-    "longitude": 127.0824285,
-    "region": "서울특별시",
-    "district": "송파구",
-    "is_family_friendly": true,
-    "target_age_group": "elementary",
-    "age_min": 8.0,
-    "age_max": 10.0,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "apply_start": null,
-    "apply_end": null,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.splib.or.kr/intro/menu/10052/program/30014/eventDetail.do?eventIdx=632162",
-    "tags": [
-      "#체험",
-      "#교육",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ongoing",
-    "source": "local_culture",
-    "source_id": "splib-632162",
-    "content_hash": "a9e396e6a23c906fb3fa1f056debbd33364254dc3828a61891c52db6d777df16",
-    "id": "evt-6dcd50a720",
-    "created_at": "2026-12-09T00:25:14.322006+00:00",
-    "updated_at": "2026-12-09T00:25:14.322006+00:00",
-    "dong": "잠실동"
   },
   {
     "title": "강화 부근리 지석묘",
@@ -306232,6 +306186,49 @@
     "dong": "동교동"
   },
   {
+    "title": "[배움] (개포하늘꿈X명지대학교 뿌나) 어떻게 이런 속담이 생겼을까",
+    "category": "kids_experience",
+    "description": "강남구립도서관 프로그램이에요. 대상: 초등 3학년 12명 장소: 개포하늘꿈도서관 시간: 16:00~16:50 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "location_name": "개포하늘꿈도서관",
+    "address": "서울특별시 강남구 개포로110길 54",
+    "latitude": 37.4906848274,
+    "longitude": 127.0803669428,
+    "region": "서울특별시",
+    "district": "강남구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": true,
+    "apply_start": "2026-12-07",
+    "apply_end": "2026-12-21",
+    "price_info": null,
+    "thumbnail_url": null,
+    "official_link": "https://library.gangnam.go.kr/intro/menu/10045/program/30013/lectureDetail.do?lectureIdx=34367",
+    "tags": [
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "gnlib-34367",
+    "content_hash": "c8b5f32f9e0d3dc0937b1066955b8f7472a3e84de3d9b7f60bb5df42495e159d",
+    "id": "evt-460599cdb4",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "개포3동"
+  },
+  {
     "title": "제33회 영 아티스트 포럼: 음악가를 위한 지원사업 전략 - 아는 만큼 받는 지원금",
     "category": "festival",
     "description": "코스모스아트홀에서 열리는 행사예요. 문의 (주)스테이지원 02-780-5054\n운영 시간 월요일 15:00",
@@ -306374,22 +306371,21 @@
       "nursing_room": false
     },
     "booking_required": false,
-    "price_info": "무료",
+    "price_info": "상세",
     "thumbnail_url": null,
     "official_link": "https://www.seochocf.or.kr/site/main/seocho/show/view?show_idx=1020",
     "tags": [
       "#실내",
-      "#공연",
-      "#무료"
+      "#공연"
     ],
     "place_types": [],
     "status": "upcoming",
     "source": "seoul_portal",
     "source_id": "159930",
-    "content_hash": "2dd9144493ff70490d94667677d9210021655183502d741dfccbbc566583a0b3",
+    "content_hash": "b6637b8a4cfc4845599e9446a1082df15cb05e1678a1fa6c706f5c1758e748ff",
     "id": "evt-999044f266",
     "created_at": "2026-10-25T03:53:31.544125+00:00",
-    "updated_at": "2026-11-11T07:08:55.885341+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
     "dong": "반포4동",
     "apply_start": null,
     "apply_end": null
@@ -306432,6 +306428,49 @@
     "id": "evt-c226509937",
     "created_at": "2026-12-08T06:29:58.985757+00:00",
     "updated_at": "2026-12-08T06:29:58.985757+00:00"
+  },
+  {
+    "title": "[강남문화재단] 강남합창단 제49회 정기연주회 [Winter wonderland]",
+    "category": "performance",
+    "description": "지휘 김인재 피아노 이정아 엘렉톤 장시온 팀파니 이장용 퍼커션 윤지현, 남지유 콘서트가이드 하지영 2026.12.22. Tue 19:30 광림아트센터 장천홀 관람료 | 전석 1만원 예매처 | yes24 1544-6399 관람연령 | 초등학생 이상 관람가 문의 | 02-6712-0536 주최·주관 | 강남문화재단 후원 | 강남구 우리은행\n운영 시간 19:30",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "location_name": "광림아트센터 장천홀",
+    "address": "서울특별시 강남구 압구정로22길 21",
+    "latitude": 37.5242621122375,
+    "longitude": 127.026542808066,
+    "region": "서울특별시",
+    "district": "강남구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "상세",
+    "thumbnail_url": null,
+    "official_link": "https://www.gangnam.go.kr/office/gfac/board/gfac_perform08/31/view.do?mid=gfac_perform0102",
+    "tags": [
+      "#실내",
+      "#공연"
+    ],
+    "place_types": [
+      "cultural_space"
+    ],
+    "status": "upcoming",
+    "source": "seoul_portal",
+    "source_id": "160556",
+    "content_hash": "1f4e6a5898201f74ed618635ce8c82c29051898065d2c7e32849839a6f27e9cb",
+    "id": "evt-f54a5f4598",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "신사동"
   },
   {
     "title": "2026 제천 겨울왕국 페스티벌 시즌 2",
@@ -307224,6 +307263,51 @@
     "dong": "송포동"
   },
   {
+    "title": "[강동문화재단] 가족음악극 [용궁에서 온 편지]",
+    "category": "performance",
+    "description": "2026 서울문화재단 공연장상주단체육성지원 선정 프로젝트 2026.12. 25.(금) 14:00, 17:00 강동아트센터 소극장 드림 주최 강동문화재단 사단법인 밀레니엄심포니오케스트라 후원 서울특별시 서울문화재단 티켓 전석 50,000원 예매 강동아트센터 문의 강동아트센터 02-440-0500\n운영 시간 14:00 / 17:00",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "location_name": "강동아트센터",
+    "address": "서울 강동구 동남로 870 강동아트센터",
+    "latitude": 37.5512204558342,
+    "longitude": 127.157342546961,
+    "region": "서울특별시",
+    "district": "강동구",
+    "is_family_friendly": true,
+    "target_age_group": "toddler",
+    "age_min": 4.0,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "상세",
+    "thumbnail_url": null,
+    "official_link": "https://www.gdfac.or.kr/product/ko/performance/258542",
+    "tags": [
+      "#실내",
+      "#공연",
+      "#전통"
+    ],
+    "place_types": [
+      "cultural_space",
+      "religious"
+    ],
+    "status": "upcoming",
+    "source": "seoul_portal",
+    "source_id": "160591",
+    "content_hash": "58224a4c0763837d3a159bc418a02c8982ff9e62c7e42656fd8c80a9671ae1f5",
+    "id": "evt-61406968be",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "고덕동"
+  },
+  {
     "title": "2026 아람 크리스마스 콘서트 #2 - 리베란테",
     "category": "performance",
     "description": "고양문화재단 공연이에요. 장소: 고양아람누리 아람극장 입장 연령: 초등학생 이상 (미취학아동 입장불가) [1인1매] 시간: 12월 25일(금) : 오후 5시",
@@ -307715,50 +307799,6 @@
     "dong": "응암동"
   },
   {
-    "title": "어린이 English Explorers(영어 탐험가들)(12월)",
-    "category": "kids_experience",
-    "description": "송파구립도서관 프로그램이에요. 대상: (유아) 2020~2021년생 16명 장소: 송파어린이도서관 시간: 10:00~11:30",
-    "start_date": "2026-12-27",
-    "end_date": "2026-12-27",
-    "location_name": "송파어린이도서관",
-    "address": "서울특별시 송파구 올림픽로 105 (잠실동)",
-    "latitude": 37.51210126,
-    "longitude": 127.0824285,
-    "region": "서울특별시",
-    "district": "송파구",
-    "is_family_friendly": true,
-    "target_age_group": "toddler",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "apply_start": null,
-    "apply_end": null,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.splib.or.kr/intro/menu/10052/program/30014/eventDetail.do?eventIdx=631902",
-    "tags": [
-      "#교육",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "upcoming",
-    "source": "local_culture",
-    "source_id": "splib-631902",
-    "content_hash": "b072e714c2f519130a0857f7ed00a55bc6c4734338f6c9f14a979c3db591f047",
-    "id": "evt-62fa2cbe1c",
-    "created_at": "2026-12-04T01:02:51.328329+00:00",
-    "updated_at": "2026-12-04T01:02:51.328329+00:00",
-    "dong": "잠실동"
-  },
-  {
     "title": "2026 삼청각 새로운 판을 열다! [K-POP 댄스 페스티벌]",
     "category": "festival",
     "description": "2026년 마지막 일요일, 삼청각에서 함께 춤춰요! 전통 한옥 공간에서 공연을 보고, 안무를 배우고, 함께 춤추는 K-POP 댄스 페스티벌이 열립니다.",
@@ -307824,7 +307864,7 @@
     "booking_required": false,
     "apply_start": null,
     "apply_end": null,
-    "price_info": "전석3만원 (성동구민 1만5천원)",
+    "price_info": "상세",
     "thumbnail_url": null,
     "official_link": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1707",
     "tags": [
@@ -307835,11 +307875,56 @@
     "status": "upcoming",
     "source": "seoul_portal",
     "source_id": "160341",
-    "content_hash": "15705e03e98f3275f26f09cdf175cb747ebc6b572d2aee832330cccb95bb691b",
+    "content_hash": "88e586b7b76269eb0199470141dacf757695494df975b3b6c46195bc0d6ffd9f",
     "id": "evt-28bdec072c",
     "created_at": "2026-12-04T01:02:51.328329+00:00",
-    "updated_at": "2026-12-04T01:02:51.328329+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
     "dong": "행당동"
+  },
+  {
+    "title": "어린이 [프로그램] AI 동화 독서 체험",
+    "category": "kids_experience",
+    "description": "송파구립도서관 프로그램이에요. 대상: (유아) 5~7세(2020~2022년생) 유아 10명 (보호자1인 동반 필수) 장소: 송파어린이도서관 시간: 16:00~17:00",
+    "start_date": "2026-12-30",
+    "end_date": "2026-12-30",
+    "location_name": "송파어린이도서관",
+    "address": "서울특별시 송파구 올림픽로 105 (잠실동)",
+    "latitude": 37.51210126,
+    "longitude": 127.0824285,
+    "region": "서울특별시",
+    "district": "송파구",
+    "is_family_friendly": true,
+    "target_age_group": "toddler",
+    "age_min": 5.0,
+    "age_max": 7.0,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "무료",
+    "thumbnail_url": null,
+    "official_link": "https://www.splib.or.kr/intro/menu/10052/program/30014/eventDetail.do?eventIdx=632387",
+    "tags": [
+      "#체험",
+      "#교육",
+      "#실내",
+      "#무료"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "splib-632387",
+    "content_hash": "b0ee49b83df04b953e85470d7986522ce2caadf0500cd0dd16915c9be65811f5",
+    "id": "evt-30e31371df",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "잠실동"
   },
   {
     "title": "[문화가 있는 날] 12월 영화보기 좋은 날 (신비한 동물들과 덤블도어의 비밀)",
@@ -309399,6 +309484,94 @@
     "dong": "창신2동"
   },
   {
+    "title": "어린이 [겨울방학 독서교실]독서로 세계로",
+    "category": "kids_experience",
+    "description": "송파구립도서관 프로그램이에요. 대상: (아동) 초등 1~3학년(2026년 기준,2017~2019년생) 15명 장소: 송파어린이도서관 시간: 15:00~16:30",
+    "start_date": "2027-01-06",
+    "end_date": "2027-01-20",
+    "location_name": "송파어린이도서관",
+    "address": "서울특별시 송파구 올림픽로 105 (잠실동)",
+    "latitude": 37.51210126,
+    "longitude": 127.0824285,
+    "region": "서울특별시",
+    "district": "송파구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": 7.0,
+    "age_max": 9.0,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "무료",
+    "thumbnail_url": null,
+    "official_link": "https://www.splib.or.kr/intro/menu/10052/program/30014/eventDetail.do?eventIdx=632389",
+    "tags": [
+      "#교육",
+      "#실내",
+      "#무료"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "splib-632389",
+    "content_hash": "0a57bb9d240b4fa8087ff7cf0283f54e7075e4a7ad43b185d07a58384212c50c",
+    "id": "evt-5c4d603793",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "잠실동"
+  },
+  {
+    "title": "글마루 [겨울방학] 그림책 논술은 처음이지? (초3-4)",
+    "category": "kids_experience",
+    "description": "송파구립도서관 프로그램이에요. 대상: (아동) 초등 3~4학년(16~17년생) 장소: 송파글마루도서관 시간: 15:00~16:30",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-29",
+    "location_name": "송파글마루도서관",
+    "address": "서울특별시 송파구 충민로 120 (장지동)",
+    "latitude": 37.48083269,
+    "longitude": 127.1304766,
+    "region": "서울특별시",
+    "district": "송파구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": 9.0,
+    "age_max": 10.0,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "무료",
+    "thumbnail_url": null,
+    "official_link": "https://www.splib.or.kr/intro/menu/10052/program/30014/eventDetail.do?eventIdx=632358",
+    "tags": [
+      "#교육",
+      "#실내",
+      "#무료"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "splib-632358",
+    "content_hash": "cf36575109785c7f3056d176d0b740e33137700739bc9b07da4751e5deec46ee",
+    "id": "evt-0f7f354619",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "장지동"
+  },
+  {
     "title": "넘버블록스",
     "category": "kids_experience",
     "description": "국립중앙박물관 극장 용에서 열리는 어린이·가족 공연예요. 문의 1544-5955\n운영 시간 화, 수, 목, 금 11시, 14시 / 토, 일 및 공휴일 11시, 14시, 16시 30분 / 월 공연없음",
@@ -309439,6 +309612,50 @@
     "id": "evt-78ceedc266",
     "created_at": "2026-12-08T06:29:58.985757+00:00",
     "updated_at": "2026-12-08T06:29:58.985757+00:00"
+  },
+  {
+    "title": "글마루 [겨울방학] 독서논술은 처음이지? (초5-6)",
+    "category": "kids_experience",
+    "description": "송파구립도서관 프로그램이에요. 대상: (아동) 초등 5~6학년(14~15년생) 장소: 송파글마루도서관 시간: 16:30~18:00",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-29",
+    "location_name": "송파글마루도서관",
+    "address": "서울특별시 송파구 충민로 120 (장지동)",
+    "latitude": 37.48083269,
+    "longitude": 127.1304766,
+    "region": "서울특별시",
+    "district": "송파구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": 11.0,
+    "age_max": 12.0,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "무료",
+    "thumbnail_url": null,
+    "official_link": "https://www.splib.or.kr/intro/menu/10052/program/30014/eventDetail.do?eventIdx=632360",
+    "tags": [
+      "#교육",
+      "#실내",
+      "#무료"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "splib-632360",
+    "content_hash": "b942f08a5a2e4c8edf54a0c1f0cbdb0f1021877f220bbf9d14305385acdd7145",
+    "id": "evt-b2d1bb022e",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "장지동"
   },
   {
     "title": "[서울시립미술관 서소문본관] 2027 서울 문화의 밤 연계 [수어통역 전시 해설]_1월",
@@ -310881,6 +311098,47 @@
     "apply_end": null
   },
   {
+    "title": "[성동문화재단] 2027 성동구민과 함께하는 신년음악회",
+    "category": "performance",
+    "description": "2027. 1. 16.(토) 16:00 소월아트홀 지휘 정월태 소프라노 한경미 테너 강동명 유니버설 필하모닉 오케스트라 주최 성동문화재단 주관 성동문화재단 유니버설 필하모닉 오케스트라 관람료 전석 3만원 (성동구민, 학생, 복지카드 소지자 50% 할인) | 관람연령 초등학생 이상 관람가 | 공연시간 100분(중간휴식 10분) 예매 성동문화재단 (www.sdfac.or.kr), yes24 (1544-6399), NAVER 예약 | 문의 02-2204-6405\n운영 시간 16:00",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "location_name": "소월아트홀",
+    "address": "서울 성동구 왕십리로 281 소월아트홀",
+    "latitude": 37.5593072327953,
+    "longitude": 127.036006376334,
+    "region": "서울특별시",
+    "district": "성동구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "상세",
+    "thumbnail_url": null,
+    "official_link": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1719&page=2&p_kind=&s_idx=&s_keyword=&_csrf=969b3e59-0b87-4e07-9289-6e18e23083c5",
+    "tags": [
+      "#실내",
+      "#공연"
+    ],
+    "place_types": [],
+    "status": "upcoming",
+    "source": "seoul_portal",
+    "source_id": "160578",
+    "content_hash": "8af66665209fcb0d5d7202a435899e470b800544140fab1726017eb823ed984a",
+    "id": "evt-f85c9af7d1",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "행당동"
+  },
+  {
     "title": "MelON 디즈니+ 지브리 오케스트라 콘서트 - 뮤지컬 에디션",
     "category": "performance",
     "description": "고양문화재단 공연이에요. 장소: 고양아람누리 아람음악당 입장 연령: 5세 이상 (2022년생 포함 이전 출생자) [1인1매] 시간: 1월 17일(일) : 오후 5시",
@@ -311829,6 +312087,88 @@
     "created_at": "2026-11-24T04:23:18.548058+00:00",
     "updated_at": "2026-11-24T04:23:18.548058+00:00",
     "dong": "삼성동"
+  },
+  {
+    "title": "[영등포문화재단] 2027 영등포아트홀 신년음악회",
+    "category": "performance",
+    "description": "02.14. (일) 16:00 영등포아트홀 연주 코리아쿱오케스트라 소프라노 김순영 테너 이범주 무용 서울발레시어터 지휘 진솔 전석 35,000원켓 관람연령 초등학생 이상(2020년생 포함) 예매 영등포문화재단 홈페이지 및 NOL 티켓 1544-1555 문의 02-2629-2250 주최 영등포문화재단\n운영 시간 16:00",
+    "start_date": "2027-02-14",
+    "end_date": "2027-02-14",
+    "location_name": "마포아트센터",
+    "address": "서울특별시 마포구 대흥로20길 28",
+    "latitude": 37.54987259578174,
+    "longitude": 126.9455874749264,
+    "region": "서울특별시",
+    "district": "마포구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "상세",
+    "thumbnail_url": null,
+    "official_link": "https://www.ydpcf.or.kr/artexhibit/view.do?id=592",
+    "tags": [
+      "#실내"
+    ],
+    "place_types": [
+      "cultural_space"
+    ],
+    "status": "upcoming",
+    "source": "seoul_portal",
+    "source_id": "160589",
+    "content_hash": "7efcdabee62e8c13a70b09564eccc5d2aec2d882674f87dbf79831986ea5e7d5",
+    "id": "evt-1775fa8f10",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "대흥동"
+  },
+  {
+    "title": "[김동희 세계관 - 환장 RPG : 핵쟁이 마왕과의 대결] - 고양",
+    "category": "kids_experience",
+    "description": "고양문화재단 공연이에요. 장소: 고양어울림누리 어울림극장 입장 연령: 24개월 이상 (24개월 미만 입장불가) [1인 1매] 시간: 20일(토) : 오전 11시, 오후 2시, 오후 4시 30분",
+    "start_date": "2027-02-20",
+    "end_date": "2027-02-21",
+    "location_name": "고양어울림누리",
+    "address": "경기도 고양시 덕양구 어울림로 33",
+    "latitude": 37.6315,
+    "longitude": 126.8321,
+    "region": "경기도",
+    "district": "고양시",
+    "is_family_friendly": true,
+    "target_age_group": "toddler",
+    "age_min": 2.0,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "RPG석 : 80,000원",
+    "thumbnail_url": null,
+    "official_link": "https://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008583",
+    "tags": [
+      "#공연"
+    ],
+    "place_types": [],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "artgy-0000008583",
+    "content_hash": "2f80e49d334d29f6a3b93827f0c57a23ea8fd6822361ae69e1ddc8c470bf847d",
+    "id": "evt-c95e18591f",
+    "created_at": "2026-12-20T08:51:55.648194+00:00",
+    "updated_at": "2026-12-20T08:51:55.648194+00:00",
+    "dong": "화정2동"
   },
   {
     "title": "2027 정월대보름 달집태우기 행사",
