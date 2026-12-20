@@ -96799,49 +96799,6 @@
     "dong": "동숭동"
   },
   {
-    "title": "2026년 제 1회 은뜨락 어워드 <방방곳곳 우리 집 사진 콘테스트>",
-    "category": "kids_experience",
-    "description": "은평구립도서관 프로그램이에요. 대상: 전연령 지역 주민 장소: 은뜨락도서관 - 시간: 09:00~23:59 도서관 홈페이지에서 신청해야 해요.",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-20",
-    "location_name": "은뜨락도서관",
-    "address": "서울특별시 은평구 통일로 972",
-    "latitude": 37.62984584,
-    "longitude": 126.920049,
-    "region": "서울특별시",
-    "district": "은평구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "apply_start": null,
-    "apply_end": null,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.eplib.or.kr/intro/menu/10122/program/30028/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=239104",
-    "tags": [
-      "#교육",
-      "#실내"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ongoing",
-    "source": "local_culture",
-    "source_id": "eplib-239104",
-    "content_hash": "ba50ab0915962af46e206f88555e14ad23e8c78bcc32eaa367877f167d7443d3",
-    "id": "evt-3b734fe4fe",
-    "created_at": "2026-12-02T15:36:51.620179+00:00",
-    "updated_at": "2026-12-19T22:01:36.380014+00:00",
-    "dong": "진관동"
-  },
-  {
     "title": "캉골 팝업",
     "category": "popup",
     "description": "롯데백화점 잠실 2층에서 열리는 패션 팝업스토어예요. \n운영 시간 월~목 10:30 - 20:00 · 금~일 10:30 - 20:30 \n자세한 내용은 팝플리 원문에서 확인하세요.",
