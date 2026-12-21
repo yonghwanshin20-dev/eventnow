@@ -94284,6 +94284,49 @@
     "updated_at": "2026-11-21T00:46:32.268840+00:00"
   },
   {
+    "title": "[대면] 못골 초등 1,000권 읽기 프로젝트(12월)",
+    "category": "kids_experience",
+    "description": "강남구립도서관 프로그램이에요. 대상: 초등학교 1~6학년 장소: 못골도서관 시간: 09:00~22:00 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-31",
+    "location_name": "못골도서관",
+    "address": "서울특별시 강남구 자곡로 116",
+    "latitude": 37.47153792,
+    "longitude": 127.0965824,
+    "region": "서울특별시",
+    "district": "강남구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": null,
+    "thumbnail_url": null,
+    "official_link": "https://library.gangnam.go.kr/intro/menu/10045/program/30013/lectureDetail.do?lectureIdx=34370",
+    "tags": [
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "ongoing",
+    "source": "local_culture",
+    "source_id": "gnlib-34370",
+    "content_hash": "6bf51c0e27949384b00433792280ba79718594f13b93ced76b9bf60c570f4b27",
+    "id": "evt-8b3265895c",
+    "created_at": "2026-12-21T00:26:06.615963+00:00",
+    "updated_at": "2026-12-21T00:26:06.615963+00:00",
+    "dong": "자곡동"
+  },
+  {
     "title": "12월 책마루쉼터 전시 <더 큰 세계> 진행",
     "category": "exhibition",
     "description": "은평구립도서관 프로그램이에요. 대상: 전연령 장소: 은평뉴타운 도서관 3층 책마루쉼터/종합자료실 시간: 09:00~21:59 도서관 홈페이지에서 신청해야 해요.",
@@ -97999,6 +98042,50 @@
     "dong": "하계동"
   },
   {
+    "title": "[주말 영화 상영 프로그램] 2026 논현 토요시네마(12월)",
+    "category": "kids_experience",
+    "description": "강남구립도서관 프로그램이에요. 대상: 영화를 보고싶은 누구나 장소: 논현도서관 시간: 00:00~00:00 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-26",
+    "location_name": "논현도서관",
+    "address": "서울특별시 강남구 학동로43길 17 (논현2문화센터 6층)",
+    "latitude": 37.51728313,
+    "longitude": 127.0372042,
+    "region": "서울특별시",
+    "district": "강남구",
+    "is_family_friendly": true,
+    "target_age_group": "all",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": true,
+    "apply_start": "2026-11-26",
+    "apply_end": "2026-12-26",
+    "price_info": null,
+    "thumbnail_url": null,
+    "official_link": "https://library.gangnam.go.kr/intro/menu/10045/program/30013/lectureDetail.do?lectureIdx=34331",
+    "tags": [
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "cultural_space",
+      "library"
+    ],
+    "status": "ongoing",
+    "source": "local_culture",
+    "source_id": "gnlib-34331",
+    "content_hash": "c20cdab0bddb782b4ac6c0faeff0e5ec843be9bbe9d0a662fbc6c26011291c40",
+    "id": "evt-20c8eead54",
+    "created_at": "2026-12-21T00:26:06.615963+00:00",
+    "updated_at": "2026-12-21T00:26:06.615963+00:00",
+    "dong": "논현2동"
+  },
+  {
     "title": "송년 가족 음악회",
     "category": "performance",
     "description": "세종문화회관 세종대극장에서 열리는 행사예요. 문의 02-399-1000\n운영 시간 오후 5:00",
@@ -98977,6 +99064,50 @@
     "created_at": "2026-12-01T09:00:47.228151+00:00",
     "updated_at": "2026-12-01T09:00:47.228151+00:00",
     "dong": "두산동"
+  },
+  {
+    "title": "[12월 모집] 토요일에는! 책 읽어주세요!",
+    "category": "kids_experience",
+    "description": "강남구립도서관 프로그램이에요. 대상: 유아, 어린이 누구나 장소: 즐거운도서관 시간: 10:00~12:00 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-26",
+    "location_name": "즐거운도서관",
+    "address": "서울특별시 강남구 도곡로77길 23 (대치4문화센터 4층)",
+    "latitude": 37.49972974,
+    "longitude": 127.0578495,
+    "region": "서울특별시",
+    "district": "강남구",
+    "is_family_friendly": true,
+    "target_age_group": "toddler",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": true,
+    "apply_start": "2026-12-03",
+    "apply_end": "2026-12-23",
+    "price_info": null,
+    "thumbnail_url": null,
+    "official_link": "https://library.gangnam.go.kr/intro/menu/10045/program/30013/lectureDetail.do?lectureIdx=34375",
+    "tags": [
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "cultural_space",
+      "library"
+    ],
+    "status": "ongoing",
+    "source": "local_culture",
+    "source_id": "gnlib-34375",
+    "content_hash": "202c94f681129bbf75e0f96792b59e284a96f1ee163aa6e539c4888a8839f509",
+    "id": "evt-99d3deff49",
+    "created_at": "2026-12-21T00:26:06.615963+00:00",
+    "updated_at": "2026-12-21T00:26:06.615963+00:00",
+    "dong": "대치4동"
   },
   {
     "title": "셋업이엑스이 팝업",
@@ -164435,6 +164566,49 @@
     "created_at": "2026-11-09T02:24:44.498548+00:00",
     "updated_at": "2026-12-20T22:16:34.315858+00:00",
     "dong": "용담2동"
+  },
+  {
+    "title": "[배움] (개포하늘꿈X명지대학교 뿌나) 어떻게 이런 속담이 생겼을까",
+    "category": "kids_experience",
+    "description": "강남구립도서관 프로그램이에요. 대상: 초등 3학년 12명 장소: 개포하늘꿈도서관 시간: 16:00~16:50 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "location_name": "개포하늘꿈도서관",
+    "address": "서울특별시 강남구 개포로110길 54",
+    "latitude": 37.4906848274,
+    "longitude": 127.0803669428,
+    "region": "서울특별시",
+    "district": "강남구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": true,
+    "apply_start": "2026-12-07",
+    "apply_end": "2026-12-21",
+    "price_info": null,
+    "thumbnail_url": null,
+    "official_link": "https://library.gangnam.go.kr/intro/menu/10045/program/30013/lectureDetail.do?lectureIdx=34367",
+    "tags": [
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "ongoing",
+    "source": "local_culture",
+    "source_id": "gnlib-34367",
+    "content_hash": "c8b5f32f9e0d3dc0937b1066955b8f7472a3e84de3d9b7f60bb5df42495e159d",
+    "id": "evt-460599cdb4",
+    "created_at": "2026-12-21T00:26:06.615963+00:00",
+    "updated_at": "2026-12-21T00:26:06.615963+00:00",
+    "dong": "개포3동"
   },
   {
     "title": "용마폭포공원",
@@ -310030,11 +310204,54 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "sdmlib-event-200299",
-    "content_hash": "de850f95ae4ee4d7ad1674386e496b43414dfd3a62ecd9c952b0e8d078d5a35b",
+    "content_hash": "1630b4480d4b265e077f9ab7cc06cfe67aeef718778b4eff809503a7c0ed0999",
     "id": "evt-3d4f9035aa",
     "created_at": "2026-12-14T08:38:48.034879+00:00",
     "updated_at": "2026-12-18T22:47:35.520442+00:00",
     "dong": "홍제1동"
+  },
+  {
+    "title": "[비대면] 영어독서프로그램 18기 - SEL",
+    "category": "kids_experience",
+    "description": "강남구립도서관 프로그램이에요. 대상: 정회원 유아(2021년생) ~ 예비 중등 3학년 장소: 못골도서관 시간: 00:00~00:00 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2027-01-11",
+    "end_date": "2027-06-30",
+    "location_name": "못골도서관",
+    "address": "서울특별시 강남구 자곡로 116",
+    "latitude": 37.47153792,
+    "longitude": 127.0965824,
+    "region": "서울특별시",
+    "district": "강남구",
+    "is_family_friendly": true,
+    "target_age_group": "toddler",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": true,
+    "apply_start": "2026-12-07",
+    "apply_end": "2026-12-30",
+    "price_info": null,
+    "thumbnail_url": null,
+    "official_link": "https://library.gangnam.go.kr/intro/menu/10045/program/30013/lectureDetail.do?lectureIdx=34326",
+    "tags": [
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "gnlib-34326",
+    "content_hash": "60a985bd200f5947325c5e45fabc026a11abe1d94eb9f153d8c8e5ca2810f6c9",
+    "id": "evt-aac45184c1",
+    "created_at": "2026-12-21T00:26:06.615963+00:00",
+    "updated_at": "2026-12-21T00:26:06.615963+00:00",
+    "dong": "자곡동"
   },
   {
     "title": "[서울생활사박물관] 2027년 겨울방학 교육 우리는 박물관 학예연구사(중학생)",
@@ -310552,7 +310769,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "sdmlib-event-200307",
-    "content_hash": "8a5a633d6e21b72c295e96c19d161524641513e392e21c79d4dfd758e8d56009",
+    "content_hash": "d71244af4d46b93bd5a73868f5ae2b24e460ee2e14c68f2b6151f3a4d977752c",
     "id": "evt-5224fbf24f",
     "created_at": "2026-12-14T08:38:48.034879+00:00",
     "updated_at": "2026-12-18T22:47:35.520442+00:00",
@@ -310847,7 +311064,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "sdmlib-event-200303",
-    "content_hash": "385fc81bf09ed8c690a94786ecba5259ec87b985ac1875f9c05002c9dee3e38a",
+    "content_hash": "2d5c457763dbd6af2680a260be4aaeed5cd26c161ce8e6aec40b48db76f7ec87",
     "id": "evt-24f62fead2",
     "created_at": "2026-12-14T08:38:48.034879+00:00",
     "updated_at": "2026-12-18T22:47:35.520442+00:00",
@@ -311064,7 +311281,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "sdmlib-event-200312",
-    "content_hash": "155aba16e5f00317ee15c03c7d905369f098d8b6821bb365c0b661a608bbb829",
+    "content_hash": "600d54de79aba992896a6a9dfd6ec408d86c96c78677aa75d742a2bfaf75b5ea",
     "id": "evt-d795d3bec4",
     "created_at": "2026-12-14T08:38:48.034879+00:00",
     "updated_at": "2026-12-18T22:47:35.520442+00:00",
@@ -311151,7 +311368,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "sdmlib-event-200304",
-    "content_hash": "578df686d54abe9e99fc8fb54b04b1481f714aab8d67363cfe3cd33ed885e91e",
+    "content_hash": "fe3a6466c23dc29d5a7d8ae3e20124a695da7794f0ee5aa179a1077d439a4bda",
     "id": "evt-0007c1a9c0",
     "created_at": "2026-12-14T08:38:48.034879+00:00",
     "updated_at": "2026-12-18T22:47:35.520442+00:00",
