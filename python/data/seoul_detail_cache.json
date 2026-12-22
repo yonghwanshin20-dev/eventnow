@@ -958,5 +958,50 @@
   "hours": "화-토 10:00~18:00 (일·월요일 및 공휴일 휴관)",
   "price": "상세",
   "v": 2
+ },
+ "160600": {
+  "age": "마포구립도서관 정회원, 해봄이로 등록한 초등학생",
+  "contact": "02-3141-7053",
+  "fetched": "2026-12-22",
+  "homepage": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13828",
+  "hours": "매주 목·금·토요일 15:00~17:00",
+  "price": "상세",
+  "v": 2
+ },
+ "160605": {
+  "age": "만 7세 이상(초등학생 이상 관람)",
+  "contact": "02-6358-5500",
+  "fetched": "2026-12-22",
+  "homepage": "https://sgtt.kr/program/detail/7414",
+  "hours": "일 15:00",
+  "price": "상세",
+  "v": 2
+ },
+ "160607": {
+  "age": "누구나",
+  "contact": "02-805-1400",
+  "fetched": "2026-12-22",
+  "homepage": "https://naver.me/5nhdq3zP?tc=shared_link",
+  "hours": "15:00~17:00",
+  "price": "상세",
+  "v": 2
+ },
+ "160613": {
+  "age": "누구나",
+  "contact": "02-3701-7500",
+  "fetched": "2026-12-22",
+  "homepage": "https://www.gogung.go.kr/gogung/bbs/BMSR00002/view.do?boardId=7019&nextBoardId=&preBoardId=&menuNo=800040&gubunCd=&pageIndex=1",
+  "hours": "월-금,일 9:30~17:30 (입장 마감 17:00) 토 9:30~21:00 (입장 마감 20:30)",
+  "price": "상세",
+  "v": 2
+ },
+ "160614": {
+  "age": "누구나",
+  "contact": "02-3701-7500",
+  "fetched": "2026-12-22",
+  "homepage": "https://www.gogung.go.kr/gogung/bbs/BMSR00002/view.do?boardId=7041&nextBoardId=&preBoardId=&menuNo=800040&gubunCd=&pageIndex=1",
+  "hours": "월-금,일 9:30~17:30 (입장 마감 17:00) 토 9:30~21:00 (입장 마감 20:30)",
+  "price": "상세",
+  "v": 2
  }
 }
