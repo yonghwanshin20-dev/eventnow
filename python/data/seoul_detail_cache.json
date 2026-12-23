@@ -1003,5 +1003,41 @@
   "hours": "월-금,일 9:30~17:30 (입장 마감 17:00) 토 9:30~21:00 (입장 마감 20:30)",
   "price": "상세",
   "v": 2
+ },
+ "160627": {
+  "age": "누구나",
+  "contact": "02-2600-6634",
+  "fetched": "2026-12-23",
+  "homepage": "https://www.gangseo.seoul.kr/munhwa/mh010205",
+  "hours": "07:00~08:30",
+  "price": "상세",
+  "v": 2
+ },
+ "160636": {
+  "age": "누구나",
+  "contact": "02-2152-5800",
+  "fetched": "2026-12-23",
+  "homepage": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=DP&mmode=content&mpid=SBM0203000000&pid=23715",
+  "hours": "9:00~18:00",
+  "price": "상세",
+  "v": 2
+ },
+ "160637": {
+  "age": "누구나",
+  "contact": "02-2152-5800",
+  "fetched": "2026-12-23",
+  "homepage": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=DP&mmode=content&mpid=SBM0203000000&pid=23745",
+  "hours": "9:00~18:00",
+  "price": "상세",
+  "v": 2
+ },
+ "160638": {
+  "age": "누구나",
+  "contact": "02-2152-5800",
+  "fetched": "2026-12-23",
+  "homepage": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=DP&mmode=content&mpid=SBM0203000000&pid=23766",
+  "hours": "9:00~18:00",
+  "price": "상세",
+  "v": 2
  }
 }

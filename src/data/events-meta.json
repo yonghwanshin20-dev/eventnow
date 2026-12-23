@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:49:22.885464+00:00",
+  "generated_at": "2026-12-23T00:26:26.163829+00:00",
   "total": 7535,
   "by_source": {
     "attraction": 4549,
@@ -17,29 +17,19 @@
     "venue_fair": 93
   },
   "run": {
-    "status": "partial",
+    "status": "ok",
     "sources": [
       "city",
-      "culture",
-      "kfes",
       "local",
-      "mcst",
-      "places",
-      "popup",
-      "public",
-      "seoul",
-      "seoulportal",
-      "venue"
+      "seoulportal"
     ],
-    "inserted": 181,
-    "updated": 4515,
+    "inserted": 97,
+    "updated": 0,
     "corrected": 0,
-    "deduplicated": 120,
-    "withdrawn": 12,
-    "pruned": 9,
+    "deduplicated": 96,
+    "withdrawn": 1,
+    "pruned": 0,
     "rejected": 0,
-    "source_errors": {
-      "seoulportal": "RemoteProtocolError: Server disconnected without sending a response."
-    }
+    "source_errors": {}
   }
 }

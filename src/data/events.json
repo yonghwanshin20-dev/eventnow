@@ -309026,7 +309026,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "gnlib-34411",
-    "content_hash": "dce52bc8cf3643a20d7ae82e8a03399d8e1bf5d298542967e0c69e34c21d00c6",
+    "content_hash": "9dd5276eac78bfb9b613dca2b2f7c43285817bc0fee9b692dd151963635d778d",
     "id": "evt-f2e982ce8b",
     "created_at": "2026-12-15T14:42:55.690643+00:00",
     "updated_at": "2026-12-18T22:47:35.520442+00:00",
@@ -311111,50 +311111,6 @@
     "updated_at": "2026-12-22T23:47:43.891805+00:00"
   },
   {
-    "title": "글마루 [겨울방학] 그림책 논술은 처음이지? (초3-4)",
-    "category": "kids_experience",
-    "description": "송파구립도서관 프로그램이에요. 대상: (아동) 초등 3~4학년(16~17년생) 장소: 송파글마루도서관 시간: 15:00~16:30",
-    "start_date": "2027-01-08",
-    "end_date": "2027-01-29",
-    "location_name": "송파글마루도서관",
-    "address": "서울특별시 송파구 충민로 120 (장지동)",
-    "latitude": 37.48083269,
-    "longitude": 127.1304766,
-    "region": "서울특별시",
-    "district": "송파구",
-    "is_family_friendly": true,
-    "target_age_group": "elementary",
-    "age_min": 9.0,
-    "age_max": 10.0,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "apply_start": null,
-    "apply_end": null,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.splib.or.kr/intro/menu/10052/program/30014/eventDetail.do?eventIdx=632358",
-    "tags": [
-      "#교육",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "upcoming",
-    "source": "local_culture",
-    "source_id": "splib-632358",
-    "content_hash": "cf36575109785c7f3056d176d0b740e33137700739bc9b07da4751e5deec46ee",
-    "id": "evt-0f7f354619",
-    "created_at": "2026-12-20T08:51:55.648194+00:00",
-    "updated_at": "2026-12-20T08:51:55.648194+00:00",
-    "dong": "장지동"
-  },
-  {
     "title": "넘버블록스",
     "category": "kids_experience",
     "description": "국립중앙박물관 극장 용에서 열리는 어린이·가족 공연예요. 문의 1544-5955\n운영 시간 화, 수, 목, 금 11시, 14시 / 토, 일 및 공휴일 11시, 14시, 16시 30분 / 월 공연없음",
@@ -311234,7 +311190,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "splib-632360",
-    "content_hash": "b942f08a5a2e4c8edf54a0c1f0cbdb0f1021877f220bbf9d14305385acdd7145",
+    "content_hash": "b19f1612910234a6abdfcdea02feaf57e6014a87a0f5bb65b297e82793666689",
     "id": "evt-b2d1bb022e",
     "created_at": "2026-12-20T08:51:55.648194+00:00",
     "updated_at": "2026-12-20T08:51:55.648194+00:00",
@@ -311633,6 +311589,49 @@
     "created_at": "2026-12-22T23:47:43.891805+00:00",
     "updated_at": "2026-12-22T23:47:43.891805+00:00",
     "dong": "대치1동"
+  },
+  {
+    "title": "[행사] 겨울방학 맞이 어린이 북클럽 <책 읽는 서재>",
+    "category": "kids_experience",
+    "description": "은평구립도서관 프로그램이에요. 대상: 초등생 초등 저학년 장소: 은평작은도서관 지하 1층 디자인실, 다목적실 시간: 15:00~16:30 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2027-01-09",
+    "end_date": "2027-02-27",
+    "location_name": "은평작은도서관",
+    "address": "서울특별시 은평구 은평로 195 (은평구청 1층)",
+    "latitude": 37.60245422,
+    "longitude": 126.9288212,
+    "region": "서울특별시",
+    "district": "은평구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": 7.0,
+    "age_max": 9.0,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": true,
+    "apply_start": "2026-12-26",
+    "apply_end": "2027-01-07",
+    "price_info": null,
+    "thumbnail_url": null,
+    "official_link": "https://www.eplib.or.kr/intro/menu/10122/program/30028/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=241437",
+    "tags": [
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "eplib-241437",
+    "content_hash": "f72a0085fc0bdf007f549838165b42d4cf4f06db5683a22375c8ea729883ab78",
+    "id": "evt-88321d68ca",
+    "created_at": "2026-12-23T00:23:15.918567+00:00",
+    "updated_at": "2026-12-23T00:23:15.918567+00:00",
+    "dong": "녹번동"
   },
   {
     "title": "(토)호시탐탐 남산탐험_꽁꽁 겨울숲, 얼쑤 가족놀이!",
@@ -313094,7 +313093,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "sdmlib-event-200370",
-    "content_hash": "d606ea62807eb07e4d3eb6b47aedb5337c7abbda3b460f7e46e8fa5b30b7b035",
+    "content_hash": "794c3c09bbe85a061633c72f129dfae153e181669a32aaa49c842c3f3f3683ec",
     "id": "evt-e24ecddd21",
     "created_at": "2026-12-17T22:55:19.726141+00:00",
     "updated_at": "2026-12-17T22:55:19.726141+00:00"
@@ -313311,7 +313310,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "sdmlib-event-200372",
-    "content_hash": "8fc7afa04fab91e744c8c472448898974a7dfa9227f5cff37d9fac0d08cbb672",
+    "content_hash": "1eff166be8f588868a1c992a2bfb67a86fe7a4decbb1c5363d441a00da00f4e4",
     "id": "evt-eb9c19b022",
     "created_at": "2026-12-17T22:55:19.726141+00:00",
     "updated_at": "2026-12-17T22:55:19.726141+00:00"
