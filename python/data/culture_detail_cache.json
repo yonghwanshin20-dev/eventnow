@@ -1679,7 +1679,7 @@
  "406848": {
   "address": "서울특별시 종로구 대학로12길 31 자유극장",
   "age": "만 11세 이상",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-27",
   "homepage": "https://blog.naver.com/jautheater",
   "hours": "월요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일 ~ 일요일(14:00,18:00), HOL(14:00,18:00)",
   "price": "R석 60,000원, S석 50,000원",
@@ -1951,7 +1951,7 @@
  "407765": {
   "address": "경기도 광명시 오리로 703 광명업사이클아트센터",
   "age": "전체연령",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-27",
   "homepage": "http://upcycle.gm.go.kr",
   "hours": "화요일~일요일, 10:00~18:00 (*월요일 및 공휴일 휴관)",
   "price": "무료 *단체관람은 홈페이지 신청 필수",
@@ -2131,15 +2131,6 @@
   "homepage": "http://www.bongsanart.org/",
   "hours": "목요일 ~ 금요일(19:30), 토요일(15:00,19:00), 일요일(15:00), HOL(15:00,19:00)",
   "price": "전석 30,000원",
-  "v": 2
- },
- "408337": {
-  "address": "부산광역시 동구 자성로133번길 16 부산시민회관",
-  "age": "만 13세 이상",
-  "fetched": "2026-12-12",
-  "homepage": "http://www.bscc.or.kr/citizen/06_intro/?mcode=1006010000",
-  "hours": "금요일(19:30), 토요일(16:00)",
-  "price": "전석 20,000원",
   "v": 2
  },
  "408395": {
@@ -2484,41 +2475,26 @@
  },
  "409587": {
   "address": "전남광주통합특별시 함평군 함평읍 함장로 1160",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-27",
   "homepage": "https://www.hpftf.or.kr/contentsView.do?pageId=www259",
   "v": 2
  },
  "409616": {
   "address": "부산광역시 해운대구 해운대해변로 266",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-27",
   "homepage": "https://www.haeundae.go.kr/tour/index.do?menuCd=DOM_000000309006000000",
-  "v": 2
- },
- "409618": {
-  "address": "충청남도 논산시 양촌면 이메길 25",
-  "fetched": "2026-12-12",
-  "homepage": "https://www.instagram.com/nonsan.cntf/",
   "v": 2
  },
  "409620": {
   "address": "서울특별시 종로구 청계천로 1",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-27",
   "homepage": "https://www.instagram.com/seoullanternfestival/",
-  "v": 2
- },
- "409655": {
-  "address": "경기도 수원시 권선구 수인로 154 국립농업박물관",
-  "age": "전체연령",
-  "fetched": "2026-12-12",
-  "homepage": "https://www.namuk.or.kr/sites/kr/index.do",
-  "hours": "10:00 ~ 18:00",
-  "price": "무료",
   "v": 2
  },
  "409656": {
   "address": "경기도 수원시 권선구 수인로 154 국립농업박물관",
   "age": "전체연령",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-27",
   "homepage": "https://www.namuk.or.kr/sites/kr/index.do",
   "hours": "화~일요일 10:00~18:00(입장 마감 17:00)",
   "price": "무료",
@@ -2527,7 +2503,7 @@
  "409659": {
   "address": "대전광역시 유성구 도안대로 398 대전시립박물관",
   "age": "전체연령",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-27",
   "homepage": "https://www.daejeon.go.kr/his/index.do",
   "hours": "10:00~18:00",
   "price": "무료",
@@ -4913,12 +4889,6 @@
   "homepage": "https://blog.naver.com/dbncom",
   "hours": "목요일(19:30), 금요일(18:00)",
   "price": "전석 50,000원",
-  "v": 2
- },
- "413344": {
-  "address": "서울",
-  "fetched": "2026-12-12",
-  "homepage": "https://ddmac.or.kr/sub09/sub03.php",
   "v": 2
  },
  "413345": {
