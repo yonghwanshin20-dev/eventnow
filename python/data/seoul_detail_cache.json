@@ -1066,5 +1066,14 @@
   "hours": "상세 시간내용 참조",
   "price": "상세",
   "v": 2
+ },
+ "160680": {
+  "age": "7세 이상 관람 가능 (2020년 포함 이전 출생자)",
+  "contact": "CLASSICO 02-549-4133, 1131",
+  "fetched": "2026-12-29",
+  "homepage": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37939&menuNo=200320",
+  "hours": "17:00",
+  "price": "상세",
+  "v": 2
  }
 }

@@ -1,45 +1,35 @@
 {
-  "generated_at": "2026-12-27T22:54:38.589988+00:00",
-  "total": 7439,
+  "generated_at": "2026-12-29T00:08:04.519998+00:00",
+  "total": 7424,
   "by_source": {
     "attraction": 4549,
     "city_calendar": 13,
-    "culture_portal": 779,
+    "culture_portal": 775,
     "curated": 211,
     "kfes": 99,
-    "local_culture": 165,
+    "local_culture": 163,
     "mcst_festival": 20,
-    "popply": 633,
-    "public_data": 144,
+    "popply": 626,
+    "public_data": 143,
     "seoul_api": 236,
-    "seoul_portal": 84,
+    "seoul_portal": 83,
     "seoul_reservation": 416,
     "venue_fair": 90
   },
   "run": {
-    "status": "partial",
+    "status": "ok",
     "sources": [
       "city",
-      "culture",
-      "kfes",
       "local",
-      "mcst",
-      "places",
-      "popup",
-      "public",
-      "seoul",
-      "seoulportal",
-      "venue"
+      "seoulportal"
     ],
-    "inserted": 213,
-    "updated": 4508,
+    "inserted": 98,
+    "updated": 0,
     "corrected": 0,
-    "deduplicated": 204,
-    "withdrawn": 13,
-    "pruned": 22,
+    "deduplicated": 93,
+    "withdrawn": 6,
+    "pruned": 14,
     "rejected": 0,
-    "source_errors": {
-      "popup": "HTTPStatusError: Client error '403 Forbidden' for url 'https://popply.co.kr/popup'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    }
+    "source_errors": {}
   }
 }
