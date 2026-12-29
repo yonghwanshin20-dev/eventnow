@@ -1,35 +1,45 @@
 {
-  "generated_at": "2026-12-29T00:08:04.519998+00:00",
-  "total": 7424,
+  "generated_at": "2026-12-29T02:20:07.158865+00:00",
+  "total": 7449,
   "by_source": {
     "attraction": 4549,
     "city_calendar": 13,
-    "culture_portal": 775,
+    "culture_portal": 786,
     "curated": 211,
     "kfes": 99,
-    "local_culture": 163,
+    "local_culture": 162,
     "mcst_festival": 20,
-    "popply": 626,
+    "popply": 641,
     "public_data": 143,
     "seoul_api": 236,
     "seoul_portal": 83,
-    "seoul_reservation": 416,
-    "venue_fair": 90
+    "seoul_reservation": 413,
+    "venue_fair": 93
   },
   "run": {
-    "status": "ok",
+    "status": "partial",
     "sources": [
       "city",
+      "culture",
+      "kfes",
       "local",
-      "seoulportal"
+      "mcst",
+      "places",
+      "popup",
+      "public",
+      "seoul",
+      "seoulportal",
+      "venue"
     ],
-    "inserted": 98,
-    "updated": 0,
+    "inserted": 161,
+    "updated": 4515,
     "corrected": 0,
-    "deduplicated": 93,
-    "withdrawn": 6,
-    "pruned": 14,
+    "deduplicated": 115,
+    "withdrawn": 21,
+    "pruned": 0,
     "rejected": 0,
-    "source_errors": {}
+    "source_errors": {
+      "seoulportal": "RemoteProtocolError: Server disconnected without sending a response."
+    }
   }
 }
