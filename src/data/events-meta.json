@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T00:15:45.776782+00:00",
-  "total": 7434,
+  "generated_at": "2026-12-30T00:32:49.204175+00:00",
+  "total": 7437,
   "by_source": {
     "attraction": 4549,
     "city_calendar": 13,
     "culture_portal": 791,
     "curated": 211,
     "kfes": 98,
-    "local_culture": 163,
+    "local_culture": 166,
     "mcst_festival": 20,
     "popply": 638,
     "public_data": 142,
@@ -20,23 +20,15 @@
     "status": "ok",
     "sources": [
       "city",
-      "culture",
-      "kfes",
       "local",
-      "mcst",
-      "places",
-      "popup",
-      "public",
-      "seoul",
-      "seoulportal",
-      "venue"
+      "seoulportal"
     ],
-    "inserted": 232,
-    "updated": 4514,
+    "inserted": 95,
+    "updated": 0,
     "corrected": 0,
-    "deduplicated": 204,
-    "withdrawn": 30,
-    "pruned": 13,
+    "deduplicated": 92,
+    "withdrawn": 0,
+    "pruned": 0,
     "rejected": 0,
     "source_errors": {}
   }
