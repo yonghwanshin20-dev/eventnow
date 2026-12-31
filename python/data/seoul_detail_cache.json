@@ -1075,5 +1075,23 @@
   "hours": "17:00",
   "price": "상세",
   "v": 2
+ },
+ "160687": {
+  "age": "가족",
+  "contact": "02-956-3100 / 070-7718-8136",
+  "fetched": "2026-12-31",
+  "homepage": "https://www.geuntae.co.kr/Program_Event/view/797",
+  "hours": "13:00~15:00",
+  "price": "상세",
+  "v": 2
+ },
+ "160689": {
+  "age": "10~12세 아동 16명",
+  "contact": "02-307-6030(내선 303,4)",
+  "fetched": "2026-12-31",
+  "homepage": "https://www.eplib.or.kr/jslib/program/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=241974",
+  "hours": "15:00~16:30",
+  "price": "상세",
+  "v": 2
  }
 }

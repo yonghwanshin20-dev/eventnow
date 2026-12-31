@@ -479,44 +479,6 @@
     "apply_end": null
   },
   {
-    "title": "한주다이어리 X 둘리와 친구들 팝업",
-    "category": "popup",
-    "description": "한주 매장에서 열리는 캐릭터 팝업스토어예요. \n운영 시간 월~토 10:00 - 20:30 · 일 11:00 - 20:30 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2023-09-23",
-    "end_date": "2026-10-31",
-    "location_name": "한주 매장",
-    "address": "서울 중구 충무로4길 2",
-    "latitude": 37.565073,
-    "longitude": 126.993819,
-    "region": "서울특별시",
-    "district": "중구",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/2c0af378%2Cfa48%2C427e%2C9de1%2Cc573da054379",
-    "official_link": "https://popply.co.kr/popup/6075",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6075",
-    "content_hash": "16d44d9dad21e6f8c41ad2d3446ff00eca0558ed19d0d3fd392cd3859110d221",
-    "id": "evt-20c3ee4445",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "dong": "인현동"
-  },
-  {
     "title": "국립중앙박물관 기증관 재개관",
     "category": "exhibition",
     "description": "국립중앙박물관에서 열리는 전시예요. 문의 국립중앙박물관 02-2077-9000\n운영 시간 월,화,목,금,일 10:00~18:00 / 수,토 10:00~21:00",
@@ -10636,50 +10598,6 @@
     "updated_at": "2026-12-30T00:14:49.391155+00:00"
   },
   {
-    "title": "[서울시립과학관] 2026 토요과학강연",
-    "category": "kids_experience",
-    "description": "2026 과학자에게 직접듣는 최신 과학이야기 토요과학강연 -2기 강연안내- 5월 9일 용량이 유해성을 결정한다: 음식과 약, 그리고 유해물질 (김준곤 | 고려대학교) 5월 30일 100세 시대 뼈 건강: 미토콘드리아에 답이 있다 (이윤실 | 서울대학교) 6월 13일 3D 프린터로 뽑아내는 '사람 피부'를 가진 로봇 (설승권 | 한국전기연구원) 6월 20일 감염병 극복을 위한 백신 개발 (김윤기 | 한국과학기술원) 6월 27일 뇌-기계, 뇌-컴퓨터 인터페이스 (고승환 | 서울대학교) -대상- 과학에 관심있는 누구나 *초등생의 경우 보\n운영 시간 10:00 ~ 11:40",
-    "start_date": "2026-03-28",
-    "end_date": "2026-10-31",
-    "location_name": "서울시립과학관",
-    "address": "서울특별시 노원구 한글비석로 160",
-    "latitude": 37.6419941138165,
-    "longitude": 127.07743706477,
-    "region": "서울특별시",
-    "district": "노원구",
-    "is_family_friendly": true,
-    "target_age_group": "elementary",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://science.seoul.go.kr/program/lecture/info?menuId=15&progMstId=1758",
-    "tags": [
-      "#체험",
-      "#교육",
-      "#실내",
-      "#먹거리",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "157772",
-    "content_hash": "ccb7bce19d89ccb2852259b2ecc1b0a4381b5fcec81618bd977f5d6166019b86",
-    "id": "evt-3606e9c5e2",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "하계동"
-  },
-  {
     "title": "[남산골한옥마을] 남산골 전통혼례",
     "category": "festival",
     "description": null,
@@ -11229,48 +11147,6 @@
     "dong": "강매동"
   },
   {
-    "title": "2026 의정부지 역사유적광장 전통무예행사",
-    "category": "festival",
-    "description": "2026 의정부지 상설 전통문화행사 2026. 4.~6./9.~10. 서울 의정부지 역사유적광장 의정부지\n운영 시간 *개막 4.11(토), 11:00~12:00, 14:00~15:00",
-    "start_date": "2026-04-11",
-    "end_date": "2026-10-31",
-    "location_name": "의정부지 역사유적광장",
-    "address": "서울 종로구 세종로 76-14",
-    "latitude": 37.5748036513699,
-    "longitude": 126.977967142855,
-    "region": "서울특별시",
-    "district": "종로구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://cafe.naver.com/ujbj2025?iframe_url_utf8=%2FArticleRead.nhn%253Fclubid%3D31457131%2526articleid%3D25%2526referrerAllArticles%3Dtrue",
-    "tags": [
-      "#야외",
-      "#전통",
-      "#무료"
-    ],
-    "place_types": [
-      "historical"
-    ],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "157327",
-    "content_hash": "b0a414ae947b2315f661bdd4ea6dd52e9d0f53241202642ec1019c8e9ddc5a83",
-    "id": "evt-007534b0c1",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "중학동"
-  },
-  {
     "title": "[용인] 키즈인비또, 클래식 어드벤처: 음악 왕국으로 떠나는 대모험!",
     "category": "performance",
     "description": "용인문화예술원 마루홀에서 열리는 행사예요. 문의 031-323-6345\n운영 시간 토요일(11:00,15:00)",
@@ -11742,47 +11618,6 @@
     "dong": "주엽동"
   },
   {
-    "title": "삼척 비치 썸 페스티벌",
-    "category": "festival",
-    "description": "🎼 라이브 공연 🎤24일 감성 보컬리스트 정인, 🎸25일 대한민국 대표 록밴드 YB, 🪇26일 레게 음악의 대명사 스컬&하하 🥤 푸드부스 📷 포토존 ✨ 드론쇼까지 수백 대의 드론이 연출하는 화려한 퍼포먼스! 올여름, 삼척해변에서 보고 먹고 즐기는 특별한 3일을 만나보세요! 여름 바다 하면? 비치썸이 있는 삼척으로! 💙\n운영 시간 19:00~20:40",
-    "start_date": "2026-04-25",
-    "end_date": "2026-10-31",
-    "location_name": "강원도 삼척시",
-    "address": "강원도 삼척시",
-    "latitude": null,
-    "longitude": null,
-    "region": "강원특별자치도",
-    "district": "삼척시",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/localFestival/notifyFestival/1784618560849.jpg",
-    "official_link": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=13221",
-    "tags": [
-      "#야외",
-      "#먹거리",
-      "#공연"
-    ],
-    "place_types": [
-      "nature"
-    ],
-    "status": "ended",
-    "source": "mcst_festival",
-    "source_id": "13221",
-    "content_hash": "a5eda6912d7f96a8036e4f6fc8abd9d587dff6f1e7d1f395bef48badada70cb5",
-    "id": "evt-cad7ede8dc",
-    "created_at": "2026-10-20T14:35:09.084711+00:00",
-    "updated_at": "2026-10-25T03:53:31.544125+00:00"
-  },
-  {
     "title": "2026 서로장터",
     "category": "festival",
     "description": "서울시 주요행사장에서 만나는 지역의 맛! 서로장터 Seoul Local Market 일시 2026년 5월-11월 장소 책읽는 서울광장 | 잠수교 뚜벅뚜벅축제 | 서울국제정원박람회\n운영 시간 프로그램별 상이",
@@ -11907,88 +11742,6 @@
     "created_at": "2026-11-11T04:42:48.515581+00:00",
     "updated_at": "2026-11-11T04:42:48.515581+00:00",
     "dong": "안국동"
-  },
-  {
-    "title": "Net-Zero 1,5°C 의 경고",
-    "category": "exhibition",
-    "description": "국토발전전시관에서 열리는 전시예요. 문의 국토발전전시관 02-3425-8900~1\n운영 시간 화-일 09:30-17:30 / 월요일 휴관",
-    "start_date": "2026-04-28",
-    "end_date": "2026-10-31",
-    "location_name": "국토발전전시관",
-    "address": "서울특별시 중구 정동길 18 국토발전전시관",
-    "latitude": 37.566802,
-    "longitude": 126.970074,
-    "region": "서울특별시",
-    "district": "중구",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/a05d57d52857467a909b9bcb25b7a291.jpg",
-    "official_link": "https://www.molit.go.kr/molitum/intro.do",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "399975",
-    "content_hash": "f6710366bc12c5efb8c826f8403aeefcc4c0c14ee5cdb846e47a567095483d96",
-    "id": "evt-855ffa1df6",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "정동"
-  },
-  {
-    "title": "시간을 잇는 철도",
-    "category": "exhibition",
-    "description": "국토발전전시관에서 열리는 전시예요. 문의 국토발전전시관 02-3425-8900~1\n운영 시간 화-일 09:30-17:30 / 월요일 휴관",
-    "start_date": "2026-04-28",
-    "end_date": "2026-10-31",
-    "location_name": "국토발전전시관",
-    "address": "서울특별시 중구 정동길 18 국토발전전시관",
-    "latitude": 37.566802,
-    "longitude": 126.970074,
-    "region": "서울특별시",
-    "district": "중구",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/b4af12f0e63248d18fb3987e60e7f232.jpg",
-    "official_link": "https://www.molit.go.kr/molitum/intro.do",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "400093",
-    "content_hash": "d9594b0bbbcd05092c55d3c687be24a155b97e296ea55c59df18d986aa2894ff",
-    "id": "evt-fc9aa69faf",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "정동"
   },
   {
     "title": "오~감각미술관",
@@ -12203,44 +11956,6 @@
     "dong": "장흥면"
   },
   {
-    "title": "2026 새빛문화예술클럽 <시민의 메아리>",
-    "category": "festival",
-    "description": "정조테마공연장 어울무대에서 열리는 행사예요. 문의 031-290-3544",
-    "start_date": "2026-05-01",
-    "end_date": "2026-10-31",
-    "location_name": "정조테마공연장 어울무대",
-    "address": "경기 정조테마공연장 어울무대",
-    "latitude": null,
-    "longitude": null,
-    "region": "경기도",
-    "district": null,
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202607/3705e135e81c48d5a9ce41efd56b224b.jpg",
-    "official_link": "https://www.swcf.or.kr/?p=29_view&amp;idx=2975&amp;listUrl=29&amp;curYear=2026&amp;curMonth=7&amp;searchDetail_flag=&amp;page=1",
-    "tags": [
-      "#공연",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "387195",
-    "content_hash": "9b03e5b1432774f4085a0c38389ca06463bc4564749f0ad48d6743e50c058e08",
-    "id": "evt-84b3b4689a",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null
-  },
-  {
     "title": "[서울문화재단] 2026 서울문화예술교육 프로그램 [모아, 담아] 1차",
     "category": "kids_experience",
     "description": null,
@@ -12360,7 +12075,7 @@
     "place_types": [
       "museum"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_api",
     "source_id": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159358&menuNo=200009",
     "content_hash": "cb04bb9c38bf0645c987beb4ee54620e4766cefbe32f7fd71254d97439e6fb0e",
@@ -12399,7 +12114,7 @@
     "place_types": [
       "museum"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "383876",
     "content_hash": "7875ca5d31cd7be65f40cb0b9bade285c21da9efbfafddf76002e339b9f3cb31",
@@ -12865,47 +12580,6 @@
     "apply_end": null
   },
   {
-    "title": "2026 수주문학관 기획전시 <술로 자라서 글에 살고>展",
-    "category": "exhibition",
-    "description": "부천문화재단에서 열리는 전시예요. 문의 수주문학관 032-320-6434\n운영 시간 화-일 09:30-18:00 / 월요일 휴관",
-    "start_date": "2026-05-29",
-    "end_date": "2026-10-31",
-    "location_name": "부천문화재단",
-    "address": "경기도 부천시 장말로 107 복사골문화센터",
-    "latitude": 37.494467,
-    "longitude": 126.753976,
-    "region": "경기도",
-    "district": "부천시",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/3fb8ff93e0d34cf1afd4c5a5be172e56.jpg",
-    "official_link": "http://www.bcf.or.kr/",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "cultural_space"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "382397",
-    "content_hash": "ebc15fcb8dd37c236153ed31f53253e7284ebf7f2454128f49b01dc57d0e4665",
-    "id": "evt-9905159d8c",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "상동"
-  },
-  {
     "title": "[종로문화재단] 김창열 화가의 집 개관전 [김창열, 물방울의 흔적]",
     "category": "exhibition",
     "description": null,
@@ -13342,47 +13016,6 @@
     "created_at": "2026-10-20T13:26:20.263025+00:00",
     "updated_at": "2026-10-20T13:46:55.788255+00:00",
     "dong": "성수동"
-  },
-  {
-    "title": "[금천문화재단] 2026 생활밀착형 문화예술교육 [가가호호:금천감각정원]",
-    "category": "kids_experience",
-    "description": "[금천문화재단] 2026 생활밀착형 문화예술교육 미디어아트로 피어나는 우리가족 감각소통 [가가호호:금천감각정원] 2026.6 . ~ 10. 가가호호: 금천감각정원은 문화체육관광부 주최, 한국문화예술교육진흥원과 금천문화재단이 주관하는 생활밀착형 문화예술교육 사업입니다. 금천구 생애주기별 다양한 가족을 대상으로, '미디어아트'를 통해 우리 가족만의 이야기를 만드는 과정에서 가족 간 정서적 교감과 소통을 통해 건강한 가족 여가 문화를 만듭니다. 대상 영유아를 양육하는 보호자 유아동 가족 어린이청소년 가족 전연령 다문화 가족 청년 1인 가\n운영 시간 매주 수 13:00~15:30",
-    "start_date": "2026-06-10",
-    "end_date": "2026-10-31",
-    "location_name": "금천마을활력소 어울샘",
-    "address": "서울특별시 금천구 탑골로 22 3층",
-    "latitude": 37.4518093222104,
-    "longitude": 126.91164928524,
-    "region": "서울특별시",
-    "district": "금천구",
-    "is_family_friendly": true,
-    "target_age_group": "toddler",
-    "age_min": 0.0,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://gcfac.or.kr/board/noticeDetail?gcfac_menu_cd=U0139&board_gb=notice&board_seq=9154&currRow=1",
-    "tags": [
-      "#체험",
-      "#교육",
-      "#야간",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "157998",
-    "content_hash": "59648759328493d7385503178a0ac46b600a3fbdb0dc00c1fe6aa4de03cf6f52",
-    "id": "evt-fc214ada81",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "시흥5동"
   },
   {
     "title": "[서울시립 북서울미술관] 권병준: 내 마음속에 너는",
@@ -14095,47 +13728,6 @@
     "dong": "성수동"
   },
   {
-    "title": "[서울역사박물관] XR 전시 [걷는 순간 역사가 펼쳐집니다]",
-    "category": "exhibition",
-    "description": "걷는 순간 역사가 펼쳐집니다 Snapdragon 기반 AR Glass XR 전시 2026. 07. 01-2026.10.31 서울역사박물관 3F 전시실\n운영 시간 10:00 / 11:00 / 12:00 / 14:30 / 15:30 / 16:30",
-    "start_date": "2026-07-01",
-    "end_date": "2026-10-31",
-    "location_name": "서울역사박물관",
-    "address": "서울특별시 종로구 새문안로 55",
-    "latitude": 37.570507525011855,
-    "longitude": 126.97052372473162,
-    "region": "서울특별시",
-    "district": "종로구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.facebook.com/photo?fbid=1435935265234347&set=pcb.1435935325234341",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "158749",
-    "content_hash": "4f98ecfdb61aeb28a53a45878015b051e043c1e371390796924c7500f5caebf4",
-    "id": "evt-11e5be5e84",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "사직동"
-  },
-  {
     "title": "2027 강동구 자원순환센터 시설 견학 프로그램 (화,목 운영)",
     "category": "kids_experience",
     "description": "서울시 공공서비스예약 교육체험 프로그램이에요. 대상: 고등학생(인솔자 동반 필요), 성인, 중학생(인솔자 동반 필요), 청소년(인솔자 동반 필요), 초등학생(인솔자 동반 필요) 장소: 강동구 자원순환센터 예약해야 갈 수 있어요.",
@@ -14381,44 +13973,6 @@
     "dong": "두동면",
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "수문장 마켓 페스티벌",
-    "category": "festival",
-    "description": "화홍사랑채 앞 광장에서 열리는 행사예요. 문의 031-290-3583",
-    "start_date": "2026-07-11",
-    "end_date": "2026-10-31",
-    "location_name": "화홍사랑채 앞 광장",
-    "address": "경기 화홍사랑채 앞 광장",
-    "latitude": null,
-    "longitude": null,
-    "region": "경기도",
-    "district": null,
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/rdf/26/08/rdf_202608192124183143.jpg",
-    "official_link": "https://www.swcf.or.kr/?p=29_view&idx=3011&listUrl=29&curYear=2026&curMonth=7&searchDetail_flag=&page=1",
-    "tags": [
-      "#야외",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "394067",
-    "content_hash": "3e53ca02b0c3c6f8a7cc593baaa4b02aac9162b9b03bd512ea21d6ffa92073c9",
-    "id": "evt-6081c74b3c",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-27T22:58:35.587508+00:00",
-    "age_min": null,
-    "age_max": null
   },
   {
     "title": "여민공수與民共守",
@@ -15807,44 +15361,6 @@
     "created_at": "2026-11-11T04:42:48.515581+00:00",
     "updated_at": "2026-11-11T04:42:48.515581+00:00",
     "dong": "증산동"
-  },
-  {
-    "title": "[노들섬] 오픈노들",
-    "category": "festival",
-    "description": "오늘, 당신이 오늘은 큐레이션 합니다 오픈노들 Special Delivery To. 당신 From. 노들섬 서울문화재단 서울, 예술이 되다\n운영 시간 추후 공지",
-    "start_date": "2026-08-04",
-    "end_date": "2026-10-31",
-    "location_name": "노들섬",
-    "address": "서울특별시 용산구 양녕로 445",
-    "latitude": 37.5176638307111,
-    "longitude": 126.958036465507,
-    "region": "서울특별시",
-    "district": "용산구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://nodeul.org/program/%ec%98%a4%ed%94%88%eb%85%b8%eb%93%a4/",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "158941",
-    "content_hash": "ce1b37df3d3efef7937d35b49376ddb8aec5fe74e0fa4b5fd02d37b7960de192",
-    "id": "evt-6753f16121",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "이촌2동"
   },
   {
     "title": "한국·프랑스 수교 140주년 특별전 《두 도시, 하나의 불꽃》 2 FEUX 2 FLAMMES",
@@ -17249,51 +16765,6 @@
     "apply_end": null
   },
   {
-    "title": "세미원 수련문화제",
-    "category": "festival",
-    "description": "세미원 수련문화제는 경기도 양평군에 위치한 세미원에서 개최되는 대표적인 가을 정원문화 축제이다. 세미원은 팔당호가 삼면을 둘러싸고 있는 물과 꽃의 정원으로, 동양의 전통정원 양식과 다양한 수생식물을 보유하고 있는 경기도 제1호 지방정원이다. 수련문화제는 세미원의 대표 수생식물인 수련을 중심으로 개최되는 행사이며, 가을철 특색 있는 정원 볼거리를 제공하는 축제이다. ‘꽃의 여왕’이라 불리는 빅토리아수련을 비롯해 이국적인 호주수련, 형형색색의 열대수련 등 다채로운 수련과 수생식물이 어우러진 차별화된 정원 경관을 선보인다. 관람객은 물결 위에 피어난 수련의 아름다움을 감상하며, 도심 속 여유로운 휴식을 즐길 수 있다. 특히 2026년 경기정원문화박람회의 개최지로 더욱 풍성한 정원문화 콘텐츠를 선보일 예정이다. 세미원 일대는 조선 후기 실학자 정약용의 배다리 역사가 깃든 장소로, 연꽃박물관, 장독대분수, 세한정, 배다리 등 다양한 시설을 갖추고 있어 자연·생태·문화예술이 어우러지는 복합문화공간이자 사계절 정원 관광지로서의 역할을 수행하고 있다.",
-    "start_date": "2026-09-01",
-    "end_date": "2026-10-31",
-    "location_name": "경기도 양평군",
-    "address": "경기도 양평군 양서면 양수로 93",
-    "latitude": 37.5409386577644,
-    "longitude": 127.323960794665,
-    "region": "경기도",
-    "district": "양평군",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "유료",
-    "thumbnail_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/97d01871-05c4-42be-ab22-00365537c2c0_1.jpg",
-    "official_link": "https://www.semiwon.or.kr/bbs/board.php?bo_table=notice&wr_id=120",
-    "tags": [
-      "#체험",
-      "#교육",
-      "#실내",
-      "#꽃",
-      "#공연",
-      "#전통"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "kfes",
-    "source_id": "97d01871-05c4-42be-ab22-00365537c2c0",
-    "content_hash": "8628c384638536a576ba1822340296822dd024a34ee3f7a84c1911ce6d96e4c4",
-    "id": "evt-27fb7736b3",
-    "created_at": "2026-10-19T07:54:16.486878+00:00",
-    "updated_at": "2026-11-09T02:24:44.498548+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "양서면",
-    "apply_start": null,
-    "apply_end": null
-  },
-  {
     "id": "evt-2980efad38",
     "title": "아트스펙트럼 2026",
     "category": "exhibition",
@@ -17329,82 +16800,6 @@
       "park_playground",
       "museum"
     ]
-  },
-  {
-    "title": "오래오래 함께가게 팝업",
-    "category": "popup",
-    "description": "성수플레이스에서 열리는 팝업스토어예요. \n운영 시간 월~일 11:00 - 20:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-09-01",
-    "end_date": "2026-10-31",
-    "location_name": "성수플레이스",
-    "address": "서울 성동구 연무장3길 8-27",
-    "latitude": 37.543927,
-    "longitude": 127.051731,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/4a244d0f%2Ca2a2%2C49fa%2Cb5fa%2C877788c088d1",
-    "official_link": "https://popply.co.kr/popup/6020",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6020",
-    "content_hash": "0446b2f8a4a34511ae55caa3f8ff8fc53978eaed3d01b04f9ef5adcf0445e33e",
-    "id": "evt-8620a488de",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00"
-  },
-  {
-    "title": "태조 이성계 축제",
-    "category": "festival",
-    "description": "태조 이성계 사냥행차 재연+지역예술인 단체 문화공연+전통무예시연+설치미술 전시 및 포토존 등\n주관 서울특별시 성동구청",
-    "start_date": "2026-09-01",
-    "end_date": "2026-10-31",
-    "location_name": "살곶이다리",
-    "address": "서울특별시 성동구 행당동 58",
-    "latitude": 37.553094,
-    "longitude": 127.046658,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.sd.go.kr/tour/contents.do?key=3947&",
-    "tags": [
-      "#공연",
-      "#전통"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "f-7ba1f237ac80",
-    "content_hash": "232ccd865180e286b2d0609e3ec94dc2f7f36e5dc225b572ecc951d91d021147",
-    "id": "evt-93bb7239a1",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "행당동"
   },
   {
     "title": "[구립증산도서관] 책 읽어주는 야옹이 사서",
@@ -17491,48 +16886,6 @@
     "age_min": null,
     "age_max": null,
     "dong": "함평읍"
-  },
-  {
-    "title": "서울숲 JAZZ페스티벌",
-    "category": "festival",
-    "description": "유명 재즈팀이 참여하는 재즈공연 및 부대행사 등\n주관 서울특별시 성동구청",
-    "start_date": "2026-09-01",
-    "end_date": "2026-10-31",
-    "location_name": "서울숲공원",
-    "address": "서울특별시 성동구 뚝섬로 273",
-    "latitude": 37.54307015,
-    "longitude": 127.0417991,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.sd.go.kr/tour/contents.do?key=3948&",
-    "tags": [
-      "#야외",
-      "#공연"
-    ],
-    "place_types": [
-      "park_playground",
-      "nature"
-    ],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "f-d36ca06aac85",
-    "content_hash": "4179a9e09768a894c5421709d0f06a4ed850a40076b85d3d6342e62bdfdca8a1",
-    "id": "evt-e719fbb611",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "성수동"
   },
   {
     "title": "[중랑아트센터] 미디어 체험전 [반짝 깜빡 사르르]",
@@ -17912,43 +17265,6 @@
     "dong": "서부면",
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "토이 스토리 팝업 : 하우스 오브 토이스토리",
-    "category": "popup",
-    "description": "+LECT HOUSE에서 열리는 캐릭터 팝업스토어예요. \n운영 시간 월~일 12:00 - 21:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-09-04",
-    "end_date": "2026-10-31",
-    "location_name": "+LECT HOUSE",
-    "address": "서울 성동구 연무장3길 8-9",
-    "latitude": 37.544671,
-    "longitude": 127.051695,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/3735cf38%2C3452%2C405b%2Cb2de%2C80e73904c135",
-    "official_link": "https://popply.co.kr/popup/5944",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "5944",
-    "content_hash": "554e8d7f4020a12d889dbced2e613fee89b4f3dcea6557a7728fdaa0f6966ca6",
-    "id": "evt-7191b87cb3",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00"
   },
   {
     "title": "사이의 결 3부 《유동하는 경계》",
@@ -19424,46 +18740,6 @@
     "dong": "오륜동"
   },
   {
-    "title": "2026년 안정리예술인광장 하반기 기획전시 《미스터두낫띵의 보통날-Mr. donothings Normal day》",
-    "category": "exhibition",
-    "description": "자신만의 방식으로 하루를 버텨내는 미스터두낫띵을 통해 일상 속 작은위로와 공감을 전달하는 캐릭터 전시\n운영 시간 10:00~17:00\n주관 평택시문화재단",
-    "start_date": "2026-09-14",
-    "end_date": "2026-10-31",
-    "location_name": "안정리예술인광장 생활예술센터",
-    "address": "경기도 평택시 팽성읍 안정쇼핑로 11",
-    "latitude": 36.95956,
-    "longitude": 127.043959,
-    "region": "경기도",
-    "district": "평택시",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#야외",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "e-de970891cd16",
-    "content_hash": "5d71feee5b137d123b9139258a4f724fa340ff8963716799d10db35dbfe3b088",
-    "id": "evt-2ce1242470",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "팽성읍"
-  },
-  {
     "title": "2026년 한국수중발굴 50년 기념 특별전 <바다를 건넌 나무, 자단>",
     "category": "exhibition",
     "description": "국립해양문화재연구소 목포해양유물전시관에서 열리는 전시예요. 문의 국립해양유산연구소 061-270-3001\n운영 시간 화-일 09:00-18:00 / 월요일 휴관",
@@ -19717,44 +18993,6 @@
     "age_max": null,
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "프롬퓨처 팝업",
-    "category": "popup",
-    "description": "갤러리아 백화점 명품관 EAST 3층에서 열리는 패션 팝업스토어예요. \n운영 시간 월~목 10:30 - 20:00 · 금~일 10:30 - 20:30 · 안내 및 주의사항 · *24-25는 FROM FUTURE의 한국 독점 유통사입니다. · 24–25 is the exclusive distribu \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-09-15",
-    "end_date": "2026-10-31",
-    "location_name": "갤러리아 백화점 명품관 EAST 3층",
-    "address": "서울 강남구 압구정로 407",
-    "latitude": 37.522051,
-    "longitude": 127.018446,
-    "region": "서울특별시",
-    "district": "강남구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": true,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/ea6506e2%2Caad0%2C44ef%2C9197%2C172c5926d95c",
-    "official_link": "https://popply.co.kr/popup/6061",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6061",
-    "content_hash": "cf32161e3c3cb0e5cf4b504166df442ce1862560fb6840a78b65cb8aaa26a0f8",
-    "id": "evt-e16c413e96",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "dong": "신사동"
   },
   {
     "title": "교만은 겸손보다 좋다",
@@ -20176,47 +19414,6 @@
     "dong": "우2동",
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "[남도향토음식박물관] 특별기획 김도형 목조각展 [원: ONE]",
-    "category": "exhibition",
-    "description": "남도향토음식박물관에서 열리는 전시예요. 문의 062-574-0753\n운영 시간 화-일 09:00-18:00 / 월요일 휴관",
-    "start_date": "2026-09-18",
-    "end_date": "2026-10-31",
-    "location_name": "남도향토음식박물관",
-    "address": "전남광주통합특별시 북구 설죽로 477 남도향토음식박물관",
-    "latitude": null,
-    "longitude": null,
-    "region": "광주광역시",
-    "district": "북구",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/rdf/26/09/rdf_2026091821224961714.jpg",
-    "official_link": "http://bukgu.gwangju.kr/namdofood/",
-    "tags": [
-      "#실내",
-      "#먹거리",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "399222",
-    "content_hash": "093fc60c1bcd6d30ed61d90c37b1983f6fa62b9c792c2f528411cc6566777e7c",
-    "id": "evt-13c045e0e3",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null
   },
   {
     "title": "앤커 팝업",
@@ -21125,43 +20322,6 @@
     "apply_end": null
   },
   {
-    "title": "던스트 팝업",
-    "category": "popup",
-    "description": "던스트 성수 플래그십 스토어에서 열리는 패션 팝업스토어예요. \n운영 시간 월~일 11:00 - 20:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-09-22",
-    "end_date": "2026-10-31",
-    "location_name": "던스트 성수 플래그십 스토어",
-    "address": "서울 성동구 연무장7길 7",
-    "latitude": 37.543351,
-    "longitude": 127.054437,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/153a8329%2Cdef2%2C4097%2C8e87%2C6cf23895afd0",
-    "official_link": "https://popply.co.kr/popup/6127",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6127",
-    "content_hash": "420feacddc37fb98df8ef8df1e1df85307f4945e351324b38dab36e8af7e680f",
-    "id": "evt-de9624c745",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00"
-  },
-  {
     "title": "두암 김용두 기증 30년 기념 특별전 '나의 인생 박물관'",
     "category": "exhibition",
     "description": "국립진주박물관에서 열리는 전시예요. 문의 국립진주박물관 055-740-0698\n운영 시간 화-일 09:00-18:00 / 월요일 휴관",
@@ -21403,44 +20563,6 @@
     "dong": "명동"
   },
   {
-    "title": "렌즈미 명동중앙점 팝업 이벤트",
-    "category": "popup",
-    "description": "성수·여의도 등에서 열리는 뷰티 팝업스토어예요. 사전 예약이 필요해요. \n운영 시간 월~일 10:00 - 22:30 · 안내 및 주의사항 · 별도 입장 제한 없이 누구나 자유롭게 관람 가능합니다. · 모든 결제는 온라인이 아닌 매장 현장에서 진행됩니다. · 사전 예약 고객, 현장 구매 고객 중복 참 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-09-28",
-    "end_date": "2026-10-31",
-    "location_name": "서울 중구 명동10길 27",
-    "address": "서울 중구 명동10길 27",
-    "latitude": 37.563146,
-    "longitude": 126.985829,
-    "region": "서울특별시",
-    "district": "중구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": true,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/20f34db6%2C4bac%2C436a%2Cba60%2C72790e59af38",
-    "official_link": "https://popply.co.kr/popup/6108",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6108",
-    "content_hash": "44f103bb6e32a6dc5917949f63a2fd85f451ec291e64619389bedb5414251912",
-    "id": "evt-8fd2f3137e",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "dong": "명동"
-  },
-  {
     "title": "SEOUL NEVER SLEEPS X GREAT PLACES 팝업",
     "category": "popup",
     "description": "상상마당 디자인스퀘어에서 열리는 패션 팝업스토어예요. \n운영 시간 월~일 11:00 - 21:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -21643,46 +20765,6 @@
     "apply_end": null
   },
   {
-    "id": "evt-00c9f27775",
-    "title": "튼튼쑥쑥 걷기대회",
-    "category": "festival",
-    "description": "어린이 걷기대회\n주관 성남시민간어린이집연합회",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "율동공원",
-    "address": "경기도 성남시 분당구 문정로 72",
-    "latitude": 37.376552,
-    "longitude": 127.152416,
-    "region": "경기도",
-    "district": "성남시",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#야외"
-    ],
-    "status": "ended",
-    "created_at": "2026-07-28T00:00:00Z",
-    "updated_at": "2026-10-25T04:27:45.325147+00:00",
-    "place_types": [
-      "park_playground"
-    ],
-    "dong": "율동",
-    "age_min": null,
-    "age_max": null,
-    "source": "public_data",
-    "source_id": "f-6f75451e8711",
-    "content_hash": "d4ad3aaef65e3011d3b7df34c6f8732aaa229b5cd54d9488d54945cd4565eb77"
-  },
-  {
     "title": "[마포구립서강도서관] 4분기/어린이갤러리 [단어수집가]",
     "category": "kids_experience",
     "description": null,
@@ -21726,236 +20808,6 @@
     "dong": "서강동"
   },
   {
-    "title": "메디힐 X 서울시 팝업",
-    "category": "popup",
-    "description": "올리브영 N성수 1F에서 열리는 뷰티 팝업스토어예요. \n운영 시간 월~일 10:00 - 22:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "올리브영 N성수 1F",
-    "address": "서울 성동구 연무장7길 13",
-    "latitude": 37.544207,
-    "longitude": 127.054377,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/45a3f4fc%2Cac15%2C4281%2Caed7%2Ce44bbdd341d6",
-    "official_link": "https://popply.co.kr/popup/6290",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6290",
-    "content_hash": "f37c83ab0c92c4c9060755d0d2ff21f33eaae33c67d84cdf77c521f878c71e0b",
-    "id": "evt-180e22d746",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00"
-  },
-  {
-    "title": "제로이드 X 누렁이 팝업",
-    "category": "popup",
-    "description": "올리브영 홍대 타운에서 열리는 캐릭터·뷰티 팝업스토어예요. \n운영 시간 월~일 12:00 - 21:00 · 안내 및 주의사항 · *2025, 2026 고객이 가장 추천하는 브랜드 대상 l 주관 중앙일보 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "올리브영 홍대 타운",
-    "address": "서울 마포구 홍익로6길 57",
-    "latitude": 37.556601,
-    "longitude": 126.924379,
-    "region": "서울특별시",
-    "district": "마포구",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/f5a7ef9a%2C0bf3%2C4e3b%2Ca26e%2Cbf2ba035b058",
-    "official_link": "https://popply.co.kr/popup/6220",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [
-      "park_playground"
-    ],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6220",
-    "content_hash": "ceae15952bb8c85b2d0c17ecaaf4139e6c227fb5a755f3fe4430969166d7a5b8",
-    "id": "evt-377fbd436a",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "dong": "동교동"
-  },
-  {
-    "title": "《예고를 빛낸 사람 수상작가전: 첫 장면 Award-Winning Alumni Exhibition: The First Scene》",
-    "category": "exhibition",
-    "description": "서울아트센터 도암 도암갤러리에서 열리는 전시예요. 문의 02-2287-0462/0512\n운영 시간 화–토 10:00–18:00 (일, 월, 공휴일 휴관)",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "서울아트센터 도암 도암갤러리",
-    "address": "서울특별시 종로구 평창문화로 70 서울아트센터 도암",
-    "latitude": 37.606017,
-    "longitude": 126.969236,
-    "region": "서울특별시",
-    "district": "종로구",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/692b81e37e5e4207b935d10e8c9dc293.png",
-    "official_link": "https://doam.me/index",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "cultural_space"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "399644",
-    "content_hash": "179c6355ffdcff98d5f5f085d1dcb74fb4ff1477ee035f9af24a8c9842dc77d8",
-    "id": "evt-3f18863169",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "평창동"
-  },
-  {
-    "title": "아로셀 팝업",
-    "category": "popup",
-    "description": "올리브영 강남 타운점에서 열리는 뷰티 팝업스토어예요. \n운영 시간 월~일 10:00 - 22:30 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "올리브영 강남 타운점",
-    "address": "서울 서초구 강남대로 429",
-    "latitude": 37.500777,
-    "longitude": 127.025771,
-    "region": "서울특별시",
-    "district": "서초구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/a61c45c5%2C34a4%2C4acb%2Cab54%2Ce4c7fa004a14",
-    "official_link": "https://popply.co.kr/popup/6283",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6283",
-    "content_hash": "009060c3ecd3d0e2939460316f625dd0ab6ffa1ac46501e2515cb94779c08e28",
-    "id": "evt-554529aa86",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "dong": "서초4동"
-  },
-  {
-    "id": "evt-5a672f3b60",
-    "title": "제5회 정자동 놀터축제 및 작품발표회",
-    "category": "festival",
-    "description": "제5회 정자동 놀터축제 및 작품발표회 — 정자동 봉우재어린이공원 일대에서 진행되는 축제·행사입니다. 경기도. 현장 방문·접수 가능. 요금: 현장 확인.",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "정자동 봉우재어린이공원 일대",
-    "address": "경기도 성남시 분당구 정자동 145",
-    "latitude": null,
-    "longitude": null,
-    "region": "경기도",
-    "district": "성남시",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": true,
-      "stroller": true,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "현장 확인",
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#축제",
-      "#야외축제",
-      "#주말가족",
-      "#체험학습"
-    ],
-    "status": "ended",
-    "created_at": "2026-07-28T00:00:00Z",
-    "updated_at": "2026-07-28T00:00:00Z",
-    "place_types": [
-      "park_playground"
-    ]
-  },
-  {
-    "title": "[레오앤갤러리] EmotionⅡ (부제:가을을 닮은 감성)",
-    "category": "exhibition",
-    "description": "부산문화재단에서 열리는 전시예요. 문의 010-5303-9814\n운영 시간 11:00~18:00(월,화 휴관) (토,일 1:00 오픈)",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "부산문화재단",
-    "address": "부산광역시 남구 우암로 84-1 부산문화재단",
-    "latitude": null,
-    "longitude": null,
-    "region": "부산광역시",
-    "district": "남구",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/rdf/26/10/rdf_2026102721192685816.jpg",
-    "official_link": "http://www.bscf.or.kr/",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405247",
-    "content_hash": "98168fd0cf672df296b1136ac135909c385eeb9a2b378568e160da096b14a8f2",
-    "id": "evt-5c8e749da9",
-    "created_at": "2026-10-28T23:05:09.583559+00:00",
-    "updated_at": "2026-10-28T23:05:09.583559+00:00"
-  },
-  {
     "title": "롱테이크 팝업",
     "category": "popup",
     "description": "올리브영 뷰티 더 맨션 성수에서 열리는 뷰티 팝업스토어예요. \n운영 시간 월~일 10:00 - 22:00 · 안내 및 주의사항 · *팔로우 이벤트는 오후 8시까지 참여 가능합니다. \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -21991,42 +20843,6 @@
     "id": "evt-5e775140ec",
     "created_at": "2026-10-27T22:58:35.587508+00:00",
     "updated_at": "2026-10-27T22:58:35.587508+00:00"
-  },
-  {
-    "id": "evt-6498c233fe",
-    "title": "2026청도세계코미디아트페스티벌",
-    "category": "festival",
-    "description": "2026청도세계코미디아트페스티벌 — 청도야외공연장에서 진행되는 축제·행사입니다. 경상북도. 현장 방문·접수 가능. 요금: 현장 확인.",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "청도야외공연장",
-    "address": "경상북도 청도군 화양읍 동천리 457",
-    "latitude": 35.64842,
-    "longitude": 128.718599,
-    "region": "경상북도",
-    "district": "청도군",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": true,
-      "stroller": true,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "현장 확인",
-    "thumbnail_url": null,
-    "official_link": "http://www.청도코아페.kr",
-    "tags": [
-      "#축제",
-      "#야외축제",
-      "#주말가족",
-      "#체험학습"
-    ],
-    "status": "ended",
-    "created_at": "2026-07-28T00:00:00Z",
-    "updated_at": "2026-07-28T00:00:00Z",
-    "place_types": [],
-    "dong": "화양읍"
   },
   {
     "title": "오브젝트 X 소프트썸네일 팝업 : Little Eyes, The Town",
@@ -22065,208 +20881,6 @@
     "created_at": "2026-10-20T13:26:20.263025+00:00",
     "updated_at": "2026-10-20T13:46:55.788255+00:00",
     "dong": "동교동"
-  },
-  {
-    "title": "[마포구립서강도서관] 10월/어린이메이킹 [해봄아 노올자! 해봄맘껏Time]",
-    "category": "kids_experience",
-    "description": "해봄아 노올자 메이커스페이스 해봄에서？ 무한한 상상력으로 무엇이든 마음껏 만들어보세요! 대상 마포구립도서관 정회원, 해봄이로 등록한 초등학생 장소 4층 어린이실 해봄기간 2026. 10. 1.(목)~10. 31.(토) 매주 목·금·토요일 15:00-17:00 ※10. 3.(토), 10. 9.(금), 10. 24.(토) 법정공휴일 및 도서관 사정으로 미운영 모집 온라인 (4명) - 참여일 2주 전 '목'요일 오전 9시, 홈페이지 선착순 접수 서강도서관 홈페이지 - 문화행사마당 - 서강 MAKERS - 해봄 & BOOK C 소개 - 해\n운영 시간 매주 목·금·토요일 15:00~17:00",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "마포구립서강도서관",
-    "address": "서울특별시 마포구 독막로 165",
-    "latitude": 37.5477347268018,
-    "longitude": 126.932061794829,
-    "region": "서울특별시",
-    "district": "마포구",
-    "is_family_friendly": true,
-    "target_age_group": "elementary",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://mplib.mapo.go.kr/sglib/PGM3028/eventDetail.do?eventSn=13429",
-    "tags": [
-      "#체험",
-      "#교육",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "159616",
-    "content_hash": "42b72b9ac6fc993197352619e4bf37117ea57cab690d901a3f1c0f661cb30b31",
-    "id": "evt-66883d5055",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "서강동"
-  },
-  {
-    "id": "evt-7b41020cb5",
-    "title": "김수환추기경 사랑과 나눔 문화축전",
-    "category": "festival",
-    "description": "김수환추기경 사랑과 나눔 문화축전 — 김수환추기경 사랑과 나눔공원 일원에서 진행되는 축제·행사입니다. 대구광역시. 현장 방문·접수 가능. 요금: 현장 확인.",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "김수환추기경 사랑과 나눔공원 일원",
-    "address": "대구광역시 군위군 군위읍 용대리 424",
-    "latitude": null,
-    "longitude": null,
-    "region": "대구광역시",
-    "district": "군위군",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": true,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "현장 확인",
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#축제",
-      "#야외축제"
-    ],
-    "status": "ended",
-    "created_at": "2026-07-28T00:00:00Z",
-    "updated_at": "2026-07-28T00:00:00Z",
-    "place_types": [
-      "park_playground"
-    ],
-    "dong": "군위읍"
-  },
-  {
-    "title": "[구립증산도서관] 가족열람실 10월 북큐레이션 [같이 떠나자, 예술의 세계로]",
-    "category": "kids_experience",
-    "description": "가족열람실 10월 북큐레이션 같이 떠나자, 예술의 세계로 안녕하세요, 여러분? 10월이에요! 여름도 다 지나고, 어느새 가을의 한가운데에 놓였군요. 그래서 이번 북큐레이션은, 독서와 예술, 문화의 계절에 어울리게 그림, 음악, 춤, 영화 등 예술에 관한 이야기를 다룬 책들을 모았어요. 우리 같이 읽어요. 그리고 나는 어떤 그림이나 음악을 좋아하는지, 무슨 영화와 춤추기를 좋아하는지 이야기를 나눠봐요! *자세한 책 소개는 첨부파일을 확인해주세요! 일시 : 10월 1일(목) ~ 10월 31일(토) 장소 : 3층 가족열람실 문의 : 가족\n운영 시간 9:00~18:00",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "구립증산도서관",
-    "address": "서울특별시 은평구 증산로5길 6",
-    "latitude": 37.5828094398328,
-    "longitude": 126.907671330325,
-    "region": "서울특별시",
-    "district": "은평구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=229850",
-    "tags": [
-      "#체험",
-      "#교육",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "159753",
-    "content_hash": "88f88fee2702b2e70861addb6e6d4a0509fcf62b11b18104911ff37db0c8b7f3",
-    "id": "evt-87b02909c5",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "증산동"
-  },
-  {
-    "title": "릴리이브 X 굿럭트롤 팝업",
-    "category": "popup",
-    "description": "올리브영 뷰티맨션 성수 1층에서 열리는 뷰티 팝업스토어예요. \n운영 시간 월~일 10:00 - 20:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "올리브영 뷰티맨션 성수 1층",
-    "address": "서울 성동구 성수이로 108",
-    "latitude": 37.544551,
-    "longitude": 127.057387,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/fa9300ca%2Cfd57%2C4ac9%2Cab4b%2C6e07b09f9ed0",
-    "official_link": "https://popply.co.kr/popup/6259",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6259",
-    "content_hash": "be353c46736cb40f83f1fc3c76fc53c2e37754ec8a0d801d9cbf8615325027db",
-    "id": "evt-8b7a04484e",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00"
-  },
-  {
-    "title": "[구립증산도서관] 어린이열람실 10월 북큐레이션 [책을 읽으면 동물이 궁금해져!]",
-    "category": "kids_experience",
-    "description": "운영 시간 9:00~20:00",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "구립증산도서관",
-    "address": "서울특별시 은평구 증산로5길 6",
-    "latitude": 37.5828094398328,
-    "longitude": 126.907671330325,
-    "region": "서울특별시",
-    "district": "은평구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=229967&manageCd=MB&searchTarget=&searchStatus=OPEN",
-    "tags": [
-      "#체험",
-      "#교육",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "159724",
-    "content_hash": "cdbdedfa4977ed6f9cf2ec38866973bffc390076fbd9bcbe1b1f6b5908e02b1a",
-    "id": "evt-8f9791bdd8",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "증산동"
   },
   {
     "title": "예스24 × 벌룬프렌즈 팝업",
@@ -22514,199 +21128,6 @@
     "apply_end": null
   },
   {
-    "title": "시민의날 연계 출향 작가 전시회",
-    "category": "exhibition",
-    "description": "운영 시간 10:00~17:00\n주관 전남광주통합특별시 광양시 문화예술과",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "광양문화예술회관",
-    "address": "전남광주통합특별시 광양시 광양읍 향교길 9-30",
-    "latitude": 34.9799445,
-    "longitude": 127.5875087,
-    "region": "전라남도",
-    "district": "광양시",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [
-      "historical",
-      "cultural_space"
-    ],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "e-4c363f238d23",
-    "content_hash": "a4337c6dcfa26574ec7925c6a72459803371535f427008023ab63e6c6d77efba",
-    "id": "evt-e539e47fb5",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "광양읍"
-  },
-  {
-    "id": "evt-ef0fb7f625",
-    "title": "2026 모두모여모란",
-    "category": "festival",
-    "description": "의식행사+무대 공연 및 유관기관 참여\n주관 경기도 성남시 지역경제상권과",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "모란 민속 5일장",
-    "address": "경기도 성남시 중원구 둔촌대로 68",
-    "latitude": 37.429339,
-    "longitude": 127.12666,
-    "region": "경기도",
-    "district": "성남시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#공연",
-      "#전통"
-    ],
-    "status": "ended",
-    "created_at": "2026-07-28T00:00:00Z",
-    "updated_at": "2026-10-25T04:27:45.325147+00:00",
-    "place_types": [],
-    "age_min": null,
-    "age_max": null,
-    "source": "public_data",
-    "source_id": "f-6f26321539ea",
-    "content_hash": "6f24bcb81829fd33fe489935725076e82c6075a8e86df019b296cf52acd3ca17",
-    "dong": "성남동"
-  },
-  {
-    "title": "리센느 X 가우디 팝업",
-    "category": "popup",
-    "description": "서울 신사하우스에서 열리는 굿즈 팝업스토어예요. \n운영 시간 월~일 10:00 - 20:00 · 안내 및 주의사항 · ✅ 자세한 사항은 공지 이미지를 통해 확인해 주세요! \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "서울 신사하우스",
-    "address": "서울 강남구 강남대로162길 27",
-    "latitude": 37.520441,
-    "longitude": 127.020721,
-    "region": "서울특별시",
-    "district": "강남구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/7a786d78%2Ce9c4%2C4d8f%2C9b0d%2Cac3f27f38696",
-    "official_link": "https://popply.co.kr/popup/6188",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6188",
-    "content_hash": "6d49690489ebc95d662c7cf31cf644306067120c667171e9b4839dd7aaca17ae",
-    "id": "evt-fd4d26f891",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "dong": "신사동"
-  },
-  {
-    "title": "2026 부산 원먼스페스티벌 우리동네 문화살롱 페스타 8th",
-    "category": "festival",
-    "description": "부산 곳곳의 우리동네 소공연장에서 열리는 행사예요. 문의 [홈페이지 참고]",
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "location_name": "부산 곳곳의 우리동네 소공연장",
-    "address": "부산광역시 영도구 봉래나루로 214",
-    "latitude": 35.096863,
-    "longitude": 129.044241,
-    "region": "부산광역시",
-    "district": "영도구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/rdf/26/10/rdf_2026102721192645741.jpg",
-    "official_link": "https://busandabom.net/play/view.nm?menuCd=5&amp;lang=ko&amp;url=play&amp;res_no=2026100005&amp;playoftoday=Y",
-    "tags": [
-      "#공연",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405249",
-    "content_hash": "7ffd74ebc427a02902b8732723d00b8116b56072a648d69d4873cafc4caa4d7e",
-    "id": "evt-ff6a48aa49",
-    "created_at": "2026-10-28T23:05:09.583559+00:00",
-    "updated_at": "2026-10-28T23:05:09.583559+00:00",
-    "dong": "봉래동"
-  },
-  {
-    "title": "제23회 대구국제오페라축제",
-    "category": "festival",
-    "description": "주관 대구광역시청",
-    "start_date": "2026-10-02",
-    "end_date": "2026-10-31",
-    "location_name": "대구시 일원",
-    "address": "대구광역시 중구 공평로 88",
-    "latitude": 35.87155307,
-    "longitude": 128.6012201,
-    "region": "대구광역시",
-    "district": "중구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.daegu.go.kr",
-    "tags": [],
-    "place_types": [],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "f-2fc1c216c2eb",
-    "content_hash": "115bb663c729e96cd7bbe22396de97614b12e37f2167fa5bf2a1fa29c11ac891",
-    "id": "evt-296f12fb32",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "동인동"
-  },
-  {
     "title": "[종로문화재단] 2026 종로 가족공연축제",
     "category": "kids_experience",
     "description": "아이들극장 개관 10주년 2026 종로 가족공연축제 종로아이들극장 2026. 10. 2.(금) ~ 11. 1. (일) 공간 서커스살롱 해피해프닝 10.2.(금)~10.4.(일) 예술무대산 하얀나라 10. 9.(금)~10.11.(일) 일장일딴 컴퍼니 일장일딴 컬렉션 10.16.(금)~10.18.(일) 이야기기획단 시작과끝 저승할망 10. 23.(금)~10.25.(일) 극단 마루한 꼬마장승 가출기 10.30.(금)~11. 1.(일) 사진제공 : 각 공연단체, 아시테지코리아_Fotobee 주최·주관 종로문화재단 예매 아이들극장 NOL t\n운영 시간 금 19:30 토 13:00, 16:00 일 13:00, 16:00",
@@ -22824,89 +21245,6 @@
     "created_at": "2026-10-20T13:26:20.263025+00:00",
     "updated_at": "2026-10-20T13:46:55.788255+00:00",
     "dong": "삼성2동"
-  },
-  {
-    "title": "범어사성보박물관 2026 특별전 <백팔 노보이차 대전>",
-    "category": "exhibition",
-    "description": "범어사 성보박물관에서 열리는 전시예요. 문의 051-508-2200\n운영 시간 09:30-17:00 (16:30 입장마감), 매주 월요일 휴관",
-    "start_date": "2026-10-02",
-    "end_date": "2026-10-31",
-    "location_name": "범어사 성보박물관",
-    "address": "부산광역시 금정구 범어사로 296 범어사 성보박물관",
-    "latitude": 35.278417,
-    "longitude": 129.074387,
-    "region": "부산광역시",
-    "district": "금정구",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/rdf/26/10/rdf_2026102721192480761.jpg",
-    "official_link": "http://www.beomeomuseum.org/",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405240",
-    "content_hash": "07eb06c72c565e85754440105ca96215e19a589dba21f41d5a80bb796fdd14df",
-    "id": "evt-dbefbabc35",
-    "created_at": "2026-10-28T23:05:09.583559+00:00",
-    "updated_at": "2026-10-28T23:05:09.583559+00:00",
-    "dong": "청룡동"
-  },
-  {
-    "title": "모여봐요 동물의 숲 팝업 : 너굴 상점",
-    "category": "popup",
-    "description": "아이파크몰 리빙파크 3층 도파민 스테이션에서 열리는 팝업스토어예요. \n운영 시간 월~일 10:30 - 22:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-02",
-    "end_date": "2026-10-31",
-    "location_name": "아이파크몰 리빙파크 3층 도파민 스테이션",
-    "address": "서울 용산구 한강대로23길 55",
-    "latitude": 37.529802,
-    "longitude": 126.964639,
-    "region": "서울특별시",
-    "district": "용산구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": true,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/25ec3fb9%2Cbb0b%2C4fe7%2Ca721%2Ced245a158df4",
-    "official_link": "https://popply.co.kr/popup/6263",
-    "tags": [
-      "#야외",
-      "#무료"
-    ],
-    "place_types": [
-      "park_playground",
-      "nature"
-    ],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6263",
-    "content_hash": "9f53fdcb08935f9609b21bcc9e8cdc502c5f0e3ea69c0dfea3605349720975de",
-    "id": "evt-f83267a032",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "dong": "한강로동"
   },
   {
     "title": "오란고교 사교클럽 콜라보 카페",
@@ -23032,44 +21370,6 @@
     "updated_at": "2026-11-09T02:24:44.498548+00:00",
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "2026 상2동 예술마켓",
-    "category": "festival",
-    "description": "상2동 카페거리에서 열리는 행사예요. 문의 부천문화재단 문화예술창작부 032-320-6354~5",
-    "start_date": "2026-10-03",
-    "end_date": "2026-10-31",
-    "location_name": "상2동 카페거리",
-    "address": "경기도 부천시 원미구 조마루로 95",
-    "latitude": 37.500565,
-    "longitude": 126.754404,
-    "region": "경기도",
-    "district": "부천시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/c8b631cf72d246bd962dc4a7ad989c23.png",
-    "official_link": "https://www.bcf.or.kr/base/board/read?boardManagementNo=25&amp;boardNo=153179&amp;searchCategory=&amp;page=1&amp;searchType=&amp;searchWord=&amp;menuLevel=2&amp",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "400268",
-    "content_hash": "a7a77e9c7162793e4727d767d64830b7845b4ecd7d2fa1278d83c3f71fef6f57",
-    "id": "evt-345b6db250",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "상동"
   },
   {
     "title": "2026 드영미술관 인턴수료전 《MURMUR》",
@@ -23776,47 +22076,6 @@
     "apply_end": null
   },
   {
-    "title": "[구립증산도서관] 10월 미니멀 북큐레이션 [달마다, 나를 아끼는 습관] 책과 가까워지는 시간",
-    "category": "exhibition",
-    "description": "사서가 추천하는 10월 미니멀 북큐레이션 달마다, 나를 아끼는 습관 책과 가까워지는 시간 책과 함께 새로운 즐거움을 찾고, 삶에 활력과 여유를 더하는 시간을 가져보세요 일시 10월 6일(화) ~ 10월 31일(토) 장소 2층 종합자료실 문의 종합자료실 307-6030(내선 203) 도서관은 공공기관으로서 사업 결과 및 홍보 등의 사회적 기능을 필요로 하며, 행사 참여 시 비영리적 목적에 한하여 사진 촬영 및 도서관 홈페이지, 유튜브 등에 사진이 게재될 수 있습니다. 구립증산도서관\n운영 시간 주중 9:00~22:00 / 주말 09:00~18:00",
-    "start_date": "2026-10-06",
-    "end_date": "2026-10-31",
-    "location_name": "구립증산도서관",
-    "address": "서울특별시 은평구 증산로5길 6",
-    "latitude": 37.5828094398328,
-    "longitude": 126.907671330325,
-    "region": "서울특별시",
-    "district": "은평구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=230163",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "159723",
-    "content_hash": "f8140419600255bdfc5ef14d124abf925e9207ff57ea5eaab24d7481ee6a668a",
-    "id": "evt-ecffb9e08b",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "증산동"
-  },
-  {
     "title": "[인천오리지널탐방] 인천 구석구석을 각 분야의 ‘인천잘알’ 전문가들과 함께 탐방합니다.",
     "category": "festival",
     "description": "프로그램별 장소 상이에서 열리는 행사예요. 문의 010-7901-0034",
@@ -23974,43 +22233,6 @@
     "age_min": null,
     "age_max": null,
     "dong": "양평읍"
-  },
-  {
-    "title": "[프로젝트 허먼]《우리는 서로를 만든다》2부. 인간-기술",
-    "category": "exhibition",
-    "description": "부산문화재단에서 열리는 전시예요. 문의 010-5240-2705\n운영 시간 화 - 토 11:00 - 18:00",
-    "start_date": "2026-10-08",
-    "end_date": "2026-10-31",
-    "location_name": "부산문화재단",
-    "address": "부산광역시 남구 우암로 84-1 부산문화재단",
-    "latitude": null,
-    "longitude": null,
-    "region": "부산광역시",
-    "district": "남구",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/rdf/26/10/rdf_2026102721192332309.jpg",
-    "official_link": "http://www.bscf.or.kr/",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405236",
-    "content_hash": "bf65bd67c19613ed0e57a0b523ff888af151868db98416c7f5c1592f0cd28aa8",
-    "id": "evt-26f2dc8f26",
-    "created_at": "2026-10-28T23:05:09.583559+00:00",
-    "updated_at": "2026-10-28T23:05:09.583559+00:00"
   },
   {
     "title": "슬미 앤드 재엔더플루이드 《뉴 앙데팡당: 힛 더 스팟 Part.2》",
@@ -24712,52 +22934,6 @@
     "created_at": "2026-10-20T14:13:40.267525+00:00",
     "updated_at": "2026-10-20T14:13:40.267525+00:00",
     "dong": "증산동"
-  },
-  {
-    "title": "장항 1931 밤의 기행",
-    "category": "festival",
-    "description": "2026 장항 1931 밤의 기행은 장항도시탐험역 일원에서 장항의 근현대 생활문화와 지역의 역사적 특성을 주제로 개최되는 야간 문화관광 축제이다. \r\n개최일은 2026년 10월 10일, 10월 17일, 10월 30일, 10월 31일로 총 4일이며, 운영시간은 각 일자 17시부터 21시까지이다. \r\n날짜별 테마는 음악기행, 영화기행, 다방기행, 미식기행이며, 각 테마에 맞춘 공연·전시·체험·식음 프로그램으로 구성된 행사이다. \r\n주요 콘텐츠는 장항의 항구와 기차, 다방문화 등 근현대 생활사를 바탕으로 구성한 프로그램이다. \r\n옛 기차역과 무궁화호 열차, 옥상, 플랫폼 등 장항도시탐험역의 공간을 활용하며, 방문객이 공연 관람과 문화체험을 통해 장항의 생활문화와 역사를 접할 수 있도록 구성한 축제이다.",
-    "start_date": "2026-10-10",
-    "end_date": "2026-10-31",
-    "location_name": "충청남도 서천군",
-    "address": "충청남도 서천군 장항읍 장항로161번길 27 장항도시탐험역",
-    "latitude": 36.0129202944176,
-    "longitude": 126.695337094125,
-    "region": "충청남도",
-    "district": "서천군",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "입장료 무료(일부 체험 프로그램 유료)",
-    "thumbnail_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/ef371676-415d-4199-b9bd-2388640eedf8_1.jpg",
-    "official_link": "https://www.seocheonctf.or.kr/board/performance/view/5025.do?searchword=&searchkey=&page=1",
-    "tags": [
-      "#체험",
-      "#야간",
-      "#공연",
-      "#무료"
-    ],
-    "place_types": [
-      "historical",
-      "cultural_space"
-    ],
-    "status": "ended",
-    "source": "kfes",
-    "source_id": "ef371676-415d-4199-b9bd-2388640eedf8",
-    "content_hash": "327419b63541fc7b8bc2a7a1fa03338d1723ee8071fb4148a924bb30cb175f07",
-    "id": "evt-631879a113",
-    "created_at": "2026-10-19T07:54:16.486878+00:00",
-    "updated_at": "2026-11-09T02:24:44.498548+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "장항읍",
-    "apply_start": null,
-    "apply_end": null
   },
   {
     "title": "롬앤 팝업 : 10주년 생일파티",
@@ -25543,43 +23719,6 @@
     "dong": "춘의동",
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "더툴랩 팝업 : LASH GUARDIANS",
-    "category": "popup",
-    "description": "더툴랩 라운지 in 성수에서 열리는 뷰티 팝업스토어예요. \n운영 시간 월~수 · 휴무 · 목~토 13:00 - 19:00 · 일 · 휴무 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-15",
-    "end_date": "2026-10-31",
-    "location_name": "더툴랩 라운지 in 성수",
-    "address": "서울 성동구 연무장15길 11",
-    "latitude": 37.542836,
-    "longitude": 127.058936,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/a13a493c%2Cb30d%2C4096%2Cae5d%2C947dfb9f0970",
-    "official_link": "https://popply.co.kr/popup/6360",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6360",
-    "content_hash": "f375d1ce7374651503cc1e5b5db4bdf37baa36714c7b3a15fddbfa810ec57991",
-    "id": "evt-3d6031fafa",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00"
   },
   {
     "title": "에반게리온 팝",
@@ -26564,44 +24703,6 @@
     "dong": "신촌동"
   },
   {
-    "title": "삼팔당땡 팝업",
-    "category": "popup",
-    "description": "롯데월드몰 5층에서 열리는 팝업스토어예요. \n운영 시간 월~일 10:30 - 22:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-16",
-    "end_date": "2026-10-31",
-    "location_name": "롯데월드몰 5층",
-    "address": "서울 송파구 올림픽로 300",
-    "latitude": 37.513742,
-    "longitude": 127.104247,
-    "region": "서울특별시",
-    "district": "송파구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": true,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/1fa7beea%2C5898%2C46a6%2Ca3ae%2C383a75da5f0e",
-    "official_link": "https://popply.co.kr/popup/6337",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6337",
-    "content_hash": "d895f4cc2238fbad5fb9b3085f90cf01a8970012d919f476f7dc8d21c75104b4",
-    "id": "evt-f5ee89d56c",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "dong": "신천동"
-  },
-  {
     "title": "빈느 팝업",
     "category": "popup",
     "description": "현대백화점 신촌점 유플렉스 5층에서 열리는 뷰티 팝업스토어예요. \n운영 시간 월~일 10:30 - 22:00 · 안내 및 주의사항 · 백화점 휴점일: 10.19(월), 11.09(월) \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -26796,48 +24897,6 @@
     "created_at": "2026-10-20T13:26:20.263025+00:00",
     "updated_at": "2026-10-20T13:46:55.788255+00:00",
     "dong": "서교동"
-  },
-  {
-    "title": "인천시립박물관 2030 박물관클라쓰 대불호텔 미제사건",
-    "category": "exhibition",
-    "description": "운영 시간 19:00~20:30\n주관 인천시립박물관",
-    "start_date": "2026-10-17",
-    "end_date": "2026-10-31",
-    "location_name": "인천시립박물관",
-    "address": "인천광역시 연수구 청량로160번길 26",
-    "latitude": 37.42051833,
-    "longitude": 126.6531798,
-    "region": "인천광역시",
-    "district": "연수구",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": 0.0,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#체험",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "e-69a9c5c04d03",
-    "content_hash": "2acdfd68b1d6ff95740eac294db4cb589507fd4fb9351a55a813fe48beb8d77b",
-    "id": "evt-d518a9ea6c",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "옥련동"
   },
   {
     "title": "유성국화축제",
@@ -27211,86 +25270,6 @@
     "created_at": "2026-10-20T13:26:20.263025+00:00",
     "updated_at": "2026-10-20T13:46:55.788255+00:00",
     "dong": "반포4동"
-  },
-  {
-    "title": "진행 42.195km, a Story on the Road 길 위의 이야기 <최순연>",
-    "category": "exhibition",
-    "description": "애니메이션박물관에서 열리는 전시예요. 문의 033-245-6470\n운영 시간 10:00 ~ 18:00",
-    "start_date": "2026-10-20",
-    "end_date": "2026-10-31",
-    "location_name": "애니메이션박물관",
-    "address": "강원특별자치도 춘천시 서면 박사로 854 애니메이션박물관",
-    "latitude": 37.89307,
-    "longitude": 127.69185,
-    "region": "강원특별자치도",
-    "district": "춘천시",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/rdf/26/10/rdf_2026102321193878103.jpg",
-    "official_link": "https://www.gica.or.kr/Ani/index",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "403458",
-    "content_hash": "ebacf666e49fb09b733df868a64871d561ac934049a4031d1d71daf0df80ffbe",
-    "id": "evt-4c36368406",
-    "created_at": "2026-10-26T23:08:22.290282+00:00",
-    "updated_at": "2026-10-26T23:08:22.290282+00:00",
-    "dong": "서면"
-  },
-  {
-    "title": "2026 천안독립영화상영회",
-    "category": "festival",
-    "description": "인디플러스천안에서 열리는 행사예요. 문의 천안시영상미디어센터 041-415-0099",
-    "start_date": "2026-10-20",
-    "end_date": "2026-10-31",
-    "location_name": "인디플러스천안",
-    "address": "충청남도 천안시 동남구 중앙로 111",
-    "latitude": 36.799356,
-    "longitude": 127.153484,
-    "region": "충청남도",
-    "district": "천안시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/7f49fc43c92c44409afb4fad1f44b5a9.jpg",
-    "official_link": "https://www.cfac.or.kr/bbs/board.php?bo_table=notice&amp;wr_id=523&amp;page=1",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "401817",
-    "content_hash": "a58dfc53309faa13d465b4743c92038f4672483e3405c6a9c8054869e90bd745",
-    "id": "evt-5546fed31c",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "영성동"
   },
   {
     "title": "[서울시립과학관] 과학X예술 워크숍 [과학관에 온 예술가들]",
@@ -27934,7 +25913,7 @@
     "place_types": [
       "museum"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "local_culture",
     "source_id": "artgy-0000008457",
     "content_hash": "570fddb3089041c208bd590af8d0dc7c32ef4c2b11036eabd5ec36c093b30ae4",
@@ -28786,43 +26765,6 @@
     "dong": "견지동"
   },
   {
-    "title": "렌즈미 할로윈 팝업: LENS ME LAND",
-    "category": "popup",
-    "description": "1층에서 열리는 팝업스토어예요. 사전 예약이 필요해요. \n운영 시간 월~일 11:00 - 21:30 · 안내 및 주의사항 · ⚠️ 꼭 확인해 주세요! · 이벤트는 매장 상황에 따라 선착순으로 진행되며, 내용이 변경될 수 있어요. · 타 프로모션 및 할인과 중복 적용이 불가해요. ·  \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-23",
-    "end_date": "2026-10-31",
-    "location_name": "1층",
-    "address": "서울 성동구 연무장길 16-2",
-    "latitude": 37.543178,
-    "longitude": 127.05292,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": true,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/931b7067%2C74fe%2C484c%2C960a%2C4deda451d5f7",
-    "official_link": "https://popply.co.kr/popup/6331",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6331",
-    "content_hash": "af8624e62fdb17e222952ad68306883d7af158fc7cd3eb6c1d959bf3e4ee31bb",
-    "id": "evt-75326d934c",
-    "created_at": "2026-10-25T03:53:31.544125+00:00",
-    "updated_at": "2026-10-25T03:53:31.544125+00:00"
-  },
-  {
     "title": "라이엇게임즈 뮤직 & 월즈26 팝업",
     "category": "popup",
     "description": "롯데월드몰 1F 아트리움 스퀘어에서 열리는 게임 팝업스토어예요. \n운영 시간 월~일 10:30 - 22:00 · 안내 및 주의사항 · * 본 행사는 사전 예약 없이 현장 대기를 통해 입장 예정입니다. \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -29456,45 +27398,6 @@
     "apply_end": null
   },
   {
-    "title": "카메라루시다 <아카이브458프로젝트>",
-    "category": "exhibition",
-    "description": "평촌아트홀에서 열리는 전시예요. 문의 031-423-9070 / 010-5503-9071 / @camera_lusida\n운영 시간 10:00 ~ 18:00",
-    "start_date": "2026-10-24",
-    "end_date": "2026-10-31",
-    "location_name": "평촌아트홀",
-    "address": "경기도 안양시 동안구 평촌대로 76 평촌아트홀",
-    "latitude": 37.379976,
-    "longitude": 126.964015,
-    "region": "경기도",
-    "district": "안양시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/rdf/26/10/rdf_2026102621344601203.jpg",
-    "official_link": "https://ayac.or.kr/base/main/view",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405028",
-    "content_hash": "396df415c8013b8d0c76a67d7ae4ef56058819afb88960e0eac4332368395034",
-    "id": "evt-286ea79570",
-    "created_at": "2026-10-27T22:58:35.587508+00:00",
-    "updated_at": "2026-10-27T22:58:35.587508+00:00",
-    "dong": "갈산동"
-  },
-  {
     "title": "[용산문화재단] 협력전시 [Green Room 그린룸 by YEON YEOIN]",
     "category": "exhibition",
     "description": null,
@@ -30106,45 +28009,6 @@
     "dong": "창죽동"
   },
   {
-    "title": "시크릿K쇼윈도",
-    "category": "popup",
-    "description": "1층에서 열리는 푸드·뷰티·패션 팝업스토어예요. \n운영 시간 월~금 12:00 - 20:00 · 토 12:00 - 17:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-26",
-    "end_date": "2026-10-31",
-    "location_name": "1층",
-    "address": "서울 마포구 양화로 136",
-    "latitude": 37.554802,
-    "longitude": 126.921586,
-    "region": "서울특별시",
-    "district": "마포구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/1a3d2762%2C6fe8%2C41b9%2C8b7f%2C25b493a32a07",
-    "official_link": "https://popply.co.kr/popup/6437",
-    "tags": [
-      "#먹거리",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6437",
-    "content_hash": "444ef3bdd81179ec711ed1d92ebfadb4ff749ea88f5828cdb3d60a3c9893225b",
-    "id": "evt-8f53c1ffb1",
-    "created_at": "2026-10-27T22:58:35.587508+00:00",
-    "updated_at": "2026-10-27T22:58:35.587508+00:00",
-    "dong": "서교동"
-  },
-  {
     "title": "러블리본 팝업",
     "category": "popup",
     "description": "롯데월드몰 2F에서 열리는 캐릭터 팝업스토어예요. \n운영 시간 월~일 10:30 - 22:00 · 안내 및 주의사항 · ※ 스토리 인증은 24시간 이후에도 확인할 수 있도록 계정 태그 또는 캡처 등 인증 기록을 남겨주세요! \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -30738,45 +28602,6 @@
     "updated_at": "2026-10-30T22:54:19.210857+00:00"
   },
   {
-    "title": "[성수아뜰리에] After the Harvest - 볏짚, 도시의 새로운 물성",
-    "category": "exhibition",
-    "description": "성동문화원에서 열리는 전시예요. 문의 02-2204-7579\n운영 시간 10:00 ~ 18:00",
-    "start_date": "2026-10-27",
-    "end_date": "2026-10-31",
-    "location_name": "성동문화원",
-    "address": "서울특별시 성동구 왕십리로 281 성동문화원",
-    "latitude": null,
-    "longitude": null,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/4f1c69168f944cacbf2d8b12ed9e8683.jpg",
-    "official_link": "http://www.ssdc.or.kr/",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [
-      "cultural_space"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405481",
-    "content_hash": "e9ba0495c7a2e9f20afb49eb84ae1ab4b4cb0625c6f9fd7d3849312e705d82cc",
-    "id": "evt-c9d404296c",
-    "created_at": "2026-10-29T12:18:44.126303+00:00",
-    "updated_at": "2026-10-29T12:18:44.126303+00:00"
-  },
-  {
     "title": "핫토이 팝업",
     "category": "popup",
     "description": "AK플라자 홍대 2F에서 열리는 캐릭터 팝업스토어예요. \n운영 시간 월~금 11:00 - 22:00 · 토~일 10:30 - 22:00 · 안내 및 주의사항 · 📢 핫토이 팝업스토어 정보 · 📌 위치: AK플라자 홍대, 2F · 📅 기간: 10월 27일 ~ 11월 9일 · ⏰ 운영시 \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -31286,45 +29111,6 @@
     "dong": "창4동"
   },
   {
-    "title": "[노을이야기] 출판기념회 및 서예, 서각 전시회",
-    "category": "exhibition",
-    "description": "소월아트홀(성동문화회관)에서 열리는 전시예요. 문의 02-2204-7579\n운영 시간 09:00 ~ 21:00",
-    "start_date": "2026-10-29",
-    "end_date": "2026-10-31",
-    "location_name": "소월아트홀(성동문화회관)",
-    "address": "서울특별시 성동구 왕십리로 281 소월아트홀",
-    "latitude": 37.559259,
-    "longitude": 127.036005,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/rdf/26/10/rdf_2026102921172195053.jpg",
-    "official_link": "https://www.sdfac.or.kr/",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405590",
-    "content_hash": "1653422c8c5a495874cba2f8512ad5971e80342fa9f0785fe7e42387f0249678",
-    "id": "evt-0378c49f9b",
-    "created_at": "2026-10-30T22:54:19.210857+00:00",
-    "updated_at": "2026-10-30T22:54:19.210857+00:00",
-    "dong": "행당동"
-  },
-  {
     "title": "보다나 팝업 : 초대형 버블 @ 성수",
     "category": "popup",
     "description": "성수역에서 열리는 뷰티 팝업스토어예요. \n운영 시간 월~일 11:30 - 17:30 \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -31792,42 +29578,6 @@
     "dong": "대화동"
   },
   {
-    "title": "2026 코리아 러닝 엑스포",
-    "category": "exhibition",
-    "description": "세텍(SETEC) 제1전시실, 제2전시실, 제3전시실에서 열리는 박람회예요. 입장료·사전등록은 공식 안내를 확인하세요.",
-    "start_date": "2026-10-29",
-    "end_date": "2026-10-31",
-    "location_name": "세텍(SETEC) 제1전시실, 제2전시실, 제3전시실",
-    "address": "서울특별시 강남구 남부순환로 3104",
-    "latitude": 37.494003,
-    "longitude": 127.096243,
-    "region": "서울특별시",
-    "district": "강남구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.setec.or.kr/front/schedule/list.do",
-    "tags": [],
-    "place_types": [],
-    "status": "ended",
-    "source": "venue_fair",
-    "source_id": "setec-96726106ed5d",
-    "content_hash": "3b0572543ab34ee59abe9e83bb7464f814991f6392e8402e5b25cad2d377698d",
-    "id": "evt-7aed5175a9",
-    "created_at": "2026-10-25T14:09:04.017054+00:00",
-    "updated_at": "2026-10-25T14:09:04.017054+00:00",
-    "dong": "일원1동"
-  },
-  {
     "title": "HWI 팝업",
     "category": "popup",
     "description": "신세계백화점 강남점 신관 5층 NEW STAGE에서 열리는 패션 팝업스토어예요. \n운영 시간 월~목 10:30 - 20:00 · 금~일 10:30 - 20:30 \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -31945,44 +29695,6 @@
     "dong": "선부동",
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "전시프로젝트 어린이 작가들",
-    "category": "kids_experience",
-    "description": "운영 시간 10:00~18:00\n주관 서울특별시 제2호 거점형 키움센터",
-    "start_date": "2026-10-29",
-    "end_date": "2026-10-31",
-    "location_name": "영등포아트스퀘어",
-    "address": "서울특별시 영등포구 영중로15",
-    "latitude": 37.51723326,
-    "longitude": 126.903716,
-    "region": "서울특별시",
-    "district": "영등포구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "e-2fbdc3bb073a",
-    "content_hash": "3a8f1892bbdf78166e8ee45df5b5120ddd10d0107bccc925da1ea921ca27035b",
-    "id": "evt-8efd0af5fa",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "영등포동"
   },
   {
     "title": "부평영아티스트 8기 선정작가전 <Perennial Inspiration>",
@@ -32914,42 +30626,6 @@
     "dong": "동삼동"
   },
   {
-    "title": "김제 자원순환 새로보미 축제",
-    "category": "festival",
-    "description": "김제 자원순환 새로보미 축제는 자원순환의 날을 기념하고 올바른 분리배출 문화의 확산과 자원순환의 중요성을 알리기 위해 마련된 축제이다. 일상생활에서 발생하는 폐기물의 재활용과 재사용에 대한 인식을 높이고, 자원순환의 필요성과 가치를 공유하는 것을 주요 목적으로 한다. ‘새로보미’는 ‘버려진 쓰레기를 새로운 자원으로 바라봄’이라는 의미를 담은 명칭이다. 이는 폐기물을 단순히 버려지는 물건이 아닌 재활용과 재사용이 가능한 자원으로 인식하고, 버려지는 자원의 새로운 활용 가능성에 주목한다는 의미이다. \n운영 시간 10:00~17:00",
-    "start_date": "2026-10-30",
-    "end_date": "2026-10-31",
-    "location_name": "전라북도 김제시",
-    "address": "전라북도 김제시",
-    "latitude": 35.803815,
-    "longitude": 126.880557,
-    "region": "전북특별자치도",
-    "district": "김제시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/localFestival/notifyFestival/1792455272718.png",
-    "official_link": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=12626",
-    "tags": [],
-    "place_types": [],
-    "status": "ended",
-    "source": "mcst_festival",
-    "source_id": "12626",
-    "content_hash": "fc176decdc9976de39cb797ae0c93f1e06aedab65c0a348c08bd530dc8fe5993",
-    "id": "evt-20483df676",
-    "created_at": "2026-10-28T23:05:09.583559+00:00",
-    "updated_at": "2026-10-28T23:05:09.583559+00:00",
-    "dong": "서암동"
-  },
-  {
     "title": "팔공산 단풍축제",
     "category": "festival",
     "description": "순두부 나눔 행사 및 무대공연 등\n주관 팔공산갓바위상가번영회",
@@ -33146,45 +30822,6 @@
     "updated_at": "2026-10-28T23:05:09.583559+00:00"
   },
   {
-    "title": "2026 백년나이트 10월 : WICKED",
-    "category": "festival",
-    "description": "백년주막 백년신청곡 야시장 백년부킹 백년주막 백년신청곡 코인게임 칵테일바 다양한 먹거리 2026.10.30 금 and 31 토 오후 4~9시\n운영 시간 16:00~21:00",
-    "start_date": "2026-10-30",
-    "end_date": "2026-10-31",
-    "location_name": "강북구 백년시장",
-    "address": "서울특별시 강북구 한천로144길 16",
-    "latitude": 37.6417208879801,
-    "longitude": 127.025914009267,
-    "region": "서울특별시",
-    "district": "강북구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.100night.com/",
-    "tags": [
-      "#먹거리",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "159740",
-    "content_hash": "161ce7f84657fcf77453d4810e5f1f04113ca6bc693b58061b6844bf5e1b24d7",
-    "id": "evt-3f3dfe0ec7",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "수유3동"
-  },
-  {
     "title": "미당 팝업 : 수능 응원",
     "category": "popup",
     "description": "AK플라자 수원점 B1 식품관에서 열리는 푸드 팝업스토어예요. \n운영 시간 월~목 10:30 - 20:00 · 금~일 10:30 - 20:30 \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -33221,46 +30858,6 @@
     "id": "evt-488be3c2e8",
     "created_at": "2026-11-03T23:59:23.058504+00:00",
     "updated_at": "2026-11-03T23:59:23.058504+00:00"
-  },
-  {
-    "title": "「국토타고, 가을타고」",
-    "category": "festival",
-    "description": "국토발전전시관 1층에서 열리는 행사예요. 문의 02-6269-0125",
-    "start_date": "2026-10-30",
-    "end_date": "2026-10-31",
-    "location_name": "국토발전전시관 1층",
-    "address": "서울 국토발전전시관 1층",
-    "latitude": null,
-    "longitude": null,
-    "region": "서울특별시",
-    "district": null,
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/be99a0c7c34248969f0851fa9dbf9c38.jpg",
-    "official_link": "https://www.molit.go.kr/molitum/USR/BORD0201/m_36917/DTL.jsp?id=um_6_3&amp;cate=&amp;mode=view&amp;idx=1344",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "404854",
-    "content_hash": "9b1b1c34b409ee875dd304d6019abe01b1fae94fa72bd16d386a9a54e9c16041",
-    "id": "evt-49e69c695e",
-    "created_at": "2026-10-26T23:08:22.290282+00:00",
-    "updated_at": "2026-10-26T23:08:22.290282+00:00"
   },
   {
     "title": "빵력장터 팝업",
@@ -33338,55 +30935,6 @@
     "updated_at": "2026-10-29T23:12:46.473715+00:00"
   },
   {
-    "title": "예산사과축제",
-    "category": "festival",
-    "description": "이번 제23회 예산사과축제는 국대 최대 규모를 자랑하는 예당호 출렁다리의 장관과 함께 남녀노소 누구나 즐길 수 있는 다채로운 사과 체험 프로그램으로 진행될 예정이다. '예당호출렁다리'라는 지역의 관광자원을 활용하고 올해 개최지로 정함으로써, 지역의 상징적인 예당호 전망대를 시작으로 예당호 일원 관광시설과 연계하여 축제기간 예산사과와 지역의 랜드마크를 동시에 홍보하는 축제로 진행될 예정이다.  사과 와인, 사과 디저트와 그리고 재즈,국악,클래식 콜라보로, '예당호에서의 달콤한 하루'라는 테마로 방문객들에게 예산사과의 맛과 우수성을 알리는 축제로 진행될 예정이다. 프로그램 중 '예산사과 세일페스타'는 예산사과 과수농가가 참여하고 예당사과원예농업협동조합이 운영하는 예산사과 세일 판매장으로, 축제기간동안인 단 이틀간만 진행되며, 고품질의 예산사과를 저렴한 가격에 만날 수 있을 대표프로그램으로 진행될 것이다.",
-    "start_date": "2026-10-30",
-    "end_date": "2026-10-31",
-    "location_name": "충청남도 예산군",
-    "address": "충남 예산군 응봉면 후사리 39",
-    "latitude": 36.6390415,
-    "longitude": 126.8019627,
-    "region": "충청남도",
-    "district": "예산군",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/858b5f3e-06e8-4a64-b0bd-bca1f086efd1_13.jpg",
-    "official_link": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=858b5f3e-06e8-4a64-b0bd-bca1f086efd1",
-    "tags": [
-      "#체험",
-      "#야간",
-      "#꽃",
-      "#불꽃",
-      "#먹거리",
-      "#공연",
-      "#무료"
-    ],
-    "place_types": [
-      "park_playground",
-      "religious"
-    ],
-    "status": "ended",
-    "source": "kfes",
-    "source_id": "858b5f3e-06e8-4a64-b0bd-bca1f086efd1",
-    "content_hash": "cccc55acf518f79e0376be8262bc13a4da43bbd8d045e2109b5acfeb55e4cb6d",
-    "id": "evt-5a6754dc96",
-    "created_at": "2026-10-28T23:05:09.583559+00:00",
-    "updated_at": "2026-11-09T02:24:44.498548+00:00",
-    "dong": "응봉면",
-    "apply_start": null,
-    "apply_end": null
-  },
-  {
     "title": "산리오 팝업 : 냥냥 클럽",
     "category": "popup",
     "description": "용산 아이파크몰 리빙파크 6층에서 열리는 캐릭터 팝업스토어예요. \n운영 시간 월~목 10:30 - 20:30 · 금~토 10:30 - 21:00 · 일 10:30 - 20:30 · 안내 및 주의사항 · [운영 안내] · 📍운영 기간 : 2026년 10월 30일(금) ~ 2026년 11월 22 \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -33428,46 +30976,6 @@
     "dong": "한강로동"
   },
   {
-    "title": "쓰담 탐정사무소 팝업",
-    "category": "popup",
-    "description": "성수·여의도 등에서 열리는 팝업스토어예요. 아이와 함께 가기 좋아요. \n운영 시간 금 01:00 - 18:00 · 토 09:00 - 18:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-30",
-    "end_date": "2026-10-31",
-    "location_name": "서울 성동구 서울숲2길 42",
-    "address": "서울 성동구 서울숲2길 42",
-    "latitude": 37.54633,
-    "longitude": 127.043135,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/18cd3f0d%2C0797%2C4bb0%2C91f5%2Cbadafffa8717",
-    "official_link": "https://popply.co.kr/popup/6231",
-    "tags": [
-      "#야외",
-      "#무료"
-    ],
-    "place_types": [
-      "nature"
-    ],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6231",
-    "content_hash": "8c2682274962dfcf537d9a0920700c5f115b8150f6c60f7ff690e9a90d2f7d11",
-    "id": "evt-6b6a795df8",
-    "created_at": "2026-10-29T23:12:46.473715+00:00",
-    "updated_at": "2026-10-29T23:12:46.473715+00:00"
-  },
-  {
     "title": "2026 네이버 넾페스타",
     "category": "popup",
     "description": "앤더슨씨 성수에서 열리는 팝업스토어예요. \n운영 시간 금~일 17:00 - 22:00 · 안내 및 주의사항 · *아티스트 공연은 일자별로 구분되며 최종 일정과 라인업은 추후 공개됩니다. · 🎁 브랜드 & 굿즈 · 다양한 브랜드 제품을 직접 만나볼 수 있는 부스와 한정판 \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -33506,44 +31014,6 @@
     "id": "evt-6f8f8d17bf",
     "created_at": "2026-10-29T23:12:46.473715+00:00",
     "updated_at": "2026-10-29T23:12:46.473715+00:00"
-  },
-  {
-    "title": "고흥우주인, 골목축제(동행세일,2026유망상권 육성사업/귀환축제 및 홍보)",
-    "category": "festival",
-    "description": "고흥우주인브루어리광장에서 열리는 행사예요. 문의 협동조합 한국사회적경제문화연구소 mart2580@naver.com",
-    "start_date": "2026-10-30",
-    "end_date": "2026-10-31",
-    "location_name": "고흥우주인브루어리광장",
-    "address": "고흥우주인브루어리광장",
-    "latitude": null,
-    "longitude": null,
-    "region": "전라남도",
-    "district": "고흥군",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/23d00d6139e6410caa9e9292da02cf88.jpg",
-    "official_link": "https://www.goheung.go.kr/index.do#",
-    "tags": [
-      "#야외",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405550",
-    "content_hash": "9e75b8da0553636d1d8d6b4a5914d4fddd28144ea26356a898d9a79b8f8c6c63",
-    "id": "evt-736c5667d5",
-    "created_at": "2026-10-29T12:18:44.126303+00:00",
-    "updated_at": "2026-10-29T12:18:44.126303+00:00"
   },
   {
     "title": "남쪽의 대화, 흐르는 이미지, 그리고 두 번째 도착",
@@ -33790,47 +31260,6 @@
     "id": "evt-9194a04802",
     "created_at": "2026-11-03T01:32:06.317268+00:00",
     "updated_at": "2026-11-03T01:32:06.317268+00:00"
-  },
-  {
-    "title": "산성마을 잔칫날",
-    "category": "festival",
-    "description": "한국문화테마파크에서 열리는 행사예요. 문의 054-840-3493",
-    "start_date": "2026-10-30",
-    "end_date": "2026-10-31",
-    "location_name": "한국문화테마파크",
-    "address": "경상북도 안동시 도산면 월천길 300",
-    "latitude": null,
-    "longitude": null,
-    "region": "경상북도",
-    "district": "안동시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/8c102587f26843b4b9056acd0d1d99e1.jpg",
-    "official_link": "https://www.kfce.or.kr/home/sub4/sub1.asp?bseq=3&amp;cat=-1&amp;sk=&amp;sv=&amp;yy=&amp;page=1&amp;mode=view&amp;aseq=13538",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [
-      "park_playground",
-      "historical"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405672",
-    "content_hash": "602e35bb73e24477e7729af842612f52b79b9ef94fb7562dd577c581de9f7af8",
-    "id": "evt-965badbe59",
-    "created_at": "2026-10-30T22:54:19.210857+00:00",
-    "updated_at": "2026-10-30T22:54:19.210857+00:00",
-    "dong": "도산면"
   },
   {
     "title": "봉주호두 X 이봉주 팝업 : 성수로 달려온 봉주",
@@ -34345,47 +31774,6 @@
     "updated_at": "2026-11-03T01:32:06.317268+00:00"
   },
   {
-    "title": "2026 정동야행(夜行)",
-    "category": "festival",
-    "description": "정동야행 정동, 새로운 빛을 입다 2026.10.30.fri ~ 10.31.sat, 정동길 일대 주최 서울중구 국가유산청 중구문화재단 서울중구상권발전소 Seoul Junggu Commercial Development Darter 후원 서울특별시 재단법인 임당장학문화재단 Imdang Scholarship & Cultural Foundation 우리은행 롯데백화점 LOTTE HOTELS & RESORTS SHINSEGAE 한국양봉농협 정동야행은 국가유산청 국가유산아과 함께하고 있습니다. QR코드 스캔 https://jeongdong-c\n운영 시간 10. 30.(금) 18:00~22:00 / 10. 31.(토) 14:00~22:00",
-    "start_date": "2026-10-30",
-    "end_date": "2026-10-31",
-    "location_name": "덕수궁 대한문",
-    "address": "서울특별시 중구 세종대로 99",
-    "latitude": 37.56506235497958,
-    "longitude": 126.97654180724513,
-    "region": "서울특별시",
-    "district": "중구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://jeongdong-culturenight.kr/kor/",
-    "tags": [
-      "#전통",
-      "#무료"
-    ],
-    "place_types": [
-      "historical"
-    ],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "159663",
-    "content_hash": "1f5992daaccebb6a851073645de824507a80c491e64e6f8a18c4b29a26f74f89",
-    "id": "evt-c40953d82f",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "소공동"
-  },
-  {
     "title": "버터샵 팝업",
     "category": "popup",
     "description": "이구홈 성수 1호점에서 열리는 캐릭터 팝업스토어예요. \n운영 시간 월~일 11:00 - 22:00 · 안내 및 주의사항 · 🎁 팝업 한정 구매 사은품  EVENT · 버터샵 상품 구매 시 선착순 100명에게 · 귀여운 버터 키링을 선물로 드려요! 🎀 · (*한정 수량 소진 시 종료 \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -34422,44 +31810,6 @@
     "created_at": "2026-10-29T23:12:46.473715+00:00",
     "updated_at": "2026-10-29T23:12:46.473715+00:00",
     "dong": "성수동"
-  },
-  {
-    "title": "[서초문화재단] 서리풀 오페라 파노라마 [Belcanto Collage] 로시니&도니제티",
-    "category": "kids_experience",
-    "description": "10.30. FRI 19:30 10.31. SAT 15:00 반포심산아트홀 R석 2만원, S석 1만5천원 | 초등학생 이상 관람가능 예매 서초문화재단 www.seochocf.or.kr NOL ticket 1544-1555 문의 02-3477-2805 서초 SEOCHO 서초문화재단\n운영 시간 금 19:30, 토 15:00",
-    "start_date": "2026-10-30",
-    "end_date": "2026-10-31",
-    "location_name": "반포심산아트홀",
-    "address": "서울특별시 서초구 사평대로 55",
-    "latitude": 37.49904352601313,
-    "longitude": 126.99165409240258,
-    "region": "서울특별시",
-    "district": "서초구",
-    "is_family_friendly": true,
-    "target_age_group": "elementary",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "R석 : 2만원 S석 : 1만5천원",
-    "thumbnail_url": null,
-    "official_link": "https://www.seochocf.or.kr/site/main/seocho/show/view?show_idx=1013",
-    "tags": [
-      "#실내"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "159938",
-    "content_hash": "1adc875536f4633b783d6bf30b490dad65dd9b1d2c2f03b24122d64ae583aa2b",
-    "id": "evt-c5ef57f937",
-    "created_at": "2026-10-25T03:53:31.544125+00:00",
-    "updated_at": "2026-10-25T03:53:31.544125+00:00",
-    "dong": "반포4동"
   },
   {
     "title": "2026 N티스트 페스티벌",
@@ -35092,90 +32442,6 @@
     "content_hash": "a98cda339d81933aa926c307eed3c80b59e1308d847d94f5c092db449f5d0b13"
   },
   {
-    "title": "박물관문화향연",
-    "category": "exhibition",
-    "description": "서울스프링실내악축제 프린지\n운영 시간 15:00~16:00\n주관 국립박물관문화재단",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "국립중앙박물관 대강당",
-    "address": "서울특별시 용산구 서빙고로 137",
-    "latitude": 37.523953,
-    "longitude": 126.98032,
-    "region": "서울특별시",
-    "district": "용산구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.nmf.or.kr/user/performance/month_view.do?show_id=S20260409132429033100&page=1",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "e-6b1cdd43a087",
-    "content_hash": "8f1a811f97f8d255520178ef9803f1bd1669f1b96e7f04aad1574785b5ba939d",
-    "id": "evt-05ba81b938",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "용산동"
-  },
-  {
-    "title": "힙한페스티벌",
-    "category": "festival",
-    "description": "유명 힙한 아티스트 공연 통해 시민의 문화향유 욕구 충족\n운영 시간 18:00~21:00\n주관 경기도 시흥시",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "은계호수공원",
-    "address": "경기도 시흥시 은계중앙로 214",
-    "latitude": 37.443124,
-    "longitude": 126.807831,
-    "region": "경기도",
-    "district": "시흥시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#야외",
-      "#공연",
-      "#무료"
-    ],
-    "place_types": [
-      "park_playground",
-      "nature"
-    ],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "e-3a1e556c4afb",
-    "content_hash": "01acab2ce7416a2f014cf937ff0718d006d452da6b063c468a8d8f8e47422d1a",
-    "id": "evt-0b8b047763",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "은행동"
-  },
-  {
     "title": "동명커피산책",
     "category": "festival",
     "description": "동명커피산책은 전남광주통합특별시 동구 동명동 일원에서 열리는 커피 문화 축제이다. 2021년에 시작하여 2026년에 제6회를 맞이하는 행사로, 지역 카페와 로컬 브랜드가 참여하여 커피와 디저트, 문화 프로그램을 함께 즐길 수 있는 것이 특징이다. 축제는 단순한 시음 행사에 그치지 않고 커피를 매개로 한 공연, 체험, 전시, 마켓 등을 결합하여 도심 속 문화 여행을 지향한다. 메인 프로그램으로는 커피 시음과 취향 투표를 진행하는 ‘저스트 어워드’, 카페 투어와 명소 방문을 결합한 ‘노 런 저스트 워크’, 로컬 상인과 작가가 참여하는 ‘동명 마르쉐’, 테마 콘텐츠를 중심으로 나만의 취향의 커피를 찾을수있는 '커피워크', 동명동의 이야기를 따라 걷는 '사운드 워크', 로컬브랜드의 스토리텔링 및 특별전을 경험할 수 있는 '브랜드워크' 로 진행된다. 축제는 2026년 10월 31일부터 11월 1일까지 이틀 동안 진행되며, ACC 부설주차장을 중심으로 동명동 카페 거리 일원에서 펼쳐진다. 커피를 매개로 지역 상권과 로컬 문화를 연결하고, 방문객에게 도심 속 여행 경험을 제공하는 대표적인 광주 지역 문화관광축제이다.",
@@ -35220,127 +32486,6 @@
     "apply_end": null
   },
   {
-    "title": "2026 서울도봉 평화울림페스티벌",
-    "category": "festival",
-    "description": "도봉구 평화울림터에서 열리는 행사예요. 문의 인스타그램 @_dtshappy",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "도봉구 평화울림터",
-    "address": "서울 도봉구 평화울림터",
-    "latitude": null,
-    "longitude": null,
-    "region": "서울특별시",
-    "district": "도봉구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/28265b272ce140879bbf3857b4af16c1.jpg",
-    "official_link": "https://dtshappy.org/ko",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "403470",
-    "content_hash": "57945d236ae94c9b335c47102d514b3625087ba4ac8202411bc3ba01c95ea2e1",
-    "id": "evt-101c95023e",
-    "created_at": "2026-10-26T02:08:13.541962+00:00",
-    "updated_at": "2026-10-26T02:08:13.541962+00:00"
-  },
-  {
-    "title": "제3회 화성 루나 빛 축제",
-    "category": "festival",
-    "description": "빛 콘텐츠 및 루나마켓+루나쇼+문화공연\n주관 화성시문화관광재단",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "동탄호수공원",
-    "address": "경기도 화성시 동탄구 동탄순환대로 69",
-    "latitude": 37.16690281,
-    "longitude": 127.1024336,
-    "region": "경기도",
-    "district": "화성시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#야외",
-      "#공연"
-    ],
-    "place_types": [
-      "park_playground",
-      "nature"
-    ],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "f-dd21b7ce734c",
-    "content_hash": "8668befa6d0ba965e4718a3c359da59cbd0c1ff6edde6080b5d47a7730ad83a2",
-    "id": "evt-1553cebfaa",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "송동"
-  },
-  {
-    "title": "나의 박물관 : 타악",
-    "category": "exhibition",
-    "description": "운영 시간 15:00~16:00\n주관 국립박물관문화재단+국립진주박물관",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "국립진주박물관 야외",
-    "address": "경상남도 진주시 남강로 626-35",
-    "latitude": 35.182599,
-    "longitude": 128.073402,
-    "region": "경상남도",
-    "district": "진주시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.nmf.or.kr/user/performance/month_view.do?show_id=S20260407110243903100&page=1",
-    "tags": [
-      "#야외",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "e-478d52d64bda",
-    "content_hash": "80913b6aab2d98c24e7d313d0ee2e6eb80fef353df37877b8a2824d8648fa6cd",
-    "id": "evt-1a84778cd0",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "신안동"
-  },
-  {
     "title": "2026 장애예술주간 <모두 이야기 캠프>",
     "category": "festival",
     "description": "모두예술극장에서 열리는 행사예요. 문의 02-760-9780",
@@ -35376,84 +32521,6 @@
     "id": "evt-20e9cfd10b",
     "created_at": "2026-10-26T23:08:22.290282+00:00",
     "updated_at": "2026-10-26T23:08:22.290282+00:00"
-  },
-  {
-    "title": "성북거리문화축제 다다페스타",
-    "category": "festival",
-    "description": "제3회 성북거리문화축제 다다페스타는 성북구의 거리와 그 거리문화를 특색있게 소개하고 즐기는 행사로 다양한 주민들과 함께 만들어가는 지역밀착형 축제이다. 올해는 특별히 성북구의 장위뉴타운 일대에서 개최되어 신규 입주민과 기존 지역 주민들이 함께 즐기는 축제를 만들어나갈 예정이다. 성북거리문화축제 다다페스타에서는 다양한 무대와 거리 공연, 한국예술종합학교를 비롯한 지역 대학생들의 창작 활동, 어린이 플리마켓, 성북구에 위치한 지역 단체와 유관 기관의 홍보, 지역가게들과 함께하는 부스, 성북축제학교 참\n운영 시간 11:00~17:00",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "서울시 성북구",
-    "address": "서울시 성북구",
-    "latitude": null,
-    "longitude": null,
-    "region": "서울특별시",
-    "district": "성북구",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/localFestival/notifyFestival/1790725663848.jpg",
-    "official_link": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=13528",
-    "tags": [
-      "#체험",
-      "#공연"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "mcst_festival",
-    "source_id": "13528",
-    "content_hash": "7e0c9513439564ef4092ab3efda832fc6833c238310ebae4bcaed3884edb706e",
-    "id": "evt-24dcfad683",
-    "created_at": "2026-10-29T12:18:44.126303+00:00",
-    "updated_at": "2026-10-29T12:18:44.126303+00:00"
-  },
-  {
-    "title": "2026 한강 물빛 재즈 크루즈",
-    "category": "festival",
-    "description": "여의도 한강공원 물빛무대 수변광장 일원에서 열리는 행사예요. 문의 02-6953-1633",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "여의도 한강공원 물빛무대 수변광장 일원",
-    "address": "서울 여의도 한강공원 물빛무대 수변광장 일원",
-    "latitude": null,
-    "longitude": null,
-    "region": "서울특별시",
-    "district": null,
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/04c7435b4bfd48aa987c3d716a12c05e.jpg",
-    "official_link": "https://koreajazz.co.kr",
-    "tags": [
-      "#야외",
-      "#무료"
-    ],
-    "place_types": [
-      "park_playground"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "402676",
-    "content_hash": "8e6c7b24173e7e92bcc8e482dec90939e3c366cb34d313c6dde1964d9764fbc5",
-    "id": "evt-33c23a3d9e",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-30T22:54:19.210857+00:00",
-    "age_min": null,
-    "age_max": null
   },
   {
     "title": "아보에 팝업",
@@ -35492,172 +32559,6 @@
     "created_at": "2026-10-30T22:54:19.210857+00:00",
     "updated_at": "2026-10-30T22:54:19.210857+00:00",
     "dong": "천호동"
-  },
-  {
-    "title": "여수밤바다 불꽃축제",
-    "category": "festival",
-    "description": "낭만 가득한 여수의 밤, 아름다운 바다 위로 펼쳐지는 여수밤바다 불꽃축제는 아름다운 야경과 눈부신 불꽃이 어우러진 특별한 축제이다. 2016년 처음 개최한 이 후로 여수의 대표 축제로 자리잡았다. 어둠이 내려앉은 여수의 밤하늘을 수놓는 형형색색의 불꽃과 바다에 반짝이는 불빛은 어디에서도 쉽게 만날 수 없는 환상적인 풍경을 만들어 낸다. 축제 현장에서는 해상 불꽃쇼뿐만 아니라 다양한 공연 행사와 즐길거리가 준비되어 있다. 가족과 함께라면 즐거운 여행을, 연인과 함께라면 로맨틱한 추억을, 친구와 함께라면 잊지 못할 특별한 하루를 만들 수 있다. 축제를 즐긴 뒤에는 여수의 아름다운 관광 명소를 둘러보고 신선한 해산물과 지역 먹거리를 맛보며 여수 여행의 즐거움을 느껴볼 수 있다. 바다와 도시의 불빛, 음악과 화려한 불꽃이 어우러지는 특별한 축제에서는 잊지 못할 추억을 남길 수 있다.",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "전남광주통합특별시 여수시",
-    "address": "전남광주통합특별시 여수시 박람회길 1 (덕충동) 여수세계박람회장 일원",
-    "latitude": 34.7509493146231,
-    "longitude": 127.747091095943,
-    "region": "전라남도",
-    "district": "여수시",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/216ba734-e68d-456d-ba76-1d1b35603f38_25.jpg",
-    "official_link": "https://www.yeosu.go.kr/ysff",
-    "tags": [
-      "#야간",
-      "#꽃",
-      "#불꽃",
-      "#먹거리",
-      "#공연",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "kfes",
-    "source_id": "216ba734-e68d-456d-ba76-1d1b35603f38",
-    "content_hash": "c26bbc07c4de22768a1731a71c0d44cd16f8c83266083b2e915d9017b98bc3e2",
-    "id": "evt-42b4287f01",
-    "created_at": "2026-10-25T03:53:31.544125+00:00",
-    "updated_at": "2026-11-09T02:24:44.498548+00:00",
-    "dong": "공화동",
-    "apply_start": null,
-    "apply_end": null
-  },
-  {
-    "id": "evt-43832bc23f",
-    "title": "2026년 가을걷이 한마당",
-    "category": "festival",
-    "description": "전시마당+체험마당+놀이마당+먹거리마당 등\n주관 경기도 성남시 농업기술센터",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "성남시민농원",
-    "address": "경기도 성남시 중원구 여수대로 197",
-    "latitude": 37.425181,
-    "longitude": 127.124866,
-    "region": "경기도",
-    "district": "성남시",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#체험",
-      "#먹거리"
-    ],
-    "status": "ended",
-    "created_at": "2026-07-28T00:00:00Z",
-    "updated_at": "2026-10-25T04:27:45.325147+00:00",
-    "place_types": [],
-    "age_min": null,
-    "age_max": null,
-    "source": "public_data",
-    "source_id": "f-69401d5a0f88",
-    "content_hash": "2ccf0cfada0a59ae3d906b6261dd5bf2a9bf0b208b57f2c7c38c125b874ba65d",
-    "dong": "여수동"
-  },
-  {
-    "title": "제11회금호읍가을음악회",
-    "category": "festival",
-    "description": "지구별 장기자랑과 먹거리장터 운영\n주관 경상북도 영천시",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "금호 어울림센터",
-    "address": "경상북도 영천시 금호읍 교대1길 22",
-    "latitude": 35.932772,
-    "longitude": 128.874585,
-    "region": "경상북도",
-    "district": "영천시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#실내",
-      "#먹거리"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "f-321920c1f4aa",
-    "content_hash": "8dc7658f3381967165b9adc8de23e8a889371309540d1baa4d44197357609b3b",
-    "id": "evt-452ac6db0d",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "금호읍"
-  },
-  {
-    "title": "지중해마을 문화축제",
-    "category": "festival",
-    "description": "2026 지중해마을 문화축제는 2026년 10월 31일 충청남도 아산시 탕정면 지중해마을 일원에서 개최되는 문화예술축제이다. ‘Blooming Day – 골목에서 만나는 예술과 마켓’을 주제로 지중해마을의 골목과 거리를 활용한 문화예술 체험, 플리마켓, 거리공연 등 다양한 프로그램으로 구성된다.\n\n주요 프로그램은 테마골목 스탬프 투어, 지중해마을 플리마켓, 거리 퍼레이드, 거리극, 버스킹 공연 등이다. 테마골목 스탬프 투어는 화가의 거리, 보물의 거리, 용기의 거리 등 5개 골목에서 운영되며, 어반스케치, 캐리커처, 공방 체험, 오디세이 모티브 게임 등 골목별 특색을 반영한 체험 프로그램으로 구성된다.\n\n플리마켓은 파르테논길을 중심으로 지역 상가와 외부 판매자가 참여하는 42개 매대 규모로 계획되어 있다. 이와 함께 마칭밴드 퍼레이드, 거리극, 버스킹 공연 및 먹거리존이 운영될 예정이다.\n\n축제는 지중해마을의 기존 골목과 상업공간을 문화예술 및 체험 공간으로 활용하고, 지역 상인과 방문객이 함께 참여하는 지역 문화축제이다.",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "충청남도 아산시",
-    "address": "충청남도 아산시 탕정면 탕정면로22번길 15-18 지중해마을",
-    "latitude": 36.79720078507,
-    "longitude": 127.061385687457,
-    "region": "충청남도",
-    "district": "아산시",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "입장료 무료 (체험프로그램 별 상이 : 무료~1만원까지)",
-    "thumbnail_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/59ca0bc0-55c0-4f42-87ee-1c401df781fb_5.jpg",
-    "official_link": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=59ca0bc0-55c0-4f42-87ee-1c401df781fb",
-    "tags": [
-      "#체험",
-      "#먹거리",
-      "#공연",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "kfes",
-    "source_id": "59ca0bc0-55c0-4f42-87ee-1c401df781fb",
-    "content_hash": "b9bddea351ebab42142f64c0b8ca6e3b898ab2bcb2690daf4af66037c956aaff",
-    "id": "evt-4fb80d5362",
-    "created_at": "2026-10-30T22:54:19.210857+00:00",
-    "updated_at": "2026-11-09T02:24:44.498548+00:00",
-    "dong": "탕정면",
-    "apply_start": null,
-    "apply_end": null
   },
   {
     "title": "[꿈의숲아트센터] 통합예술교육 프로그램 [별난 극장 놀이터]",
@@ -35782,47 +32683,6 @@
     "updated_at": "2026-11-11T07:08:55.885341+00:00"
   },
   {
-    "title": "2026 부평별곳 권역별 프로젝트 <10월의 어린이날>",
-    "category": "kids_experience",
-    "description": "청개구리어린이도서관, 포도나무작은도서관에서 열리는 행사예요. 문의 [홈페이지 참고]",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "청개구리어린이도서관, 포도나무작은도서관",
-    "address": "인천광역시 부평구 화랑북로 15-3",
-    "latitude": 37.495785,
-    "longitude": 126.7052,
-    "region": "인천광역시",
-    "district": "부평구",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/5f911728f2804d658ca2a4735c26fd72.jpg",
-    "official_link": "https://www.bpcf.or.kr/bpcf/bbs/BMSR00001/view.do?boardId=14042&amp;menuNo=200059&amp;gubunCd=BBS1_001&amp;searchCondition=&amp;searchKeyword=",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405271",
-    "content_hash": "6ce75b74252ffb6be80d215d97c0a8fb2c8d5362c04543d0d966798526d5ce9e",
-    "id": "evt-5aaa7f3809",
-    "created_at": "2026-10-28T23:05:09.583559+00:00",
-    "updated_at": "2026-10-28T23:05:09.583559+00:00",
-    "dong": "산곡동"
-  },
-  {
     "title": "밀양 매운맛 축제",
     "category": "festival",
     "description": "밀양 매운맛축제는 글로벌 K-매운맛의 상징인 불닭볶음면과 무안 맛나향 고추의 본산지 밀양에서 펼쳐지며 K-SPICY FOOD 미식, 각종 체험프로그램과 공연이 결합된 맵부심 취향저격 축제이다. 축제장에서는 셰프의 테이블, 스파이시 존, 릴랙스 존 등의 먹거리 프로그램을 통해 밀양 매운맛의 매력을 색다르게 경험할 수 있다. 또한 매운맛 도전 서약, 도전! 스코빌 지수를 채워라!, 밀양 매운맛헌터협회 인증, 겨터파크 SNS 인증 등 남녀노소 누구나 참여할 수 있는 매운맛 테마 체험 프로그램이 마련된다\n운영 시간 11:00~21:00",
@@ -35910,47 +32770,6 @@
     "dong": "야당동",
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "2026 순천문화기획학교 로컬기획자 페스티벌 'ST.ART'",
-    "category": "festival",
-    "description": "순천부 읍성 남문터광장에서 열리는 행사예요. 문의 순천문화재단 문화정책팀 061-746-2918",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "순천부 읍성 남문터광장",
-    "address": "전남광주통합특별시 순천시 중앙로 93",
-    "latitude": 34.976018,
-    "longitude": 127.483127,
-    "region": "전라남도",
-    "district": "순천시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/f4ea9ae3f1a1475eb8125690856c4b5e.jpg",
-    "official_link": "https://www.cfsc.or.kr/contents/open/open0101.asp?bseq=1&amp;cat=-1&amp;sk=&amp;sv=&amp;yy=2026&amp;page=1&amp;mode=view&amp;aseq=4189",
-    "tags": [
-      "#야외",
-      "#무료"
-    ],
-    "place_types": [
-      "historical"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "402756",
-    "content_hash": "f6c0f9486be509046d20c476aaf0ec0d56354181b701cbd8f75257ed22288a9a",
-    "id": "evt-6d84d96c68",
-    "created_at": "2026-10-20T07:57:50.550452+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "가곡동"
   },
   {
     "title": "고양도시농업축제",
@@ -36122,137 +32941,6 @@
     "dong": "내덕동"
   },
   {
-    "title": "동두천시 책문화축제",
-    "category": "festival",
-    "description": "동두천시 책문화축제는 책과 독서를 매개로 시민 모두가 함께 즐기고 소통하는 문화축제이다. 임영주 박사와 함께하는 명사초청강연과 윈드오케스트라,동두천시립합창단 및 매직버블쇼의 다채로운 공연, 어린이 독서골든벨, 지역 공방이 참여하는 사람책 체험부스 등 온 가족이 즐길 수 있는 다양한 프로그램이 마련된다. 또한 지역서점과 출판사가 함께하는 북마켓에서는 여러 분야의 책을 직접 만나보고 새로운 책을 발견하는 즐거움도 느낄 수 있다. 책을 읽는 즐거움에 문화와 체험을 더해 아이부터 어른까지 누구나 편안하게 참여하고, 책과 한층 가까워질 수 있는 특별한 하루를 선사한다.",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "경기도 동두천시",
-    "address": "경기도 동두천시 동두천로 314 (생연동) 복합문화커뮤니티센터 1층 일원",
-    "latitude": 37.9097423408508,
-    "longitude": 127.056685350533,
-    "region": "경기도",
-    "district": "동두천시",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/42aa5897-55ed-4df5-86b3-b5051a0ed71f_1.JPG",
-    "official_link": "https://lib.ddc.go.kr/ddclib/selectBbsNttView.do?key=975&bbsNo=92&nttNo=5804&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
-    "tags": [
-      "#체험",
-      "#실내",
-      "#공연",
-      "#전통",
-      "#무료"
-    ],
-    "place_types": [
-      "cultural_space"
-    ],
-    "status": "ended",
-    "source": "kfes",
-    "source_id": "42aa5897-55ed-4df5-86b3-b5051a0ed71f",
-    "content_hash": "9f083eecc74a9509519b0634174fb90f426e52f114ed9aaf5bb45bec1f3cb383",
-    "id": "evt-8d705bca02",
-    "created_at": "2026-10-19T07:54:16.486878+00:00",
-    "updated_at": "2026-11-09T02:24:44.498548+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "생연동",
-    "apply_start": null,
-    "apply_end": null
-  },
-  {
-    "title": "2026 광주문화예술교육축제 ‘아트날라리’",
-    "category": "festival",
-    "description": "빛고을시민문화관·청춘빛포차광장·빛고을아트스페이스 일대에서 열리는 행사예요. 문의 [홈페이지 참고]",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "빛고을시민문화관·청춘빛포차광장·빛고을아트스페이스 일대",
-    "address": "전남광주통합특별시 남구 천변좌로338번길 7",
-    "latitude": null,
-    "longitude": null,
-    "region": "광주광역시",
-    "district": "남구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/f7a30c519be7450aa254c7c92876f1b8.png",
-    "official_link": "https://www.gjcf.or.kr/cf/Board/87372/detailView.do",
-    "tags": [
-      "#교육",
-      "#야외",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405673",
-    "content_hash": "cda8376a85a47e3fc6778fdab93e25642586846d099b33f8383d4fafe1f965ad",
-    "id": "evt-90bd7d08a6",
-    "created_at": "2026-10-30T22:54:19.210857+00:00",
-    "updated_at": "2026-10-30T22:54:19.210857+00:00"
-  },
-  {
-    "title": "메이커 플레이",
-    "category": "festival",
-    "description": "국립중앙과학관에서 개최하는 2026 메이커 플레이는 직접 만들고 체험하는 과정 속에서 과학의 원리를 배우고 창의력과 상상력을 키우는 참여형 축제이다. 창작공예 및 로봇, 코딩, AI 등 다양한 분야의 50여개 체험부스를 통해 메이커 문화를 쉽고 재미있게 경험할 수 있는 행사이다. 또한 직접 만든 인형으로 하는 마리오네트 공연에 참여하고, 다양한 재료를 활용해 자동차와 돛단배를 제작해 경주하는 만들레 레이싱도 즐길 수 있는 축제이다. 가족이 함께 만드는 고카트와 스윙카 체험공간도 마련되어 온 가족이 과학과 창작의 즐거움을 나누는 과학문화 축제이다.",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "대전광역시 유성구",
-    "address": "대전광역시 유성구 대덕대로 481 (구성동) 국립중앙과학관 꿈이광장",
-    "latitude": 36.3771311957103,
-    "longitude": 127.374989660259,
-    "region": "대전광역시",
-    "district": "유성구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료(일부 판매부스만 유료)",
-    "thumbnail_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/4435ce84-f0b7-4ffa-9f94-48d0634a5f5b_7.png",
-    "official_link": "https://www.science.go.kr/mps/0/bbs/431/moveBbsNttDetail.do?nttSn=49788",
-    "tags": [
-      "#체험",
-      "#야외",
-      "#먹거리",
-      "#공연",
-      "#무료"
-    ],
-    "place_types": [
-      "museum"
-    ],
-    "status": "ended",
-    "source": "kfes",
-    "source_id": "4435ce84-f0b7-4ffa-9f94-48d0634a5f5b",
-    "content_hash": "a915ccf7930c763116db3ce7a38656de18874729c952c6071cc3b7fbc7c8e84a",
-    "id": "evt-9c3d72b074",
-    "created_at": "2026-10-25T03:53:31.544125+00:00",
-    "updated_at": "2026-11-09T02:24:44.498548+00:00",
-    "dong": "도룡동",
-    "apply_start": null,
-    "apply_end": null
-  },
-  {
     "title": "기타쇼낙원 2026 팝업",
     "category": "popup",
     "description": "낙원악기상가에서 열리는 팝업스토어예요. \n운영 시간 토~일 11:00 - 18:30 \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -36291,44 +32979,6 @@
     "dong": "낙원동"
   },
   {
-    "id": "evt-a465138d4b",
-    "title": "우리가족 꼬마영웅 올림픽",
-    "category": "festival",
-    "description": "어린이 미니올림픽\n주관 성남시국공립어린이집연합회",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "탄천종합운동장",
-    "address": "경기도 성남시 분당구 탄천로 215",
-    "latitude": 37.411795,
-    "longitude": 127.120514,
-    "region": "경기도",
-    "district": "성남시",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [
-      "#축제",
-      "#주말가족"
-    ],
-    "status": "ended",
-    "created_at": "2026-07-28T00:00:00Z",
-    "updated_at": "2026-10-25T04:27:45.325147+00:00",
-    "place_types": [],
-    "age_min": null,
-    "age_max": null,
-    "source": "public_data",
-    "source_id": "f-686929643a4a",
-    "content_hash": "5741c260b1b0fe31bc99b25773455d37bef6e88112d68d341d26a1b727e0186b"
-  },
-  {
     "title": "진도군 보배섬 문화예술제",
     "category": "festival",
     "description": "개막공연+강강술래 한마당 잔치+진도북놀이 페스티벌 등\n주관 (사)한국예총진도지회",
@@ -36365,48 +33015,6 @@
     "created_at": "2026-10-25T04:22:48.014232+00:00",
     "updated_at": "2026-10-25T04:22:48.014232+00:00",
     "dong": "진도읍"
-  },
-  {
-    "title": "고산동 작은 영웅들과 함께하는 어울림 한마당",
-    "category": "festival",
-    "description": "공연, 체험 부스, 나눔장터. 의정부시 연간 행사 일정표에 실린 행사예요.",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "잔돌문화공원",
-    "address": "경기도 의정부시 잔돌문화공원",
-    "latitude": 37.727891,
-    "longitude": 127.111834,
-    "region": "경기도",
-    "district": "의정부시",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.ui4u.go.kr/portal/contents.do?mId=0301170000",
-    "tags": [
-      "#체험",
-      "#야외",
-      "#공연"
-    ],
-    "place_types": [
-      "park_playground"
-    ],
-    "status": "ended",
-    "source": "city_calendar",
-    "source_id": "uijeongbu:2026-10-31:고산동작은영웅들과함께하는어울림한마당",
-    "content_hash": "10772477d915093acd32566a85e863b465788c2dec23f521353105db02aae71b",
-    "id": "evt-a9dd1dfca3",
-    "created_at": "2026-10-20T14:35:09.084711+00:00",
-    "updated_at": "2026-10-20T14:35:09.084711+00:00",
-    "dong": "산곡동"
   },
   {
     "title": "마산가고파국화축제",
@@ -36496,203 +33104,6 @@
     "dong": "거제면"
   },
   {
-    "title": "2026년 제24회 추사문화예술제",
-    "category": "festival",
-    "description": "김정희유배지일원에서 열리는 행사예요. 문의 064-710-6808",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "김정희유배지일원",
-    "address": "제주특별자치도 서귀포시 대정읍 추사로 44",
-    "latitude": 33.249989,
-    "longitude": 126.278223,
-    "region": "제주특별자치도",
-    "district": "서귀포시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/d164b26cde5640b484b7189b3e57e77f.jpg",
-    "official_link": "https://www.jeju.go.kr/chusa/comm/notice.htm?act=view&amp;seq=2037644",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "402555",
-    "content_hash": "de12144f3cc3e224f8c075b5b62326b7afc15e9a57d57d42d591f474b95e84e4",
-    "id": "evt-c66cedf853",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "대정읍"
-  },
-  {
-    "title": "제15회 성주가야산사랑 가을 산행대회",
-    "category": "festival",
-    "description": "가야산국립공원 백운동지구 주차장에서 열리는 행사예요. 문의 [홈페이지 참고]",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "가야산국립공원 백운동지구 주차장",
-    "address": "경상북도 성주군 수륜면 가야산식물원길 17",
-    "latitude": null,
-    "longitude": null,
-    "region": "경상북도",
-    "district": "성주군",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": true,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/ad87a927d5604319b4a5f987e0e8d973.png",
-    "official_link": "https://blog.naver.com/sjtrip/224441081211",
-    "tags": [
-      "#야외",
-      "#무료"
-    ],
-    "place_types": [
-      "park_playground",
-      "nature",
-      "religious"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405043",
-    "content_hash": "e132e946462fcb4ac132ac762a641772c8bc06dbd4cfbce079a657d13d0fc117",
-    "id": "evt-c7b2220948",
-    "created_at": "2026-10-27T22:58:35.587508+00:00",
-    "updated_at": "2026-10-27T22:58:35.587508+00:00",
-    "dong": "수륜면"
-  },
-  {
-    "title": "마토예술제",
-    "category": "festival",
-    "description": "마토예술제는 ‘마지막 주 토요일에 하는 예술제’라는 의미를 담은 안정리 대표 문화예술축제로, 6월과 10월 각 회차별 주제를 선정하여 계절과 지역의 특색을 반영한 테마형 축제로 운영된다. 10월에는 ‘브로드웨이 인 안정리(Broadway in Anjeong-ri)’를 주제로, 뮤지컬을 중심으로 한 공연과 이색 콘셉트의 체험·이벤트 프로그램을 구성하여 안정리 예술인광장을 하나의 뮤지컬 무대로 연출한다. 축제에서는 전문 뮤지컬 배우와 앙상블이 참여하는 주제 공연을 비롯해 미8군 군악대 관악 5중주, 지역 예술인 공연 등 다양한 공연 프로그램을 운영한다. 또한 관람객이 직접 브로드웨이 배우가 되어보는 스탬프 투어형 체험 프로그램과 이색 콘셉트의 체험·이벤트, 레드카펫 포토존 등을 마련하여 시민과 외국인, 방문객이 함께 즐길 수 있는 참여형 문화예술 콘텐츠를 제공한다. 특히 안정리 지역의 특성을 반영한 미8군 군악대 공연을 통해 지역사회와 미군 간 문화적 교류의 기회를 마련하고, 다양한 문화예술 콘텐츠를 통해 세대와 국적을 아우르는 축제 경험을 선사한다.",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "경기도 평택시",
-    "address": "경기도 평택시 팽성읍 안정쇼핑로 11 안정리예술인광장",
-    "latitude": 36.959613659895545,
-    "longitude": 127.0441409123333,
-    "region": "경기도",
-    "district": "평택시",
-    "is_family_friendly": true,
-    "target_age_group": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/5fa03d15-98d2-48c0-bab5-be597a7f15eb_20.jpg",
-    "official_link": "https://www.pccf.or.kr/evnt/evntView.do?evntSn=2609040001",
-    "tags": [
-      "#체험",
-      "#야외",
-      "#공연",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "kfes",
-    "source_id": "5fa03d15-98d2-48c0-bab5-be597a7f15eb",
-    "content_hash": "d75e7888e432ff8ad742777557dccb82988b95f19c11da462224e26c441eb955",
-    "id": "evt-e1458051fc",
-    "created_at": "2026-10-19T07:54:16.486878+00:00",
-    "updated_at": "2026-11-09T02:24:44.498548+00:00",
-    "age_min": null,
-    "age_max": null,
-    "dong": "팽성읍",
-    "apply_start": null,
-    "apply_end": null
-  },
-  {
-    "title": "2026 어울림 하천 걷기대회",
-    "category": "festival",
-    "description": "개막행사, 장애인·비장애인 걷기대회. 의정부시 연간 행사 일정표에 실린 행사예요.",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "백석천 일원",
-    "address": "경기도 의정부시 백석천 일원",
-    "latitude": null,
-    "longitude": null,
-    "region": "경기도",
-    "district": "의정부시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.ui4u.go.kr/portal/contents.do?mId=0301170000",
-    "tags": [],
-    "place_types": [],
-    "status": "ended",
-    "source": "city_calendar",
-    "source_id": "uijeongbu:2026-10-31:2026어울림하천걷기대회",
-    "content_hash": "6ef85da943f378b08c4503d40c7e6a63ab61374f4863643032be54d963307a48",
-    "id": "evt-e2aeed5946",
-    "created_at": "2026-10-20T14:35:09.084711+00:00",
-    "updated_at": "2026-10-20T14:35:09.084711+00:00"
-  },
-  {
-    "title": "[동작문화재단] 2026 동작 빵도동 축제",
-    "category": "festival",
-    "description": "2026.10.31.(토) 12시 노량진 축구장 문의 070 7204 3250/3251 상세정보 QR https://www.idfac.or.kr/bbs/board.php?bo_table=gallery_info&wr_id=309 동작문화재단 동작구 KB국민은행 중앙대학교 앵커사업단\n운영 시간 12:00~17:00",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "노량진 축구장",
-    "address": "서울특별시 동작구 노들로 688",
-    "latitude": 37.51538706519041,
-    "longitude": 126.94146976560032,
-    "region": "서울특별시",
-    "district": "동작구",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.idfac.or.kr/bbs/board.php?bo_table=gallery_info&wr_id=309",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "159308",
-    "content_hash": "c977588d99832e73feb86b35288ef68353be5af2476c3f46783899258fd11da9",
-    "id": "evt-e78a87d8ce",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "본동"
-  },
-  {
     "title": "고양행주한우 숯불구이축제",
     "category": "festival",
     "description": "행주한우 숯불구이 축제는 고양특례시를 대표하는 명품 한우 브랜드 ‘행주한우’의 우수성을 널리 알리고 시민과 함께 즐거움을 나누기 위해 마련된 지역 축제이다. 철저한 품질관리로 생산된 안전하고 건강한 축산물을 직접 맛볼 수 있으며, 숯불 위에서 구워낸 행주한우의 깊은 풍미를 통해 특별한 미식 경험을 선사하는 행사이다. 또한 지역 농가와 소비자가 함께 소통하며 화합과 풍요로움을 나누는 뜻깊은 축제이다.",
@@ -36778,43 +33189,6 @@
     "dong": "광희동"
   },
   {
-    "title": "연극 <강아지똥>",
-    "category": "kids_experience",
-    "description": "세종문화예술회관에서 열리는 어린이·가족 공연예요. 문의 044-850-8989\n운영 시간 토요일 11:00, 14:00",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "세종문화예술회관",
-    "address": "세종특별자치시 조치원읍 문예회관길 22 세종문화예술화관",
-    "latitude": 36.599837,
-    "longitude": 127.287369,
-    "region": "세종특별자치시",
-    "district": null,
-    "is_family_friendly": true,
-    "target_age_group": "toddler",
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "전석 19,000원",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/myRlyPerfInfo/2026/202608/53b8b4e40cb747cbb1b15828b8116c79.jpg",
-    "official_link": "https://www.sjac.or.kr/culture/main/view",
-    "tags": [],
-    "place_types": [
-      "cultural_space"
-    ],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "393008",
-    "content_hash": "2ab604078e9cde0b04305b1159ac1e0bbb82c681ba1950daa26603de0fb99cbe",
-    "id": "evt-eed5152fef",
-    "created_at": "2026-10-19T08:41:14.802132+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "age_min": 3.0,
-    "age_max": null
-  },
-  {
     "title": "[프로그램]  예술심리치료 프로그램 「세대가 함께 그리는 마음의 하모니」",
     "category": "kids_experience",
     "description": "은평구립도서관 프로그램이에요. 대상: 전연령 부모 또는 조부모 1인과 아동1명 (5가족) 장소: 은평작은도서관 지하 1층 디자인실 시간: 10:30~12:00 도서관 홈페이지에서 신청해야 해요.",
@@ -36856,157 +33230,6 @@
     "created_at": "2026-11-09T09:15:20.086636+00:00",
     "updated_at": "2026-11-09T09:15:20.086636+00:00",
     "dong": "녹번동"
-  },
-  {
-    "title": "지중해 문화 축제",
-    "category": "festival",
-    "description": "지중해마을만의 특색과 문화를 담은 주민주도형 축제\n주관 충청남도 아산시",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "탕정면 지중해마을",
-    "address": "충청남도 아산시 탕정면 탕정면로8번길 55-7",
-    "latitude": 36.7969505,
-    "longitude": 127.0616438,
-    "region": "충청남도",
-    "district": "아산시",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": null,
-    "tags": [],
-    "place_types": [],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "f-ae054592b15c",
-    "content_hash": "7ff557895992fde9af839545521b5b4296971a6bbd5e4a22f7e5f86fb057de77",
-    "id": "evt-f51e24ba39",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "탕정면"
-  },
-  {
-    "title": "쏘내추럴 X 뷰티쁠 무빙 팝업",
-    "category": "popup",
-    "description": "성수 AK밸리에서 열리는 뷰티 팝업스토어예요. \n운영 시간 토 14:00 - 18:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "성수 AK밸리",
-    "address": "서울 성동구 연무장길 76",
-    "latitude": 37.541506,
-    "longitude": 127.057527,
-    "region": "서울특별시",
-    "district": "성동구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/44cffae1%2C4e11%2C4026%2C8e08%2Cb998b5657939",
-    "official_link": "https://popply.co.kr/popup/6468",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6468",
-    "content_hash": "a23ea338e4207276c31b903cf069b66192ad5fa921c1e6c3f7f8b2fa8ecae18a",
-    "id": "evt-fe66c37ae2",
-    "created_at": "2026-10-30T22:54:19.210857+00:00",
-    "updated_at": "2026-10-30T22:54:19.210857+00:00",
-    "dong": "성수동"
-  },
-  {
-    "id": "evt-tip-pc-ildong",
-    "title": "2026 일동 3악장 FESTA",
-    "category": "festival",
-    "description": "군악대 퍼레이드, 군 장비 전시, 공연·체험 부스와 먹거리가 있는 지역 축제예요.\n운영 시간 10:00~18:00",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "일동농협 본점 일원",
-    "address": "경기도 포천시 일동면 일동농협 본점 일원",
-    "latitude": null,
-    "longitude": null,
-    "region": "경기도",
-    "district": "포천시",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.fnnews.com/news/202610151012244816",
-    "tags": [
-      "#야외",
-      "#공연",
-      "#먹거리"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": null,
-    "source_id": null,
-    "created_at": "2026-10-20T15:00:00+00:00",
-    "updated_at": "2026-10-20T15:00:00+00:00",
-    "dong": "일동면"
-  },
-  {
-    "id": "evt-tip-pc-podong",
-    "title": "포동 청소년 축제",
-    "category": "festival",
-    "description": "청소년과 가족을 위한 축제예요. 청소년 장기자랑, 인생네컷, 페이스페인팅, 비즈공예 체험, 청소년이 운영하는 마켓과 경품 추첨이 있어요.\n시작 15:00",
-    "start_date": "2026-10-31",
-    "end_date": "2026-10-31",
-    "location_name": "포천시청 앞 광장",
-    "address": "경기도 포천시 중앙로 87 포천시청 앞 광장",
-    "latitude": null,
-    "longitude": null,
-    "region": "경기도",
-    "district": "포천시",
-    "is_family_friendly": true,
-    "target_age_group": "all",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.fnnews.com/news/202610151012244816",
-    "tags": [
-      "#체험",
-      "#야외",
-      "#공연"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": null,
-    "source_id": null,
-    "created_at": "2026-10-20T15:00:00+00:00",
-    "updated_at": "2026-10-20T15:00:00+00:00"
   },
   {
     "title": "에트오소메 팝업",
@@ -42538,7 +38761,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "6605",
     "content_hash": "e6272930c9ac17dadf9689717fbb525a2034608ed843101fa806439a9d9e13d8",
@@ -57851,7 +54074,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "6699",
     "content_hash": "3e4c65d81e46e6dcc826d835da281b0e313940fa1860cb8f8e279ff7eb3e3e1e",
@@ -72850,7 +69073,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "6956",
     "content_hash": "0417fb1139b8223a523fa5b92b61ad2dfdace099ed077b9bd54a535600151b4c",
@@ -73173,7 +69396,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "6876",
     "content_hash": "cb1802db1503fc43000c0b0a65ad49ee38251dd54f0a9a7fc0ceaeedd6c2868a",
@@ -73331,7 +69554,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "6903",
     "content_hash": "c7f73a8a85db01dbb2e51853415629308df8fbad2ef90684d30b886c2a86083a",
@@ -92133,7 +88356,7 @@
     "place_types": [
       "cultural_space"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "412985",
     "content_hash": "ad5a7b955ae6ffec31e5049cab04baba733ea637575b3d3972f2281d1db8f7c8",
@@ -92462,7 +88685,7 @@
     "place_types": [
       "museum"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "412794",
     "content_hash": "895965f610dbe79487edefe1a76f3e54e05c9ffda27214455195ee4195876a7a",
@@ -98803,7 +95026,7 @@
     "place_types": [
       "library"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "414009",
     "content_hash": "3abd2b72e41d39d68f2607be6d7679abec67511ede9ba3414816f9571dc0379a",
@@ -99120,7 +95343,7 @@
     "official_link": "https://www.sejongpac.or.kr/organization/main/contents.do?menuNo=500137",
     "tags": [],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "411761",
     "content_hash": "d3cf1596082cb23c5c356047099291022182c1b886d73feb6d4c4ae0eeb1bbda",
@@ -99527,7 +95750,7 @@
     "place_types": [
       "library"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "414010",
     "content_hash": "2271c2f6fdd40edf87de9af463349cd731886e7025b6ac83a0aa04f58360aea7",
@@ -100830,7 +97053,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "6965",
     "content_hash": "6a9554068919abd59be02bacefd9e815a371db3fc902055e1906bc687ac72668",
@@ -104648,7 +100871,7 @@
     "place_types": [
       "cultural_space"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "414876",
     "content_hash": "354e8320bc452b9d0f4692bf67686ced9a90c83a23cc09f4b7412e932417e03c",
@@ -105236,7 +101459,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "7020",
     "content_hash": "55b1ed8aebee5b35b99ac5a5a188d2d4ce59b54409e788ddba40356cf01dc8b9",
@@ -106832,7 +103055,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "7026",
     "content_hash": "9f80d3857fbd00753b6a0737713e3d4d0e72da6ecfe9437c1d286aca52494cda",
@@ -107330,7 +103553,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "7018",
     "content_hash": "c9c6c21f735ee0fcd73ecc40f2fd5ec2b0c2d4b39897254dcca60083b96ea3d1",
@@ -107805,7 +104028,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "7019",
     "content_hash": "26a581513a175024f6c013ebd2f0656d4286669a0151035e8e24c0b3b86bd509",
@@ -110626,7 +106849,7 @@
       "#전통"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "415263",
     "content_hash": "9b623876c5d242214e323ec538bb540325ce4ea12318bb9f4684c58a5e164235",
@@ -140857,7 +137080,7 @@
       "#공연"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_portal",
     "source_id": "160341",
     "content_hash": "88e586b7b76269eb0199470141dacf757695494df975b3b6c46195bc0d6ffd9f",
@@ -156142,7 +152365,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "415077",
     "content_hash": "14a49467bb421adb7b2d944bcd5defe90866a95cba7ff638ccde9ff7cf8c7404",
@@ -172856,7 +169079,7 @@
       "cultural_space",
       "library"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "local_culture",
     "source_id": "gnlib-34413",
     "content_hash": "4743111153d820480308b2b535ce64c26dd20740400b99adb471635e04637094",
@@ -260999,7 +257222,7 @@
     "place_types": [
       "library"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_api",
     "source_id": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160663&menuNo=200011",
     "content_hash": "595208f3786e61fd9b74989e94ef57c14ff299340bb16ce56e44c3b23679a005",
@@ -286145,7 +282368,7 @@
     "place_types": [
       "library"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "local_culture",
     "source_id": "gnlib-34478",
     "content_hash": "b2b01b88c342f8492c2f2f962e7e71b0b9ca1dacb9f492e67e34d48c751b9b68",
@@ -291997,7 +288220,7 @@
     "place_types": [
       "library"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "local_culture",
     "source_id": "gnlib-34411",
     "content_hash": "9dd5276eac78bfb9b613dca2b2f7c43285817bc0fee9b692dd151963635d778d",
@@ -295282,7 +291505,7 @@
     "official_link": "http://www.dureraum.org/bcc/main/main.do?rbsIdx=1",
     "tags": [],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "culture_portal",
     "source_id": "410916",
     "content_hash": "0f2b7c99d3799f5f6d873aef7a332e393bafc6a2db7233f30ef88aee79221eed",
@@ -299348,7 +295571,7 @@
     "place_types": [
       "library"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_api",
     "source_id": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160662&menuNo=200011",
     "content_hash": "ee19a384ea79b7ff9038d33bc1d5cd458b8b7057f6f947bcf0c69d305e55f34a",
@@ -302408,7 +298631,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_api",
     "source_id": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160382&menuNo=200010",
     "content_hash": "df11e4e768f53b16966722292edce97d339b7b5ab10df80d48e1b68e4ea1de00",
@@ -302446,7 +298669,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "public_data",
     "source_id": "f-f37f7641f540",
     "content_hash": "8615292c9f98bc9c3e7913e354f9e636a98758ee1e71e858a43b2421a0934383",
@@ -302491,7 +298714,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "public_data",
     "source_id": "f-0f2f20d626f1",
     "content_hash": "add6e1324ec05282d4a2a1b08f9242e753dcb4fc8aa445d4b2a382efe56ff110",
@@ -302537,7 +298760,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "public_data",
     "source_id": "f-754d51624fb1",
     "content_hash": "4e0032f1e23aa21c068f2e9fc0a500e633f4309eb10e1a519b5c25128334e67d",
@@ -302588,7 +298811,7 @@
       "park_playground",
       "religious"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "kfes",
     "source_id": "b085d873-80bb-450c-9e5c-0afaef7adf55",
     "content_hash": "6a9cb114679ca10a36bdb8cd604e5d3a47da0e2fdb99f4b72757bbd911de0628",
@@ -302633,7 +298856,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "kfes",
     "source_id": "79dfeea3-fbe9-4033-b9c5-2b2a8178db83",
     "content_hash": "08f6e5f6b5f18becc9c4a2b174e1bb8748a844d5f3192ac14be55d9baae165e8",
@@ -302679,7 +298902,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "kfes",
     "source_id": "80186dc1-eea9-44b0-846a-341eb3397e47",
     "content_hash": "659da67ea682c8356dac50bba069a9e7e0a93aa83fef84db548b03c612ebb15a",
@@ -302726,7 +298949,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "kfes",
     "source_id": "f863c0f7-d3ca-4b99-a5b2-9517d83b902c",
     "content_hash": "d0cad3481751bf12bfa2b24c0f21c7d3b50e4988b701e79e41369503fa955cb4",
@@ -302775,7 +298998,7 @@
       "park_playground",
       "nature"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "kfes",
     "source_id": "513a8a6a-bb81-4f07-ac87-b58b40d14db9",
     "content_hash": "4203ef5d0bc92bfb9efa1c390e0bec494f0e4c6b470dd25a90d5ae52f51a84d6",
@@ -302821,7 +299044,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "kfes",
     "source_id": "bf544c33-d1f5-48f7-8089-7edd6ae44e18",
     "content_hash": "a6e28aaf63b4f99217ffb6e64d94318f1e63031022587384915b0165adaa7d5b",
@@ -302861,7 +299084,7 @@
     "place_types": [
       "cultural_space"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "public_data",
     "source_id": "f-e54f65ad5e16",
     "content_hash": "d597e84e1b90482be1c033e7fe34967759b4a708130ee3c5916aa1c0f074c332",
@@ -302908,7 +299131,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "kfes",
     "source_id": "0d50a35c-916b-4764-87cc-7a6545bfec14",
     "content_hash": "185de447eec50627d97554d95e1032444e1ba2aa3ebe6f65404665442bb71d72",
@@ -302945,7 +299168,7 @@
       "#야외",
       "#공연"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "created_at": "2026-07-28T00:00:00Z",
     "updated_at": "2026-11-09T02:24:44.498548+00:00",
     "place_types": [
@@ -302988,7 +299211,7 @@
       "#체험",
       "#먹거리"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "created_at": "2026-07-28T00:00:00Z",
     "updated_at": "2026-11-09T02:24:44.498548+00:00",
     "place_types": [],
@@ -303037,7 +299260,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "XML-3490",
     "content_hash": "06d0d1ea4b8f0a945d8a608f588ea537c59d3dfd7b262eaf188f8c8b3e3d715d",
@@ -303076,7 +299299,7 @@
       "#공연"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "culture_portal",
     "source_id": "414270",
     "content_hash": "994bbc0d18ec5d5ea87696ecf0b6258424d7989df86cb62f4626a0d1b08dd68a",
@@ -303118,7 +299341,7 @@
     "place_types": [
       "cultural_space"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_api",
     "source_id": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160664&menuNo=200010",
     "content_hash": "4b3957df6b184efeb4c6a333e15d894e569d10ac01bc6d6c8cf0cdb93f5fd980",
@@ -303157,7 +299380,7 @@
       "#야외"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "public_data",
     "source_id": "f-c9928f69a1e6",
     "content_hash": "89ae43f6aeff6f50d6a1c5fad3832dab3304984b24bb8c1883b239073f61f87c",
@@ -304278,6 +300501,51 @@
     "id": "evt-2507023d34",
     "created_at": "2026-12-30T00:14:49.391155+00:00",
     "updated_at": "2026-12-30T00:14:49.391155+00:00"
+  },
+  {
+    "title": "톨스토이 단편 옴니버스: 라이브 오디오 드라마",
+    "category": "kids_experience",
+    "description": "고양시도서관 프로그램이에요. 대상: 총 40명 장소: 화정도서관 지하 1층 꽃마루 시간: 15:00~16:00 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-02",
+    "location_name": "화정도서관",
+    "address": "경기도 고양시 덕양구 은빛로77번길 8(화정동)",
+    "latitude": 37.6378353432,
+    "longitude": 126.8371029508,
+    "region": "경기도",
+    "district": "고양시",
+    "is_family_friendly": true,
+    "target_age_group": null,
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": true,
+    "apply_start": "2026-12-14",
+    "apply_end": "2026-12-31",
+    "price_info": "무료",
+    "thumbnail_url": null,
+    "official_link": "https://www.goyanglib.or.kr/center/menu/10045/program/30013/lectureDetail.do?lectureIdx=528847",
+    "tags": [
+      "#교육",
+      "#실내",
+      "#꽃",
+      "#무료"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "goyanglib-528847",
+    "content_hash": "c9cd35996b5aa7f9dbf077e13b3a1cf327161ba90f90ad03e4651076087040d9",
+    "id": "evt-316fca78db",
+    "created_at": "2026-12-31T00:01:20.683708+00:00",
+    "updated_at": "2026-12-31T00:01:20.683708+00:00",
+    "dong": "화정동"
   },
   {
     "title": "(고덕)(토)새들의 방앗간",
@@ -305992,50 +302260,6 @@
     "dong": "창신2동"
   },
   {
-    "title": "어린이 [겨울방학 독서교실]독서로 세계로",
-    "category": "kids_experience",
-    "description": "송파구립도서관 프로그램이에요. 대상: (아동) 초등 1~3학년(2026년 기준,2017~2019년생) 15명 장소: 송파어린이도서관 시간: 15:00~16:30",
-    "start_date": "2027-01-06",
-    "end_date": "2027-01-20",
-    "location_name": "송파어린이도서관",
-    "address": "서울특별시 송파구 올림픽로 105 (잠실동)",
-    "latitude": 37.51210126,
-    "longitude": 127.0824285,
-    "region": "서울특별시",
-    "district": "송파구",
-    "is_family_friendly": true,
-    "target_age_group": "elementary",
-    "age_min": 7.0,
-    "age_max": 9.0,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "apply_start": null,
-    "apply_end": null,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.splib.or.kr/intro/menu/10052/program/30014/eventDetail.do?eventIdx=632389",
-    "tags": [
-      "#교육",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "upcoming",
-    "source": "local_culture",
-    "source_id": "splib-632389",
-    "content_hash": "0a57bb9d240b4fa8087ff7cf0283f54e7075e4a7ad43b185d07a58384212c50c",
-    "id": "evt-5c4d603793",
-    "created_at": "2026-12-20T08:51:55.648194+00:00",
-    "updated_at": "2026-12-20T08:51:55.648194+00:00",
-    "dong": "잠실동"
-  },
-  {
     "title": "(매헌시민의숲)정원나들이(1월)",
     "category": "kids_experience",
     "description": "서울시 공공서비스예약 공원탐방 프로그램이에요. 대상: 제한없음(초중고 동아리, 방과후 단체, 장애인단체등) 장소: 매헌시민의 숲 관리사무소앞 예약해야 갈 수 있어요.",
@@ -306500,7 +302724,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "eplib-241510",
-    "content_hash": "9d6e45d937eb7b94a3c4ac40cf2a50e19091a2adb8b6c9a3f14015553b867a51",
+    "content_hash": "33fe2f5b5ddd379d33464e23a0e1953f89b61fb97f9ee5a39e2cdb2e00f7d17f",
     "id": "evt-d82613fda9",
     "created_at": "2026-12-24T23:29:18.518518+00:00",
     "updated_at": "2026-12-24T23:29:18.518518+00:00",
@@ -306939,6 +303163,50 @@
     "updated_at": "2026-12-23T23:49:09.918865+00:00"
   },
   {
+    "title": "[김근태기념도서관] 《동행: 함께 살아가기 위해》 전시 연계프로그램 [말과 몸이 함께 걷는 길]",
+    "category": "exhibition",
+    "description": "[김근태기념도서관] 2026 민주주의·인권 기획전 《동행: 함께 살아가기 위해》 전시 연계프로그램 [말과 몸이 함께 걷는 길] 같은 말에서 시작해 서로 다른 생각과 움직임을 만나고, 함께 하나의 작품을 만들어 봐요! 일시 2027.1. 9.(토) 13:00~15:00 대상 가족 모집 4가족 (가족당 최대 4명) 장소 공간, 마루(2층 다목적 강당) 진행 장원정, 신혜정 문의 02-956-3100 / 070-7718-8136\n운영 시간 13:00~15:00",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-09",
+    "location_name": "김근태기념도서관",
+    "address": "서울특별시 도봉구 도봉산길 14",
+    "latitude": 37.6876674374375,
+    "longitude": 127.044019937677,
+    "region": "서울특별시",
+    "district": "도봉구",
+    "is_family_friendly": true,
+    "target_age_group": "all",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "상세",
+    "thumbnail_url": null,
+    "official_link": "https://www.geuntae.co.kr/Program_Event/view/797",
+    "tags": [
+      "#체험",
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "seoul_portal",
+    "source_id": "160687",
+    "content_hash": "0364abc8f61b712dd29a2f8905957f45a40d85fa82f324f80f80d01f3e3c3356",
+    "id": "evt-8a4c67d871",
+    "created_at": "2026-12-31T00:01:20.683708+00:00",
+    "updated_at": "2026-12-31T00:01:20.683708+00:00",
+    "dong": "도봉동"
+  },
+  {
     "title": "AI, 박물관이 움직인다! (정원 10명 / 대기자 5명)",
     "category": "exhibition",
     "description": "서울시 공공서비스예약 문화행사 프로그램이에요. 대상: 어린이 장소: 거점 4호 우리동네키움센터 (5층 체험활동실) 예약해야 갈 수 있어요.",
@@ -307237,7 +303505,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "eplib-242020",
-    "content_hash": "318ac409ddaddd4f02a408a8e045f58e5ca1dd223a3cf1ccdfe80e7224ee5e4c",
+    "content_hash": "cb4bd5f77feb9e9ae2a5aa5f7860239e9fe3ffa90d8886c267866177dcae3746",
     "id": "evt-b1a5733dd7",
     "created_at": "2026-12-30T00:14:49.391155+00:00",
     "updated_at": "2026-12-30T00:14:49.391155+00:00",
@@ -307289,49 +303557,6 @@
     "dong": "서강동"
   },
   {
-    "title": "[독서문화] 제37회 겨울독서교실 <따끈따끈 겨울방학>",
-    "category": "kids_experience",
-    "description": "은평구립도서관 프로그램이에요. 대상: 초등생 장소: 증산정보도서관 지하 문화강좌실 시간: 15:00~16:30 도서관 홈페이지에서 신청해야 해요.",
-    "start_date": "2027-01-11",
-    "end_date": "2027-01-14",
-    "location_name": "증산정보도서관",
-    "address": "서울특별시 은평구 증산로5길 6",
-    "latitude": 37.58280729,
-    "longitude": 126.9076699,
-    "region": "서울특별시",
-    "district": "은평구",
-    "is_family_friendly": true,
-    "target_age_group": "elementary",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": true,
-    "apply_start": "2027-01-04",
-    "apply_end": "2027-01-10",
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.eplib.or.kr/intro/menu/10122/program/30028/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=241974",
-    "tags": [
-      "#교육",
-      "#실내"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "upcoming",
-    "source": "local_culture",
-    "source_id": "eplib-241974",
-    "content_hash": "5266aeb2bec51b2e6c588ffbc5a908711b7198be8eb2ed23644aeb7655b99f52",
-    "id": "evt-3749707a36",
-    "created_at": "2026-12-30T00:14:49.391155+00:00",
-    "updated_at": "2026-12-30T00:14:49.391155+00:00",
-    "dong": "증산동"
-  },
-  {
     "title": "2027년 전국 도서관 겨울 독서교실 '겨울아, 읽자!'",
     "category": "kids_experience",
     "description": "강남구립도서관 프로그램이에요. 대상: 예비 초등 2~3학년(2018~2019년생) 장소: 논현도서관 시간: 15:30~16:30 도서관 홈페이지에서 신청해야 해요.",
@@ -307374,6 +303599,51 @@
     "created_at": "2026-12-16T09:01:39.653320+00:00",
     "updated_at": "2026-12-18T22:47:35.520442+00:00",
     "dong": "논현2동"
+  },
+  {
+    "title": "<구석구석 근현대사> 2027 겨울 독서교실",
+    "category": "kids_experience",
+    "description": "은평구립도서관 프로그램이에요. 대상: 초등생 초등3~5학년(10~12세) ※2026년 기준 장소: 응암도서관 다목적실(지하) 및 대한민국역사박물관 시간: 10:00~12:00 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2027-01-11",
+    "end_date": "2027-01-14",
+    "location_name": "응암도서관",
+    "address": "서울특별시 은평구 응암로16길 11 응암교회",
+    "latitude": 37.59165865,
+    "longitude": 126.9187961,
+    "region": "서울특별시",
+    "district": "은평구",
+    "is_family_friendly": true,
+    "target_age_group": "elementary",
+    "age_min": 10.0,
+    "age_max": 12.0,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": true,
+    "apply_start": "2026-12-31",
+    "apply_end": "2027-01-10",
+    "price_info": null,
+    "thumbnail_url": null,
+    "official_link": "https://www.eplib.or.kr/intro/menu/10122/program/30028/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=242137",
+    "tags": [
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "museum",
+      "religious",
+      "library"
+    ],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "eplib-242137",
+    "content_hash": "e8a45e6ad88d6acee5b2a1f5277a490f9becf025cb60d7591cf73a45089db4db",
+    "id": "evt-3d36d208b5",
+    "created_at": "2026-12-31T00:01:20.683708+00:00",
+    "updated_at": "2026-12-31T00:01:20.683708+00:00",
+    "dong": "응암동"
   },
   {
     "title": "문화촌작은도서관 2027년 겨울독서교실 모집",
@@ -307420,47 +303690,49 @@
     "dong": "홍제1동"
   },
   {
-    "title": "[비대면] 영어독서프로그램 18기 - SEL",
+    "title": "[구립증산도서관] 제37회 겨울독서교실 [따끈따끈 겨울방학]",
     "category": "kids_experience",
-    "description": "강남구립도서관 프로그램이에요. 대상: 정회원 유아(2021년생) ~ 예비 중등 3학년 장소: 못골도서관 시간: 00:00~00:00 도서관 홈페이지에서 신청해야 해요.",
+    "description": "도서관은 핫하다 : 끄고, 도서관으로(Off&Library) 제37회 겨울독서교실 따끈따끈 겨울방학 책과 함께 추위를 날려버릴 친구들 도서관으로 모여라~ 1차시 - 1/11(월) 머리가 따끈: 겨울의 비밀을 탐구하는 시간! 입교식 및 오리엔테이션 왜 추울까?: 겨울이 오는 이유 태양 실험 미션! 겨울에서 살아남기: 동물들의 생존 비법 곡물 손난로 만들기 2차시 - 1/12(화) 가슴이 따끈: 문학으로 마음을 채우는 시간! 따끈한 책을 찾아라!: 따끈함 키워드 모으기 주제 도서 함께 읽으며 반전 찾기 따끈함 키워드를 담은 조별 반전 \n운영 시간 15:00~16:30",
     "start_date": "2027-01-11",
-    "end_date": "2027-06-30",
-    "location_name": "못골도서관",
-    "address": "서울특별시 강남구 자곡로 116",
-    "latitude": 37.47153792,
-    "longitude": 127.0965824,
+    "end_date": "2027-01-14",
+    "location_name": "구립증산도서관",
+    "address": "서울특별시 은평구 증산로5길 6",
+    "latitude": 37.5828094398328,
+    "longitude": 126.907671330325,
     "region": "서울특별시",
-    "district": "강남구",
+    "district": "은평구",
     "is_family_friendly": true,
-    "target_age_group": "toddler",
-    "age_min": null,
-    "age_max": null,
+    "target_age_group": null,
+    "age_min": 10.0,
+    "age_max": 12.0,
     "amenities": {
       "parking": false,
       "stroller": false,
       "nursing_room": false
     },
-    "booking_required": true,
-    "apply_start": "2026-12-07",
-    "apply_end": "2026-12-30",
-    "price_info": null,
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "상세",
     "thumbnail_url": null,
-    "official_link": "https://library.gangnam.go.kr/intro/menu/10045/program/30013/lectureDetail.do?lectureIdx=34326",
+    "official_link": "https://www.eplib.or.kr/jslib/program/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=241974",
     "tags": [
+      "#체험",
       "#교육",
+      "#야외",
       "#실내"
     ],
     "place_types": [
       "library"
     ],
     "status": "upcoming",
-    "source": "local_culture",
-    "source_id": "gnlib-34326",
-    "content_hash": "60a985bd200f5947325c5e45fabc026a11abe1d94eb9f153d8c8e5ca2810f6c9",
-    "id": "evt-aac45184c1",
-    "created_at": "2026-12-30T00:30:37.150365+00:00",
-    "updated_at": "2026-12-30T00:30:37.150365+00:00",
-    "dong": "자곡동"
+    "source": "seoul_portal",
+    "source_id": "160689",
+    "content_hash": "8e20156177eb814efbe523a0875f6e534ffee72d4cde6c5704de4e3ad7729cd3",
+    "id": "evt-92265f097e",
+    "created_at": "2026-12-31T00:01:20.683708+00:00",
+    "updated_at": "2026-12-31T00:01:20.683708+00:00",
+    "dong": "증산동"
   },
   {
     "title": "[서울생활사박물관] 2027년 겨울방학 교육 우리는 박물관 학예연구사(중학생)",
@@ -307890,7 +304162,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "gnlib-34484",
-    "content_hash": "73890643c12d87e9268f1147a74842649515389ef71a3113c88a10f654f7396c",
+    "content_hash": "0a6bb973519ac85fe7e9ba7ea18e73ea1c711431af3aaf745e7ea445217a3ff9",
     "id": "evt-cad1b9c61d",
     "created_at": "2026-12-29T00:05:23.108989+00:00",
     "updated_at": "2026-12-29T00:05:23.108989+00:00",
@@ -310458,6 +306730,46 @@
     "created_at": "2026-12-20T08:51:55.648194+00:00",
     "updated_at": "2026-12-20T08:51:55.648194+00:00",
     "dong": "대흥동"
+  },
+  {
+    "title": "가족 뮤지컬 [이상한 나라의 앨리스]",
+    "category": "performance",
+    "description": "고양문화재단 공연이에요. 장소: 고양어울림누리 별모래극장 입장 연령: 24개월 이상 (24개월 미만 입장불가) [1인 1매] 시간: 2월 20일(토) : 오전 11시, 오후 2시, 오후 4시",
+    "start_date": "2027-02-20",
+    "end_date": "2027-02-21",
+    "location_name": "고양어울림누리",
+    "address": "경기도 고양시 덕양구 어울림로 33",
+    "latitude": 37.6315,
+    "longitude": 126.8321,
+    "region": "경기도",
+    "district": "고양시",
+    "is_family_friendly": true,
+    "target_age_group": "toddler",
+    "age_min": 2.0,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": "전석 : 40,000원",
+    "thumbnail_url": null,
+    "official_link": "https://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008589",
+    "tags": [
+      "#공연"
+    ],
+    "place_types": [],
+    "status": "upcoming",
+    "source": "local_culture",
+    "source_id": "artgy-0000008589",
+    "content_hash": "e04630c2f00dcefb710dbf861224a142e27bd669fb48713b2c2ca21ca8a89f60",
+    "id": "evt-3e4a71e873",
+    "created_at": "2026-12-31T00:01:20.683708+00:00",
+    "updated_at": "2026-12-31T00:01:20.683708+00:00",
+    "dong": "화정2동"
   },
   {
     "title": "[김동희 세계관 - 환장 RPG : 핵쟁이 마왕과의 대결] - 고양",
