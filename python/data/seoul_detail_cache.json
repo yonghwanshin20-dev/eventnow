@@ -1013,6 +1013,15 @@
   "price": "상세",
   "v": 2
  },
+ "160647": {
+  "age": "누구나",
+  "contact": "02-2204-7553",
+  "fetched": "2027-01-01",
+  "homepage": "https://www.sdfac.or.kr/",
+  "hours": "10:00~18:00",
+  "price": "상세",
+  "v": 2
+ },
  "160649": {
   "age": "전 연령 관람가능",
   "contact": "(주)가우디움어소시에이츠 1661-1079",
@@ -1091,6 +1100,15 @@
   "fetched": "2026-12-31",
   "homepage": "https://www.eplib.or.kr/jslib/program/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=241974",
   "hours": "15:00~16:30",
+  "price": "상세",
+  "v": 2
+ },
+ "160705": {
+  "age": "전체",
+  "contact": "02-880-9504",
+  "fetched": "2027-01-01",
+  "homepage": "http://www.snumoa.org/exhibitions_view.php?exh_id=198",
+  "hours": "화-일 10:00~18:00 (매주 월요일, 구정 당일(2/7) 휴관)",
   "price": "상세",
   "v": 2
  }
