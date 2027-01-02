@@ -19901,44 +19901,6 @@
     "dong": "동교동"
   },
   {
-    "title": "예스24 × 벌룬프렌즈 팝업",
-    "category": "popup",
-    "description": "YES24 구의점에서 열리는 패션 팝업스토어예요. \n운영 시간 월~일 10:00 - 22:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-01",
-    "end_date": "2026-11-02",
-    "location_name": "YES24 구의점",
-    "address": "서울 광진구 아차산로 400",
-    "latitude": 37.536307,
-    "longitude": 127.087843,
-    "region": "서울특별시",
-    "district": "광진구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": true,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/f28792ba%2C32bd%2C4019%2Cbe4e%2C386cba798a6b",
-    "official_link": "https://popply.co.kr/popup/6194",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6194",
-    "content_hash": "0d005c2d5ef68dd3772aa9ef574e3b991aa320d7a108e08c3f3e2a735ff88fba",
-    "id": "evt-97d21e8b1d",
-    "created_at": "2026-10-20T13:26:20.263025+00:00",
-    "updated_at": "2026-10-20T13:46:55.788255+00:00",
-    "dong": "자양2동"
-  },
-  {
     "title": "던스트 팝업",
     "category": "popup",
     "description": "롯데월드몰 에비뉴엘 지하 1층에서 열리는 패션 팝업스토어예요. \n운영 시간 월~목 10:30 - 20:00 · 금~일 10:30 - 20:30 · 안내 및 주의사항 · ※ 럭키드로우는 10월 14일까지 진행됩니다. \n자세한 내용은 팝플리 원문에서 확인하세요.",
@@ -21792,49 +21754,6 @@
     "age_max": null,
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "[구립증산도서관] 그림책을 뜨다 도서관 로비 전시회 & 뜨개 원데이클래스",
-    "category": "kids_experience",
-    "description": "구립증산도서관 개관시간 연장 지원사업 연계프로그램 그림책을 뜨다 도서관 로비 전시회 & 뜨개 원데이클래스 프로그램 1 뜨개인형 전시회 기간 2026. 10. 12.(월) ~ 11. 2.(월) 장소 구립증산도서관 1층 로비 대상 도서관 이용자 누구나 *별도접수없음, 자유 관람 전시내용 그림책 「당근유치원」 속 등장인물 뜨개인형 및 소품 전시 프로그램 2 연계 원데이 클래스 기간 2026. 10. 21.(수) 19:00~20:30 장소 구립증산도서관 지하문화강좌실 내용 니팅툴을 활용한 토끼인형 키링 만들기 진행 〈그림책을 뜨다〉 뜨개동\n운영 시간 프로그램별 상이",
-    "start_date": "2026-10-12",
-    "end_date": "2026-11-02",
-    "location_name": "구립증산도서관",
-    "address": "서울특별시 은평구 증산로5길 6",
-    "latitude": 37.5828094398328,
-    "longitude": 126.907671330325,
-    "region": "서울특별시",
-    "district": "은평구",
-    "is_family_friendly": true,
-    "target_age_group": "kids",
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": null,
-    "official_link": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=230757",
-    "tags": [
-      "#체험",
-      "#교육",
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [
-      "library"
-    ],
-    "status": "ended",
-    "source": "seoul_portal",
-    "source_id": "159792",
-    "content_hash": "a2e5d6835c52cd93930151525ae57147eb1959608c81d0f90a24ff5869745b50",
-    "id": "evt-cbc2c9aeaf",
-    "created_at": "2026-10-20T14:13:40.267525+00:00",
-    "updated_at": "2026-10-20T14:13:40.267525+00:00",
-    "dong": "증산동"
   },
   {
     "title": "[답십리영화미디어아트센터] 2026 국립아시아문화전당재단 미디어아트 협력전시 [익숙한 세계, 낯선 감각]",
@@ -24017,44 +23936,6 @@
     "dong": "삼덕동",
     "apply_start": null,
     "apply_end": null
-  },
-  {
-    "title": "미드나잇무브 팝업",
-    "category": "popup",
-    "description": "무신사 스토어 홍대점에서 열리는 패션 팝업스토어예요. \n운영 시간 월~금 11:00 - 23:00 · 토~일 10:30 - 23:00 \n자세한 내용은 팝플리 원문에서 확인하세요.",
-    "start_date": "2026-10-21",
-    "end_date": "2026-11-02",
-    "location_name": "무신사 스토어 홍대점",
-    "address": "서울 마포구 양화로 164",
-    "latitude": 37.556515,
-    "longitude": 126.924023,
-    "region": "서울특별시",
-    "district": "마포구",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://d8nffddmkwqeq.cloudfront.net/store/f818a33e%2Cf1c0%2C432c%2C97ce%2Cc8b53edbd502",
-    "official_link": "https://popply.co.kr/popup/6402",
-    "tags": [
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "popply",
-    "source_id": "6402",
-    "content_hash": "a970d7a952f330300942ca8527d34d6a536e0cc502a37fae6a16186e521aa44f",
-    "id": "evt-0ec069189f",
-    "created_at": "2026-10-25T03:53:31.544125+00:00",
-    "updated_at": "2026-10-25T03:53:31.544125+00:00",
-    "dong": "동교동"
   },
   {
     "title": "[서울시립미술관 서소문본관] 린 허쉬만 리슨: 나의 [나]들",
@@ -29329,44 +29210,6 @@
     "dong": "내덕동"
   },
   {
-    "title": "진도군 보배섬 문화예술제",
-    "category": "festival",
-    "description": "개막공연+강강술래 한마당 잔치+진도북놀이 페스티벌 등\n주관 (사)한국예총진도지회",
-    "start_date": "2026-10-31",
-    "end_date": "2026-11-02",
-    "location_name": "진도향토문화회관 일원",
-    "address": "전남광주통합특별시 진도군 진도읍 진도대로 7197",
-    "latitude": 34.47975717,
-    "longitude": 126.2685772,
-    "region": "전라남도",
-    "district": "진도군",
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": null,
-    "thumbnail_url": null,
-    "official_link": "https://www.jindo.go.kr/tour/tour/info/festival.cs?act=view&infoId=99&searchCondition=&searchKeyword=&pageIndex=1",
-    "tags": [
-      "#공연"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "public_data",
-    "source_id": "f-460e5947b8db",
-    "content_hash": "5026d20b12d2a98777744272b2bef85866af4c1c0056f1f9086896ba905171d2",
-    "id": "evt-a6dd85a040",
-    "created_at": "2026-10-25T04:22:48.014232+00:00",
-    "updated_at": "2026-10-25T04:22:48.014232+00:00",
-    "dong": "진도읍"
-  },
-  {
     "title": "마산가고파국화축제",
     "category": "festival",
     "description": "마산가고파국화축제는 마산 국화의 우수성을 알리고 국화 소비를 촉진하기 위해 2000년부터 개최해 온 창원의 대표 가을 축제이다. 마산은 1961년 회원동 일대에서 여섯 농가가 우리나라 최초로 국화 상업재배를 시작하고, 1972년 국내 최초로 일본에 국화를 수출한 지역이다. 온화한 기후와 재배 기술을 바탕으로 성장한 마산 국화산업의 역사와 다양한 국화 작품을 축제에서 만날 수 있다. 제26회 마산가고파국화축제는 3·15해양누리공원과 합포수변공원, 해양신도시 일원에서 열린다. 국화전시를 중심으로 멀티미디어 불꽃쇼, 해상 낙화놀이, 국향가요제 등 다양한 행사가 펼쳐진다. 인디뮤직페스타와 지역 예술인 문화공연을 비롯해 국화 분재 작품전, 국화댄스 치어리딩, 체험 프로그램 등이 마련되며, 바다를 배경으로 국화 작품과 공연, 먹거리를 함께 즐길 수 있다.",
@@ -30823,44 +30666,6 @@
     "id": "evt-2b8c055368",
     "created_at": "2026-10-25T14:56:00.451803+00:00",
     "updated_at": "2026-11-01T22:41:57.555775+00:00"
-  },
-  {
-    "title": "고흥우주인 꾸러미세트(한국관광공사 관광두레사업 파일럿사업)",
-    "category": "festival",
-    "description": "지하철 8호선(수진역~신흥역 사이) 12번 출구 지하 행사홀에서 열리는 행사예요. 문의 협동조합 한국사회적경제문화연구소 mart2580@naver.com",
-    "start_date": "2026-11-02",
-    "end_date": "2026-11-02",
-    "location_name": "지하철 8호선(수진역~신흥역 사이) 12번 출구 지하 행사홀",
-    "address": "경기 지하철 8호선(수진역~신흥역 사이) 12번 출구 지하 행사홀",
-    "latitude": null,
-    "longitude": null,
-    "region": "경기도",
-    "district": null,
-    "is_family_friendly": false,
-    "target_age_group": null,
-    "age_min": null,
-    "age_max": null,
-    "amenities": {
-      "parking": false,
-      "stroller": false,
-      "nursing_room": false
-    },
-    "booking_required": false,
-    "price_info": "무료",
-    "thumbnail_url": "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202610/39257b61a6504243a873a500d9e1a794.jpg",
-    "official_link": "https://www.facebook.com/photo/?fbid=122269409474044842&amp;set=pcb.122269409648044842&amp;locale=ko_KR",
-    "tags": [
-      "#실내",
-      "#무료"
-    ],
-    "place_types": [],
-    "status": "ended",
-    "source": "culture_portal",
-    "source_id": "405583",
-    "content_hash": "d417da7bc38469c9fd09fe482a672129771d31b3a5b188de58b01c662ad22871",
-    "id": "evt-302f83c1ba",
-    "created_at": "2026-10-29T12:18:44.126303+00:00",
-    "updated_at": "2026-10-29T12:18:44.126303+00:00"
   },
   {
     "title": "테지움사파리",
@@ -73290,7 +73095,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "public_data",
     "source_id": "f-3477092e3de8",
     "content_hash": "a3c5c7cf511b0de0867e9916be507612eb11f35a87f1b4b8efb55bfe28aa9a21",
@@ -98551,7 +98356,7 @@
       "park_playground",
       "nature"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_reservation",
     "source_id": "S261224150854560488",
     "content_hash": "f02f6e0cfd246ea8a5ce64f7d1b4615f7dee690ed093e0f32f4325657c6586cb",
@@ -99122,7 +98927,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "popply",
     "source_id": "7038",
     "content_hash": "8f1251350e9278d73849c5974957d615c8fd12a5112152e1d13c957d3d8387f7",
@@ -286704,7 +286509,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_api",
     "source_id": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160382&menuNo=200010",
     "content_hash": "df11e4e768f53b16966722292edce97d339b7b5ab10df80d48e1b68e4ea1de00",
@@ -286828,7 +286633,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "public_data",
     "source_id": "f-f37f7641f540",
     "content_hash": "8615292c9f98bc9c3e7913e354f9e636a98758ee1e71e858a43b2421a0934383",
@@ -287442,7 +287247,7 @@
       "park_playground",
       "religious"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "b085d873-80bb-450c-9e5c-0afaef7adf55",
     "content_hash": "dd4f3c515a556242ace5435fe2d16b64e23b268f8d81108ba4d498cc1a08ff3e",
@@ -288133,7 +287938,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "79dfeea3-fbe9-4033-b9c5-2b2a8178db83",
     "content_hash": "08f6e5f6b5f18becc9c4a2b174e1bb8748a844d5f3192ac14be55d9baae165e8",
@@ -289889,7 +289694,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "80186dc1-eea9-44b0-846a-341eb3397e47",
     "content_hash": "659da67ea682c8356dac50bba069a9e7e0a93aa83fef84db548b03c612ebb15a",
@@ -289936,7 +289741,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "f863c0f7-d3ca-4b99-a5b2-9517d83b902c",
     "content_hash": "d0cad3481751bf12bfa2b24c0f21c7d3b50e4988b701e79e41369503fa955cb4",
@@ -290326,7 +290131,7 @@
       "park_playground",
       "nature"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "513a8a6a-bb81-4f07-ac87-b58b40d14db9",
     "content_hash": "4203ef5d0bc92bfb9efa1c390e0bec494f0e4c6b470dd25a90d5ae52f51a84d6",
@@ -290670,7 +290475,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "bf544c33-d1f5-48f7-8089-7edd6ae44e18",
     "content_hash": "a6e28aaf63b4f99217ffb6e64d94318f1e63031022587384915b0165adaa7d5b",
@@ -291104,7 +290909,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "0d50a35c-916b-4764-87cc-7a6545bfec14",
     "content_hash": "185de447eec50627d97554d95e1032444e1ba2aa3ebe6f65404665442bb71d72",
@@ -292416,7 +292221,7 @@
       "#체험",
       "#먹거리"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "created_at": "2026-07-28T00:00:00Z",
     "updated_at": "2026-11-09T02:24:44.498548+00:00",
     "place_types": [],
@@ -293050,7 +292855,7 @@
     "place_types": [
       "cultural_space"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_api",
     "source_id": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160664&menuNo=200010",
     "content_hash": "4b3957df6b184efeb4c6a333e15d894e569d10ac01bc6d6c8cf0cdb93f5fd980",
@@ -293340,7 +293145,7 @@
       "#야외"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "public_data",
     "source_id": "f-c9928f69a1e6",
     "content_hash": "89ae43f6aeff6f50d6a1c5fad3832dab3304984b24bb8c1883b239073f61f87c",
@@ -295010,7 +294815,7 @@
       "#전통"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "public_data",
     "source_id": "f-52a25551584a",
     "content_hash": "779e1f7956be2c71f8bd8c65589784ec55dbb8c8e8be0e4d682f7f9f399e7306",
@@ -295055,7 +294860,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "8a2de891-7ad4-422e-8c65-aca20a328f6b",
     "content_hash": "14caaaa18d3356966db43191109508a3c274e6fbf9bb27bdd5d0c5ec1a651918",
@@ -295093,7 +294898,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "public_data",
     "source_id": "f-44742a513a99",
     "content_hash": "c3df4ed686206918596dbe1cf11e2405a0b4e19f9fdcaaa59b992962b8bb8253",
@@ -295139,7 +294944,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "1e141ca8-3663-4289-b1de-f1f8a3be5f09",
     "content_hash": "a379af4e5b458dc9cfda1790c7206871dc7d2666395350499e8e651b4f821d85",
@@ -295181,7 +294986,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "kfes",
     "source_id": "ba3e5c16-4d71-41eb-9fd9-b338f5ae14f7",
     "content_hash": "023e0ab7e836db5a114dc57ecd483b624e2e248368a88763bcbafc967fcc0907",
@@ -295348,7 +295153,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "public_data",
     "source_id": "f-f57ff5bbcce4",
     "content_hash": "c4f859328199f406e401c8453511b16b7baeeaea52f8c7353a71bb4a971c5564",
@@ -295441,7 +295246,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_reservation",
     "source_id": "S261228140736591279",
     "content_hash": "83a82d3b9cd42ad870ab17c5ed41a9e43ed2695c7125c5027cb22545ccdc0b6e",
@@ -295618,7 +295423,7 @@
       "#공연"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "local_culture",
     "source_id": "artgy-0000008535",
     "content_hash": "67e4390015ec86de4e7ac548ebe490172f00fa3d877d5938d1c0c371aa6037ef",
@@ -295702,7 +295507,7 @@
       "#실내"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_portal",
     "source_id": "160680",
     "content_hash": "5e1812a171223c5d58ee9540e79bc2ead84b09f21bb22842372bf3b265482dab",
@@ -295785,7 +295590,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "ongoing",
+    "status": "ended",
     "source": "seoul_api",
     "source_id": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160627&menuNo=200010",
     "content_hash": "20f7be3a0512ca0de9454f994e37b9d4a6e1cbc43a04fe625c42a6884a5a5dcd",
@@ -295829,10 +295634,10 @@
     "place_types": [
       "library"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "local_culture",
     "source_id": "eplib-241998",
-    "content_hash": "887b76d95837b72fde68f3673c0141178c5d4d8da195a2427ff433975d5c4b26",
+    "content_hash": "8694315cf8761f978cecff823fce7dc043c421acd70c30d84599cb98b18a8226",
     "id": "evt-02c6dbbad6",
     "created_at": "2026-12-30T00:14:49.391155+00:00",
     "updated_at": "2027-01-01T00:01:00.289090+00:00",
@@ -295869,7 +295674,7 @@
       "#실내"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "culture_portal",
     "source_id": "411087",
     "content_hash": "1157b9b27bcae52d04b16f50722411df015d5150055ed5a6ce26393563e0e9c7",
@@ -295912,7 +295717,7 @@
     "place_types": [
       "museum"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261112144700621229",
     "content_hash": "fdfe560e302b01e0540182c4206814abf1ea7b77383fb4d47f906be448400512",
@@ -295953,7 +295758,7 @@
     "place_types": [
       "historical"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "culture_portal",
     "source_id": "411366",
     "content_hash": "b54651ec1f03fdb96ec8d9b66b9341b86af6bd2d3137c0b047c493a4bdf60b79",
@@ -295997,7 +295802,7 @@
       "park_playground",
       "nature"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261222091852781061",
     "content_hash": "0e2626add35763a755ba8af62c26731738822638b396ebd0a6c21eb647e3991e",
@@ -296040,7 +295845,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "XML-3549",
     "content_hash": "37f1c2e14537b5a1bc57157d270cf4911f78ff859cf4805f0243bb0d0726c961",
@@ -296082,7 +295887,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261226155300125462",
     "content_hash": "7c0ad0487333c75a79b7473d82d89ec1964be9cb2a6eb160645df8e5f78221f7",
@@ -296127,7 +295932,7 @@
     "place_types": [
       "library"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_api",
     "source_id": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160600&menuNo=200011",
     "content_hash": "f67561f1a5a877a4de33c7703a4f005a1319f38a268cabee08d3d1da7b204c2f",
@@ -296170,7 +295975,7 @@
     "place_types": [
       "historical"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261224135200992601",
     "content_hash": "da343bb2802d36a4de963e23b1e23b7df4390dc213a6a24d7e4c6ab98e5c3cda",
@@ -296214,7 +296019,7 @@
       "cultural_space",
       "library"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "local_culture",
     "source_id": "gnlib-34454",
     "content_hash": "b2cc8ca294a369fc3bf1dbbde9c9adb7abfebb623b13710e14da9c5596c9de4e",
@@ -296257,13 +296062,56 @@
     "place_types": [
       "nature"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261218095815687180",
     "content_hash": "1fb8afffe52af72908b95042ecb5732cb6b52e88dfd6445ded840fd4ba1e2078",
     "id": "evt-6b0eb01076",
     "created_at": "2026-12-18T22:47:35.520442+00:00",
     "updated_at": "2026-12-23T23:49:09.918865+00:00"
+  },
+  {
+    "title": "[전시] 새해 소망 한 장, 행복 한 권",
+    "category": "exhibition",
+    "description": "은평구립도서관 프로그램이에요. 대상: 전연령 어린이·다문화자료실 이용자 누구나 장소: 은평작은도서관 어린이·다문화자료실 시간: 09:00~18:00 도서관 홈페이지에서 신청해야 해요.",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-16",
+    "location_name": "은평작은도서관",
+    "address": "서울특별시 은평구 은평로 195 (은평구청 1층)",
+    "latitude": 37.60245422,
+    "longitude": 126.9288212,
+    "region": "서울특별시",
+    "district": "은평구",
+    "is_family_friendly": true,
+    "target_age_group": "all",
+    "age_min": null,
+    "age_max": null,
+    "amenities": {
+      "parking": false,
+      "stroller": false,
+      "nursing_room": false
+    },
+    "booking_required": false,
+    "apply_start": null,
+    "apply_end": null,
+    "price_info": null,
+    "thumbnail_url": null,
+    "official_link": "https://www.eplib.or.kr/intro/menu/10122/program/30028/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=242198",
+    "tags": [
+      "#교육",
+      "#실내"
+    ],
+    "place_types": [
+      "library"
+    ],
+    "status": "ongoing",
+    "source": "local_culture",
+    "source_id": "eplib-242198",
+    "content_hash": "083d5ea510783d4692789293b7bc6a8fc2667ed7694cafa29212fbd4de15b725",
+    "id": "evt-7200d44c18",
+    "created_at": "2027-01-02T00:01:00.823094+00:00",
+    "updated_at": "2027-01-02T00:01:00.823094+00:00",
+    "dong": "녹번동"
   },
   {
     "title": "(주말)슈링클스 <우리집 행운 도어벨 만들기>",
@@ -296300,7 +296148,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261228142344543373",
     "content_hash": "28c3e2fd6bf90eabcc9052e1f7ef586f7188ae317ac29c4028d86c6baab04eaa",
@@ -296342,7 +296190,7 @@
     "place_types": [
       "cultural_space"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "culture_portal",
     "source_id": "411166",
     "content_hash": "c4d83c528f267f8f8a022a7053db274fbf04f0b9ec11de2e0f1ebe9e196998a0",
@@ -296383,7 +296231,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261224104536181807",
     "content_hash": "c8e4d6579e66edd25a0eba40192a32827474d8fe9367cc02829296191e38d9fe",
@@ -296421,7 +296269,7 @@
     "official_link": "http://www.bscc.or.kr/citizen/06_intro/?mcode=1006010000",
     "tags": [],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "culture_portal",
     "source_id": "410956",
     "content_hash": "f729b84134571a839347eac14bbfd691de6886d60a76458d5c3c7835c43d97e2",
@@ -296463,7 +296311,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "culture_portal",
     "source_id": "411172",
     "content_hash": "f3a7a6c7cd438bea740357cfa4dcd90bac0e9ce08ed40776dc2ea1e274c3676a",
@@ -296505,7 +296353,7 @@
     "place_types": [
       "historical"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "culture_portal",
     "source_id": "410895",
     "content_hash": "d49c558c397b07b6a0371e6afd9eff8cb308254fe85b7f2d6ccbe5ff1c3723d3",
@@ -296548,7 +296396,7 @@
     "place_types": [
       "park_playground"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261221125641173390",
     "content_hash": "97179c4cd1dfd6eab93032747cc93a9c13ecbb6959479a7c9569878c1f2ce723",
@@ -296588,7 +296436,7 @@
       "#실내"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "culture_portal",
     "source_id": "410965",
     "content_hash": "f397c8b514333e4753b33448151fbafc84dbb70afc29c5fe6d22b8cc815c612f",
@@ -296628,7 +296476,7 @@
       "#무료"
     ],
     "place_types": [],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261222133459217870",
     "content_hash": "c30ebeb170200ba33ededb695a859808fa573cc358f662e9fa2b9db04b979abe",
@@ -296670,7 +296518,7 @@
     "place_types": [
       "nature"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261217153659013898",
     "content_hash": "b10be3eba75ba2b82cf7922cceb4f16ef104caa938f4f3f125f5d4cc198d8aa9",
@@ -296713,7 +296561,7 @@
     "place_types": [
       "museum"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "seoul_reservation",
     "source_id": "S261124094217488897",
     "content_hash": "e1dad9afce42ac968ddccdd3b05abc9b0ea1dd97d96b9c05556f717abb7a0724",
@@ -296757,10 +296605,10 @@
     "place_types": [
       "library"
     ],
-    "status": "upcoming",
+    "status": "ongoing",
     "source": "local_culture",
     "source_id": "eplib-242274",
-    "content_hash": "3f015c23d09c3d3b020b85310928144a35034fc331d2963b8247304b9bacd397",
+    "content_hash": "53695bb65296c52c596cf72b3eb6fff58960c54149c4dd5b2746a300280e22d5",
     "id": "evt-ff136e5b74",
     "created_at": "2027-01-01T00:01:00.289090+00:00",
     "updated_at": "2027-01-01T00:01:00.289090+00:00",
@@ -298392,7 +298240,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "eplib-241510",
-    "content_hash": "33fe2f5b5ddd379d33464e23a0e1953f89b61fb97f9ee5a39e2cdb2e00f7d17f",
+    "content_hash": "9d6e45d937eb7b94a3c4ac40cf2a50e19091a2adb8b6c9a3f14015553b867a51",
     "id": "evt-d82613fda9",
     "created_at": "2026-12-24T23:29:18.518518+00:00",
     "updated_at": "2027-01-01T00:01:00.289090+00:00",
@@ -299081,7 +298929,7 @@
     "status": "upcoming",
     "source": "local_culture",
     "source_id": "gnlib-34452",
-    "content_hash": "122ef1e05d3e51ea7cfc5d7c663e526f255eae9fb5033d2a558a8579e2fcf746",
+    "content_hash": "3f39a652b1500830cb907c92de08ac19fd21959bcddf81e8a8bb979687b8949a",
     "id": "evt-a982256a29",
     "created_at": "2026-12-23T23:49:09.918865+00:00",
     "updated_at": "2027-01-01T00:01:00.289090+00:00",
